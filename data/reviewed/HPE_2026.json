@@ -1,0 +1,151 @@
+{
+  "ticker": "HPE",
+  "filing_id": "0001645590-26-000100",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Dell Technologies Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors in data center infrastructure are technology vendors, such as Dell Technologies Inc., Super Micro Computer, Inc., Cisco Systems, Inc., and Lenovo Group Ltd.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Super Micro Computer, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors in data center infrastructure are technology vendors, such as Dell Technologies Inc., Super Micro Computer, Inc., Cisco Systems, Inc., and Lenovo Group Ltd.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors in data center infrastructure are technology vendors, such as Dell Technologies Inc., Super Micro Computer, Inc., Cisco Systems, Inc., and Lenovo Group Ltd.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo Group Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors in data center infrastructure are technology vendors, such as Dell Technologies Inc., Super Micro Computer, Inc., Cisco Systems, Inc., and Lenovo Group Ltd.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors, Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors, Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors, Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In some instances, our single-source suppliers (e.g., Intel and AMD as suppliers of certain x86 processors, Broadcom and others for industry standard Application-Specific Standard Product, or NVIDIA for Graphics Processing Units) are also the single-source suppliers for the entire market; disruptions with these suppliers would result in industry-wide dislocations and therefore would not disproportionately disadvantage us relative to our competitors.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "IBM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are other infrastructure and cloud management software technology vendors, such as Broadcom, Inc., Cisco Systems Inc., Dell Technologies Inc., IBM Corporation, NetApp Inc., Nutanix, Inc., and Pure Storage, Inc. and public cloud vendors like Amazon Web Services, Google Cloud, and Microsoft Azure.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NetApp Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are other infrastructure and cloud management software technology vendors, such as Broadcom, Inc., Cisco Systems Inc., Dell Technologies Inc., IBM Corporation, NetApp Inc., Nutanix, Inc., and Pure Storage, Inc. and public cloud vendors like Amazon Web Services, Google Cloud, and Microsoft Azure.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nutanix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are other infrastructure and cloud management software technology vendors, such as Broadcom, Inc., Cisco Systems Inc., Dell Technologies Inc., IBM Corporation, NetApp Inc., Nutanix, Inc., and Pure Storage, Inc. and public cloud vendors like Amazon Web Services, Google Cloud, and Microsoft Azure.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Pure Storage",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are other infrastructure and cloud management software technology vendors, such as Broadcom, Inc., Cisco Systems Inc., Dell Technologies Inc., IBM Corporation, NetApp Inc., Nutanix, Inc., and Pure Storage, Inc. and public cloud vendors like Amazon Web Services, Google Cloud, and Microsoft Azure.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Arista Networks Inc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nokia Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei Technologies Co. Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Ciena Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Extreme Networks, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fortinet, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors are technology vendors, such as Cisco Systems, Inc., Arista Networks Inc, Nokia Corporation, Huawei Technologies Co. Ltd., Ciena Corporation, NVIDIA Corporation, Extreme Networks, Inc., Palo Alto Networks, Inc., Fortinet, Inc., Zscaler, Inc., Netskope, Inc., RUCKUS Networks, and Ubiquiti, Inc. and networking-as-a-service vendors such as Nile, Inc. and Meter, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

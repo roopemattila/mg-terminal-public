@@ -1,0 +1,111 @@
+{
+  "ticker": "FICO",
+  "filing_id": "0000814547-26-000042",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Experian",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "During fiscal 2026, 2025 and 2024, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TransUnion",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "During fiscal 2026, 2025 and 2024, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Equifax",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "During fiscal 2026, 2025 and 2024, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 60%, 51% and 45% of our total revenues, respectively.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "VantageScore",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors among outside suppliers of scoring models are the three major consumer reporting agencies in the U.S. and Canada - which are also our partners in offering our scoring solutions - and VantageScore (a joint venture entity established by the three major U.S. consumer reporting agencies), which is selling a credit scoring product competitive with our products and which has experienced increased regulatory acceptance in the U.S. mortgage market.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "LexisNexis",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Additional competitors include consumer reporting agencies outside the U.S. like CRIF, which operates in the European Union, and other data providers like LexisNexis, some of which also are our partners.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Credit Karma",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our offerings that deliver credit scores, credit reports, and consumer credit education solutions directly to consumers, we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian, and TransUnion - most of which are also our partners.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Credit Sesame",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our offerings that deliver credit scores, credit reports, and consumer credit education solutions directly to consumers, we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian, and TransUnion - most of which are also our partners.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Experian",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our offerings that deliver credit scores, credit reports, and consumer credit education solutions directly to consumers, we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian, and TransUnion - most of which are also our partners.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TransUnion",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our offerings that deliver credit scores, credit reports, and consumer credit education solutions directly to consumers, we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian, and TransUnion - most of which are also our partners.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Pegasystems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the intelligent decisioning platform market, we compete primarily with IBM, SAS and Pegasystems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SAS",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the intelligent decisioning platform market, we compete primarily with IBM, SAS and Pegasystems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IBM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the intelligent decisioning platform market, we compete primarily with IBM, SAS and Pegasystems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "CRIF",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Additional competitors include consumer reporting agencies outside the U.S. like CRIF, which operates in the European Union, and other data providers like LexisNexis, some of which also are our partners.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

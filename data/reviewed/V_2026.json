@@ -1,0 +1,71 @@
+{
+  "ticker": "V",
+  "filing_id": "0001403161-26-000134",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Currencycloud",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "We have strengthened our position in the money movement space through additional assets we have acquired and built, such as Currencycloud and YellowPepper, to create the Visa Direct platform.",
+      "confidence": 0.65,
+      "share_pct": null
+    },
+    {
+      "target": "YellowPepper",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "We have strengthened our position in the money movement space through additional assets we have acquired and built, such as Currencycloud and YellowPepper, to create the Visa Direct platform.",
+      "confidence": 0.65,
+      "share_pct": null
+    },
+    {
+      "target": "American Express",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Examples include American Express, Diners Club/Discover (owned by Capital One), JCB, Mastercard and UnionPay.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Mastercard",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Examples include American Express, Diners Club/Discover (owned by Capital One), JCB, Mastercard and UnionPay.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "JCB",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Examples include American Express, Diners Club/Discover (owned by Capital One), JCB, Mastercard and UnionPay.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "UnionPay",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Examples include American Express, Diners Club/Discover (owned by Capital One), JCB, Mastercard and UnionPay.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Pismo",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Our Issuer Processing and Core Banking capabilities are delivered through a portfolio of platforms, including Visa DPS, Prisma Medios de Pago (Prisma) in Argentina and Pismo.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Featurespace Limited",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "Fiscal 2025 Acquisition In December 2024, Visa acquired Featurespace Limited, a developer of real-time artificial intelligence payments protection technology that helps prevent and mitigate payments fraud and financial crime risks, for a purchase consideration of $946 million.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

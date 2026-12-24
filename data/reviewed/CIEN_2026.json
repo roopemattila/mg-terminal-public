@@ -1,0 +1,111 @@
+{
+  "ticker": "CIEN",
+  "filing_id": "0001628280-26-078523",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Nokia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ZTE",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amdocs",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "ServiceNow",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Netcracker",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Ericsson",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Marvell Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As we expand our interconnects offering for applications inside and around the data center, we expect to increasingly compete with additional companies, including Marvell Technology, Credo Technology Group, and Broadcom, as well as other suppliers of optical and electrical interconnect products and components.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Credo Technology Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As we expand our interconnects offering for applications inside and around the data center, we expect to increasingly compete with additional companies, including Marvell Technology, Credo Technology Group, and Broadcom, as well as other suppliers of optical and electrical interconnect products and components.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As we expand our interconnects offering for applications inside and around the data center, we expect to increasingly compete with additional companies, including Marvell Technology, Credo Technology Group, and Broadcom, as well as other suppliers of optical and electrical interconnect products and components.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Nubis Communications",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On October 7, 2025, Ciena acquired 100% of the equity in Nubis Communications, a company specializing in high-performance, ultra-compact, low-power optical and electrical interconnects tailored to support AI workloads, including co-packaged optics, near packaged optics and electrical active copper cables that complement Ciena's optical networking portfolio and high-speed interconnects.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

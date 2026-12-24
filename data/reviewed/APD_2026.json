@@ -1,0 +1,39 @@
+{
+  "ticker": "APD",
+  "filing_id": "0000002969-26-000050",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Air Liquide S.A.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Each of the regional industrial gases segments competes against three global industrial gas companies: Air Liquide S.A., Linde plc, and Messer Group GmbH",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Linde plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Each of the regional industrial gases segments competes against three global industrial gas companies: Air Liquide S.A., Linde plc, and Messer Group GmbH",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Messer Group GmbH",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Each of the regional industrial gases segments competes against three global industrial gas companies: Air Liquide S.A., Linde plc, and Messer Group GmbH",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Abdullah Hashim Industrial Gases & Equipment Co., Ltd.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Abdullah Hashim Industrial Gases & Equipment Co., Ltd. | 25% |",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

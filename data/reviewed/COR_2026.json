@@ -1,0 +1,23 @@
+{
+  "ticker": "COR",
+  "filing_id": "0001140859-26-000044",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Walgreens",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2026, Walgreens accounted for approximately 23% of revenue and Evernorth Health Services accounted for approximately 11% of revenue.",
+      "confidence": 0.97,
+      "share_pct": 23
+    },
+    {
+      "target": "Evernorth Health Services",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2026, Walgreens accounted for approximately 23% of revenue and Evernorth Health Services accounted for approximately 11% of revenue.",
+      "confidence": 0.97,
+      "share_pct": 11
+    }
+  ]
+}

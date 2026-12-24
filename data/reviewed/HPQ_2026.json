@@ -1,0 +1,167 @@
+{
+  "ticker": "HPQ",
+  "filing_id": "0000047217-26-000057",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "TD Synnex Corp",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "One customer, TD Synnex Corp, accounted for 12% of HP's net revenue for fiscal year 2025.",
+      "confidence": 0.95,
+      "share_pct": 12
+    },
+    {
+      "target": "Intel",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We also rely on Intel, AMD, and NVIDIA, or other suppliers to provide us with a sufficient supply of processors for the majority of our PCs and workstations",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Acer Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Apple Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "ASUSTeK Computer Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Dell Technologies Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei Technologies Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo Group Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Logitech International S.A.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Toshiba Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Acer Inc., Apple Inc., ASUSTeK Computer Inc., Dell Technologies Inc., Huawei Technologies Co., Ltd., Lenovo Group Limited, Logitech International S.A., Microsoft Corporation, Samsung Electronics Co., Ltd., and Toshiba Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Brother Industries, Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Canon Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Pantum International Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Seiko Epson Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "The Ricoh Company Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Xerox Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary competitors include Brother Industries, Ltd., Canon Inc., Pantum International Limited, Seiko Epson Corporation, The Ricoh Company Ltd., and Xerox Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

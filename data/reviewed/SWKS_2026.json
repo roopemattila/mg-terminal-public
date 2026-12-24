@@ -1,0 +1,111 @@
+{
+  "ticker": "SWKS",
+  "filing_id": "0000004127-26-000055",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Apple, through sales to multiple distributors and contract manufacturers for multiple applications including smartphones, tablets, desktop and notebook computers, watches, and other devices, constituted more than ten percent of our net revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Analog Devices",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cirrus Logic",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Infineon Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MACOM Technology Solutions",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Monolithic Power Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Murata Manufacturing",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NXP Semiconductors",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Qualcomm",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Renesas Electronics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SiTime",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Texas Instruments",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors vary by product line and end market and include Analog Devices, Broadcom, Cirrus Logic, Infineon Technologies, MACOM Technology Solutions, Monolithic Power Systems, Murata Manufacturing, NXP Semiconductors, Qualcomm, Renesas Electronics, SiTime, Texas Instruments, and other diversified and specialized semiconductor suppliers.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

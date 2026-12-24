@@ -1,0 +1,15 @@
+{
+  "ticker": "TSN",
+  "filing_id": "0000100493-26-000079",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Walmart Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Walmart Inc. accounted for approximately 19.0% of our fiscal 2026 consolidated sales.",
+      "confidence": 0.95,
+      "share_pct": 19.0
+    }
+  ]
+}

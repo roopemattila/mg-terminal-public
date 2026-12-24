@@ -1,0 +1,79 @@
+{
+  "ticker": "A",
+  "filing_id": "0001090872-26-000108",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Danaher Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors include many of our competitors from our Life Sciences and Diagnostics Markets and Applied Markets segments, such as: Danaher Corporation, PerkinElmer Inc., Shimadzu Corporation, Thermo Fisher Scientific Inc. and Waters Corporation, as well as numerous niche service providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "PerkinElmer Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors include many of our competitors from our Life Sciences and Diagnostics Markets and Applied Markets segments, such as: Danaher Corporation, PerkinElmer Inc., Shimadzu Corporation, Thermo Fisher Scientific Inc. and Waters Corporation, as well as numerous niche service providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Shimadzu Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors include many of our competitors from our Life Sciences and Diagnostics Markets and Applied Markets segments, such as: Danaher Corporation, PerkinElmer Inc., Shimadzu Corporation, Thermo Fisher Scientific Inc. and Waters Corporation, as well as numerous niche service providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Thermo Fisher Scientific Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors include many of our competitors from our Life Sciences and Diagnostics Markets and Applied Markets segments, such as: Danaher Corporation, PerkinElmer Inc., Shimadzu Corporation, Thermo Fisher Scientific Inc. and Waters Corporation, as well as numerous niche service providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Waters Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors include many of our competitors from our Life Sciences and Diagnostics Markets and Applied Markets segments, such as: Danaher Corporation, PerkinElmer Inc., Shimadzu Corporation, Thermo Fisher Scientific Inc. and Waters Corporation, as well as numerous niche service providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bruker, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in the Life Sciences and Diagnostics Markets arena include: AB Sciex., a division of Danaher Corporation, Avecia, a division of Nitto Denko, Bruker, Inc., Leica Biosystems, Inc., a division of Danaher Corporation, Roche Ventana Medical Systems, Inc., a member of the Roche Group, Shimadzu Corporation, Thermo Fisher Scientific Inc., Twist Bioscience Corporation and Waters Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Twist Bioscience Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in the Life Sciences and Diagnostics Markets arena include: AB Sciex., a division of Danaher Corporation, Avecia, a division of Nitto Denko, Bruker, Inc., Leica Biosystems, Inc., a division of Danaher Corporation, Roche Ventana Medical Systems, Inc., a member of the Roche Group, Shimadzu Corporation, Thermo Fisher Scientific Inc., Twist Bioscience Corporation and Waters Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Roche Ventana Medical Systems, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in the Life Sciences and Diagnostics Markets arena include: AB Sciex., a division of Danaher Corporation, Avecia, a division of Nitto Denko, Bruker, Inc., Leica Biosystems, Inc., a division of Danaher Corporation, Roche Ventana Medical Systems, Inc., a member of the Roche Group, Shimadzu Corporation, Thermo Fisher Scientific Inc., Twist Bioscience Corporation and Waters Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Keysight",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "The provision of site service costs to, and lease income from Keysight contributed income of $12 million.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

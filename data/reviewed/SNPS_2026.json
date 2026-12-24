@@ -1,0 +1,15 @@
+{
+  "ticker": "SNPS",
+  "filing_id": "0000883241-26-000027",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "NVIDIA Corporation",
+      "relation_type": "owner",
+      "section": "item8_financial_statements",
+      "evidence_text": "Private Placement In December 2025, we entered into a securities purchase agreement with NVIDIA Corporation, pursuant to which we sold an aggregate of approximately 4.8 million shares of our common stock in a private placement at a price of $414.79 per share for net proceeds of $2.0 billion.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "ticker": "JBL",
+  "filing_id": "0001628280-26-067038",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Rebound Technologies Group Holdings Limited",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On September 1, 2025, the Company completed the acquisition of Rebound Technologies Group Holdings Limited (“Rebound Technologies”) for cash consideration transferred of $133 million.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hanley Energy Group",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On January 2, 2026, we completed the acquisition of Hanley Energy Group",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

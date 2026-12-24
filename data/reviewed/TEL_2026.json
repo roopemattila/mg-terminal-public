@@ -1,0 +1,87 @@
+{
+  "ticker": "TEL",
+  "filing_id": "0001104659-26-124497",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Yazaki",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Aptiv",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amphenol",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Molex",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hubbell",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "JST",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Integer Holdings",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Korea Electric Terminal",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Industrial Solutions segment competes primarily against Amphenol, Molex, Hubbell, JST, Integer Holdings, and Korea Electric Terminal (KET).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sumitomo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sensata",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "ticker": "FFIV",
+  "filing_id": "0001048695-26-000077",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Citrix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our F5 BIG-IP software and purpose-built hardware offerings compete primarily against Citrix and Broadcom.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our F5 BIG-IP software and purpose-built hardware offerings compete primarily against Citrix and Broadcom.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Akamai",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cloudflare",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fastly",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For SaaS-delivered connectivity, edge services, and multicloud networking, F5 Distributed Cloud Services competes against traditional edge platforms and CDNs (such as Akamai, Cloudflare, and Fastly)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fortinet",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Palo Alto Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Radware",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Thales",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors include Akamai, Cisco, Cloudflare, Fortinet, Hewlett Packard Enterprise (Juniper Networks), Palo Alto Networks, Radware, and Thales (Imperva).",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

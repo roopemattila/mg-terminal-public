@@ -1,0 +1,15 @@
+{
+  "ticker": "TDG",
+  "filing_id": "0001260221-26-000077",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Simmonds Precision Products, Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On October 6, 2025, the Company completed the acquisition of all the outstanding stock of the Simmonds Precision Products, Inc. business",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

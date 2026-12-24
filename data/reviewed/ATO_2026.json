@@ -1,0 +1,87 @@
+{
+  "ticker": "ATO",
+  "filing_id": "0000731802-26-000150",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "ARM Energy Management LLC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Comstock Oil & Gas, LLC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "East Tennessee Natural Gas LLC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "EnLink Gas Marketing LP",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Gulf South Pipeline Company LP",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Koch Energy Services, LLC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Southern Star Central Gas Pipeline Inc",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Symmetry Energy Solutions, LLC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tenaska Marketing Ventures",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Texla Energy Management, Inc.",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Major suppliers during fiscal 2026 were ARM Energy Management LLC, Comstock Oil & Gas, LLC, East Tennessee Natural Gas LLC, EnLink Gas Marketing LP, Gulf South Pipeline Company LP, Koch Energy Services, LLC, Southern Star Central Gas Pipeline Inc, Symmetry Energy Solutions, LLC, Tenaska Marketing Ventures, and Texla Energy Management, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

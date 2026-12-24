@@ -1,0 +1,31 @@
+{
+  "ticker": "SBUX",
+  "filing_id": "0000829224-26-000162",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Nestlé",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "Other revenues also include product sales to, and licensing revenue from, Nestlé related to our Global Coffee Alliance.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Tata Starbucks Limited",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "As of September 27, 2026 and September 28, 2025, we had a 50% ownership interest in Tata Starbucks Limited (India), with a carrying value of $32.1 million and $39.3 million, respectively.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "23.5 Degrees Topco Limited",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "Fiscal 2025 On October 14, 2024, we acquired a 100% ownership interest in 23.5 Degrees Topco Limited, a U.K. licensed business partner, to expand our portfolio of company-operated coffeehouses and enhance the coffeehouse experience for customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

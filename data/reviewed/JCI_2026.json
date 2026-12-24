@@ -1,0 +1,71 @@
+{
+  "ticker": "JCI",
+  "filing_id": "0000833444-26-000108",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Honeywell International, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siemens AG",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Schneider Electric SA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Carrier Global Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Trane Technologies plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Vertiv Holdings Co.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "API Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Daikin Industries, Ltd",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Larger competitors include API Group; Carrier Global Corporation; Daikin Industries, Ltd; Honeywell International, Inc.; Schneider Electric SA; Siemens Smart Infrastructure, an operating group of Siemens AG; Trane Technologies plc; and Vertiv Holdings Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

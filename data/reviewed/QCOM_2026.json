@@ -1,0 +1,55 @@
+{
+  "ticker": "QCOM",
+  "filing_id": "0000804328-26-000128",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item8_financial_statements",
+      "evidence_text": "We expect continued intense competition, including from vertical integration by certain of our customers (for example, Apple and Samsung).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "GlobalFoundries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2026, revenues from Apple and Samsung each comprised 10% or more of our consolidated revenues.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2026, revenues from Apple and Samsung each comprised 10% or more of our consolidated revenues.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

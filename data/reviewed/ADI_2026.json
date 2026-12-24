@@ -1,0 +1,15 @@
+{
+  "ticker": "ADI",
+  "filing_id": "0000006281-26-000089",
+  "reviewer": "Claude (read by hand)",
+  "relationships": [
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We currently source more than half of our wafer requirements annually from third-party wafer fabrication foundries, such as Taiwan Semiconductor Manufacturing Company (TSMC) and others, and the remainder is sourced internally.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}
