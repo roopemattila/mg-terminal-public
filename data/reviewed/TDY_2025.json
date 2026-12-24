@@ -1,0 +1,8 @@
+{
+  "ticker": "TDY",
+  "filing_id": "0001094285-26-000017",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "DD-Scientific Holdings Limited", "relation_type": "subsidiary", "section": "document", "evidence_text": "In the first quarter of 2026, the Company acquired DD-Scientific Holdings Limited and its subsidiary DD-Scientific Limited (together, “DD-Scientific”) for approximately $53.0 million in cash, net of cash acquired and subject to certain adjustments.", "confidence": 0.8, "share_pct": null}
+  ]
+}

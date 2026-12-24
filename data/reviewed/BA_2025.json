@@ -1,0 +1,28 @@
+{
+  "ticker": "BA",
+  "filing_id": "0001628280-26-004357",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "United Launch Alliance", "relation_type": "investment", "section": "item7_mdna",
+     "evidence_text": "BDS earnings/(loss) from operations includes our share of income from equity method investments of $21 million, $125 million and $44 million primarily from our United Launch Alliance and other joint ventures in 2025, 2024 and 2023, respectively.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Airbus", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BCA faces aggressive international competitors who are intent on increasing their market share, such as Airbus and entrants from China.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "General Dynamics Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BDS faces strong competition primarily from General Dynamics Corporation, Lockheed Martin Corporation, Northrop Grumman Corporation, RTX Corporation and SpaceX.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Lockheed Martin Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BDS faces strong competition primarily from General Dynamics Corporation, Lockheed Martin Corporation, Northrop Grumman Corporation, RTX Corporation and SpaceX.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Northrop Grumman Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BDS faces strong competition primarily from General Dynamics Corporation, Lockheed Martin Corporation, Northrop Grumman Corporation, RTX Corporation and SpaceX.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "RTX Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BDS faces strong competition primarily from General Dynamics Corporation, Lockheed Martin Corporation, Northrop Grumman Corporation, RTX Corporation and SpaceX.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "SpaceX", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "BDS faces strong competition primarily from General Dynamics Corporation, Lockheed Martin Corporation, Northrop Grumman Corporation, RTX Corporation and SpaceX.",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

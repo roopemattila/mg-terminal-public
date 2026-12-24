@@ -1,0 +1,19 @@
+{
+  "ticker": "EIX",
+  "filing_id": "0000827052-26-000012",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Edison Energy, LLC", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "Edison Energy, LLC, an indirect wholly-owned non-utility subsidiary of Edison International doing business as \"Trio\"",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Edison Insurance Services, Inc.", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "Edison Insurance Services, Inc., a wholly-owned subsidiary of Edison International licensed to provide insurance to Edison International and its subsidiaries",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "SCE Recovery Funding LLC", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "SCE Recovery Funding LLC is a bankruptcy remote, wholly owned special purpose subsidiary of SCE, formed for the purpose of issuing securitized bonds.",
+     "confidence": 0.75, "share_pct": null},
+    {"target": "Alfa Energy Ltd.", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "Excludes employees of Trio's subsidiary Alfa Energy Ltd.",
+     "confidence": 0.7, "share_pct": null}
+  ]
+}

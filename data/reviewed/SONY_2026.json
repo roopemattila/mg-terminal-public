@@ -1,0 +1,31 @@
+{
+  "ticker": "SONY",
+  "filing_id": "0001193125-26-274893",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Sony Honda Mobility",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "In September 2022, Sony Honda Mobility, a joint venture in the mobility field between Sony Group Corporation and Honda, was established in Japan. Sony's stake in Sony Honda Mobility is 50%.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SFGI",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Sony Group Corporation held 16.40% of shares of common stock of SFGI",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Bungie",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "as a result of reviewing the future projections for the business operated by Bungie, Inc. (“Bungie”), a wholly-owned subsidiary of Sony within the G&NS segment",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

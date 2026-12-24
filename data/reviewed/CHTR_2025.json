@@ -1,0 +1,79 @@
+{
+  "ticker": "CHTR",
+  "filing_id": "0001091667-26-000017",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Liberty Broadband",
+      "relation_type": "owner",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As of December 31, 2025, Liberty Broadband beneficially held approximately 29.22% of Charter's voting stock and A/N beneficially held approximately 13.12% of Charter's voting stock.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "A/N",
+      "relation_type": "owner",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As of December 31, 2025, Liberty Broadband beneficially held approximately 29.22% of Charter's voting stock and A/N beneficially held approximately 13.12% of Charter's voting stock.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Verizon",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "We leverage the Verizon cellular network to provide nationwide coverage including unlimited calls, text and data using Verizon's fourth generation and fifth generation (“5G”) service including their latest 5G technology.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AT&T",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "AT&T Inc. (\"AT&T\") and Verizon are our primary FTTH competitors.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Verizon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "AT&T Inc. (\"AT&T\") and Verizon are our primary FTTH competitors.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "T-Mobile",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our mobile service faces competition from national mobile network operators (“MNOs”) including AT&T, Verizon and T-Mobile, as well as a variety of regional operators and mobile virtual network operators.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our device portfolio includes 5G models from Apple, Google and Samsung and we offer trade-in options along with our Phone Balance Buyout program which makes switching mobile providers easier by helping customers pay off balances on ported lines.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our device portfolio includes 5G models from Apple, Google and Samsung and we offer trade-in options along with our Phone Balance Buyout program which makes switching mobile providers easier by helping customers pay off balances on ported lines.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our device portfolio includes 5G models from Apple, Google and Samsung and we offer trade-in options along with our Phone Balance Buyout program which makes switching mobile providers easier by helping customers pay off balances on ported lines.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

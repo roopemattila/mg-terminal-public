@@ -1,0 +1,6 @@
+{"ticker":"SPG","filing_id":"0001104659-26-019419","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Klépierre SA","relation_type":"investment","section":"item7_mdna","evidence_text":"As of December 31, 2025, we also owned a 22.2% equity stake in Klépierre SA, or Klépierre, a publicly traded, Paris-based real estate company, which owns, or has an interest in, shopping centers located in 13 countries in Europe.","confidence":0.95,"share_pct":null},
+{"target":"Catalyst","relation_type":"investment","section":"item7_mdna","evidence_text":"As of December 31, 2025 and 2024, we own a 31.3% noncontrolling interest in Catalyst.","confidence":0.9,"share_pct":null},
+{"target":"SPARC Holdings","relation_type":"investment","section":"item7_mdna","evidence_text":"we continue to hold a 33.3% noncontrolling interest in SPARC Holdings, the former owner of SPARC Group, which now primarily holds a 25% interest in Catalyst.","confidence":0.85,"share_pct":null},
+{"target":"The Taubman Realty Group, LLC","relation_type":"subsidiary","section":"document","evidence_text":"As of December 31, 2024, and until October 31, 2025, we owned an 88% noncontrolling interest in The Taubman Realty Group, LLC, or TRG.","confidence":0.7,"share_pct":null}
+]}

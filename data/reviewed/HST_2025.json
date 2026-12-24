@@ -1,0 +1,23 @@
+{
+  "ticker": "HST",
+  "filing_id": "0001070750-26-000054",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Marriott International",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "The hotels managed by Marriott International account for most of our revenues and operating income",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hyatt",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In collaboration with Hyatt, we initiated a transformational capital program in 2023 at six properties in our portfolio",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

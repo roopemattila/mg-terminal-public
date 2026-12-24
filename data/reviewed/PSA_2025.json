@@ -1,0 +1,8 @@
+{
+  "ticker": "PSA",
+  "filing_id": "0001628280-26-007696",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Shurgard", "relation_type": "investment", "section": "item7_mdna", "evidence_text": "We account for our equity investment in Shurgard using the equity method and record our pro-rata share of its net income.", "confidence": 0.9, "share_pct": null}
+  ]
+}

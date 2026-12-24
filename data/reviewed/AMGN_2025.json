@@ -1,0 +1,19 @@
+{
+  "ticker": "AMGN",
+  "filing_id": "0000318154-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "McKesson Corporation", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Our product sales to three large wholesalers, McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., each individually accounted for more than 10% of total revenues for each of the years 2025, 2024 and 2023.",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "Cencora, Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Our product sales to three large wholesalers, McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., each individually accounted for more than 10% of total revenues for each of the years 2025, 2024 and 2023.",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "Cardinal Health, Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Our product sales to three large wholesalers, McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., each individually accounted for more than 10% of total revenues for each of the years 2025, 2024 and 2023.",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "BeOne", "relation_type": "investment", "section": "item1a_risk_factors",
+     "evidence_text": "The 2023 net unrealized gains on equity investments were principally composed of amounts recognized on our BeOne investment in the first quarter of 2023 as a result of a change from the equity method of accounting to recording this investment at fair value with changes in fair value recognized in earnings.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

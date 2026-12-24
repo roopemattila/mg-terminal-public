@@ -1,0 +1,47 @@
+{
+  "ticker": "META",
+  "filing_id": "0001628280-26-003942",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Scale AI",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our non-marketable equity investments accounted for under the measurement alternative mostly consist of our minority investments in Scale AI for $13.80 billion, which was closed during 2025, and our investment in Jio Platforms Limited of $5.82 billion as of December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Jio Platforms Limited",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our non-marketable equity investments accounted for under the measurement alternative mostly consist of our minority investments in Scale AI for $13.80 billion, which was closed during 2025, and our investment in Jio Platforms Limited of $5.82 billion as of December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TikTok",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "User growth and engagement are also impacted by a number of other factors, including competitive products and services, such as TikTok, that have reduced some users' engagement with our products and services, as well as global and regional business, macroeconomic, and geopolitical conditions.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, each of Apple and Google have integrated competitive products with iOS and Android, respectively.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, each of Apple and Google have integrated competitive products with iOS and Android, respectively.",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

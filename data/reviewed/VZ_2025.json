@@ -1,0 +1,14 @@
+{
+  "ticker": "VZ",
+  "filing_id": "0000732712-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Frontier Communications Parent, Inc.", "relation_type": "subsidiary", "section": "item1_business", "evidence_text": "On January 20, 2026, we completed the acquisition of Frontier Communications Parent, Inc. (Frontier), a U.S. provider of broadband internet and other communication services.", "confidence": 0.9, "share_pct": null},
+    {"target": "Starry Group Holdings, Inc.", "relation_type": "subsidiary", "section": "item1_business", "evidence_text": "On January 30, 2026, we completed the acquisition of Starry Group Holdings, Inc. (Starry), a fixed wireless broadband provider serving multi-dwelling units in five markets across the U.S.", "confidence": 0.9, "share_pct": null},
+    {"target": "Tillman Global Holdings", "relation_type": "supplier", "section": "item1_business", "evidence_text": "In addition, in October 2025, we entered into a commercial fiber arrangement with an affiliate of Tillman Global Holdings to further increase our fiber access reach.", "confidence": 0.7, "share_pct": null},
+    {"target": "AT&T Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to our wireless connectivity products and services, we compete against other national wireless service providers, including AT&T Inc. and T-Mobile US, Inc., as well as various regional wireless service providers.", "confidence": 0.95, "share_pct": null},
+    {"target": "T-Mobile US, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to our wireless connectivity products and services, we compete against other national wireless service providers, including AT&T Inc. and T-Mobile US, Inc., as well as various regional wireless service providers.", "confidence": 0.95, "share_pct": null},
+    {"target": "Comcast Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Resellers include cable companies, such as Comcast Corporation and Charter Communications, Inc., and others.", "confidence": 0.75, "share_pct": null},
+    {"target": "Charter Communications, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Resellers include cable companies, such as Comcast Corporation and Charter Communications, Inc., and others.", "confidence": 0.75, "share_pct": null}
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "ticker": "MRVL",
+  "work": "MRVL@2025",
+  "filing_id": "0001835632-25-000057",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Advanced Micro Devices, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Alchip Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Alphawave Semi",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Astera Labs, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Credo Technology Group Holding Ltd",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intel Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Global Unichip Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MACOM Technology Solutions Holdings, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MediaTek Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microchip Technology Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Montage Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nvidia Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NXP Semiconductors N.V.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Phison Electronics Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Qualcomm Incorporated",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Rambus, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Realtek Semiconductor Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Semtech Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Silicon Motion Technology Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Socionext Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Alphawave Semi (“Alphawave”), Astera Labs, Inc., Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

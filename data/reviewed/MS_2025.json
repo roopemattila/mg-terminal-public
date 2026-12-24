@@ -1,0 +1,23 @@
+{
+ "ticker": "MS",
+ "filing_id": "0000895421-26-000086",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "The Firm and Mitsubishi UFJ Financial Group, Inc. (“MUFG”) formed a joint venture in Japan comprising their respective investment banking and securities businesses by forming two joint venture companies, Mitsubishi UFJ Morgan Stanley Securities Co., Ltd. (“MUMSS”) and Morgan Stanley MUFG Securities Co., Ltd. (“MSMS”) (collectively, the “Joint Venture”). The Firm owns a 40% economic interest in the Joint Venture, and MUFG owns the other 60%.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "MUFG",
+   "relation_type": "owner",
+   "section": "document",
+   "evidence_text": "Series C preferred stock is held by MUFG.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

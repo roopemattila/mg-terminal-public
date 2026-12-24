@@ -1,0 +1,31 @@
+{
+  "ticker": "NDAQ",
+  "filing_id": "0001628280-26-007703",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Cboe Global Markets, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the U.S., our options markets compete with exchanges operated by Cboe Global Markets, Inc., or CBOE, Miami International Holdings, Inc., or MIAX, Intercontinental Exchange, Inc., or ICE, Members Exchange, or MEMX, and BOX Options Market.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Miami International Holdings, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the U.S., our options markets compete with exchanges operated by Cboe Global Markets, Inc., or CBOE, Miami International Holdings, Inc., or MIAX, Intercontinental Exchange, Inc., or ICE, Members Exchange, or MEMX, and BOX Options Market.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Intercontinental Exchange, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the U.S., our options markets compete with exchanges operated by Cboe Global Markets, Inc., or CBOE, Miami International Holdings, Inc., or MIAX, Intercontinental Exchange, Inc., or ICE, Members Exchange, or MEMX, and BOX Options Market.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "S&P Dow Jones Indices", "relation_type": "competitor", "section": "document",
+     "evidence_text": "We face competition from investment banks, dedicated index providers, markets and other product developers, including S&P Dow Jones Indices, MSCI and FTSE Russell.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "MSCI", "relation_type": "competitor", "section": "document",
+     "evidence_text": "We face competition from investment banks, dedicated index providers, markets and other product developers, including S&P Dow Jones Indices, MSCI and FTSE Russell.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "FTSE Russell", "relation_type": "competitor", "section": "document",
+     "evidence_text": "We face competition from investment banks, dedicated index providers, markets and other product developers, including S&P Dow Jones Indices, MSCI and FTSE Russell.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "OCC", "relation_type": "investment", "section": "document",
+     "evidence_text": "As of December 31, 2025 and 2024, our equity method investments primarily included our 40.0% equity interest in OCC.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Amazon Web Services", "relation_type": "supplier", "section": "document",
+     "evidence_text": "The balance as of December 31, 2025 is primarily comprised of our multi-year Amazon Web Services partnership contract, which we expanded and extended in the first quarter of 2025.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

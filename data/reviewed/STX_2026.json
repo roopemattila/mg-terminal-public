@@ -1,0 +1,31 @@
+{
+  "ticker": "STX",
+  "filing_id": "0001137789-26-000159",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "NHK Spring Co. Ltd.",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "against suppliers of HDD suspension assemblies, including NHK Spring Co. Ltd. (“NHK”), TDK Corporation (“TDK”) and Hutchinson Technology Inc (“HTI”)",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "TDK Corporation",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "against suppliers of HDD suspension assemblies, including NHK Spring Co. Ltd. (“NHK”), TDK Corporation (“TDK”) and Hutchinson Technology Inc (“HTI”)",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Hutchinson Technology Inc",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "against suppliers of HDD suspension assemblies, including NHK Spring Co. Ltd. (“NHK”), TDK Corporation (“TDK”) and Hutchinson Technology Inc (“HTI”)",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

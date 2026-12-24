@@ -1,0 +1,23 @@
+{
+ "ticker": "APO",
+ "filing_id": "0001858681-26-000013",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Athora",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "The following table summarizes Athene's investments in Athora:",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "VA Capital",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "VIAC is a related party due to Athene's minority equity investment in VA Capital",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

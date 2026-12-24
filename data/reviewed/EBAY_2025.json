@@ -1,0 +1,16 @@
+{
+  "ticker": "EBAY",
+  "filing_id": "0001065088-26-000027",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Aurelia", "relation_type": "investment", "section": "document",
+     "evidence_text": "The carrying value of our remaining investment in Aurelia was $653 million and $867 million as of December 31, 2025 and December 31, 2024",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "Amazon", "relation_type": "competitor", "section": "item1a_risk_factors",
+     "evidence_text": "including general ecommerce marketplaces, such as Amazon and Alibaba",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Alibaba", "relation_type": "competitor", "section": "item1a_risk_factors",
+     "evidence_text": "including general ecommerce marketplaces, such as Amazon and Alibaba",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

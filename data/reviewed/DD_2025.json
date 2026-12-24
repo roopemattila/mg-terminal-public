@@ -1,0 +1,13 @@
+{
+  "ticker": "DD",
+  "filing_id": "0001666700-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Derby Group Holdings LLC", "relation_type": "investment", "section": "item7_mdna",
+     "evidence_text": "acquired a 19.9 percent noncontrolling equity interest in Derby Group Holdings LLC",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Sinochem (Ningbo) RO Memtech Co., Ltd.", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "On October 10, 2025, the Company completed the acquisition of Sinochem (Ningbo) RO Memtech Co., Ltd.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

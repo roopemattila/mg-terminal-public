@@ -1,0 +1,15 @@
+{
+ "ticker": "FE",
+ "filing_id": "0001031296-26-000046",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Valley Link",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "As of February 21, 2025, the relative ownership interests of the members are FET (34%), DominionHV (30%), and Transource (36%), and Valley Link will not be consolidated with FET for financial or tax reporting purposes and expects to be accounted for under equity method accounting.",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "LULU",
+  "filing_id": "0001397187-26-000020",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Peloton Interactive, Inc.",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "It also contracted with Peloton Interactive, Inc. to be the exclusive digital fitness content provider to existing lululemon Studio subscribers, and stopped producing its own digital fitness content.",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ticker": "VMC",
+  "filing_id": "0001628280-26-009546",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Arcosa, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amrize",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cemex S.A.B. de C.V.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CRH plc",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Heidelberg Materials AG",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Knife River Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Martin Marietta Materials, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "other publicly traded companies among the ten largest U.S. aggregates producers include the following: •Arcosa, Inc. •Amrize •Cemex S.A.B. de C.V. •CRH plc •Heidelberg Materials AG •Knife River Corporation •Martin Marietta Materials, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

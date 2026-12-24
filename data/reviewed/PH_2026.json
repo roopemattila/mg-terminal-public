@@ -1,0 +1,199 @@
+{
+ "ticker": "PH",
+ "filing_id": "0000076334-26-000105",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Bosch Rexroth AG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Copeland",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Danaher Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Danfoss A/S",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Donaldson Company, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Emerson/ASCO",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Festo SE & Co.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Freudenberg-NOK",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Gates Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "IMI/Norgren",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "SMC Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Swagelok Company",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Trelleborg AB",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "While our primary global competitors include Bosch Rexroth AG, Copeland, Danaher Corporation, Danfoss A/S, Donaldson Company, Inc., Emerson/ASCO, Festo SE & Co., Freudenberg-NOK, Gates Corporation, IMI/Norgren, SMC Corporation, Swagelok Company, and Trelleborg AB, none of these businesses compete with every group or product in our Diversified Industrial Segment.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Crane Co.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Eaton Corporation plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Honeywell Aerospace Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Moog Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "RTX Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Safran S.A.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Senior plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Triumph Group, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Woodward, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "primary global competitors for these products include Crane Co., Eaton Corporation plc, Honeywell Aerospace Inc., Moog Inc., RTX Corporation, Safran S.A., Senior plc, Triumph Group, Inc., and Woodward, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Curtis Instruments, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "On September 18, 2025, the Company completed the acquisition of Curtis Instruments, Inc. (\"Curtis\").",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Filtration Group Corporation",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "On August 13, 2026, the Company completed the acquisition of Filtration Group Corporation (\"FGC\").",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

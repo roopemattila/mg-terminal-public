@@ -1,0 +1,88 @@
+theme,description,member,role
+AI supply chain,"From accelerator chips to manufacturing, memory, servers and networking, plus their largest buyers (hyperscalers and model labs).",NVDA,accelerators
+AI supply chain,,AMD,accelerators
+AI supply chain,,AVGO,custom chips and networking
+AI supply chain,,MRVL,custom chips
+AI supply chain,,TSM,manufacturing
+AI supply chain,,MU,memory
+AI supply chain,,SKHY,memory
+AI supply chain,,samsung,memory
+AI supply chain,,SMCI,servers
+AI supply chain,,DELL,servers
+AI supply chain,,ANET,networking
+AI supply chain,,COHR,optics
+AI supply chain,,MSFT,cloud
+AI supply chain,,GOOGL,cloud
+AI supply chain,,AMZN,cloud
+AI supply chain,,META,hyperscaler
+AI supply chain,,ORCL,cloud
+AI supply chain,,openai,models
+Semiconductor equipment,"Wafer fabrication equipment (lithography, etch, deposition, metrology, test) and the largest equipment buyers, the chipmakers.",ASML,lithography
+Semiconductor equipment,,AMAT,deposition and etch
+Semiconductor equipment,,LRCX,etch
+Semiconductor equipment,,tokyo electron,deposition and etch
+Semiconductor equipment,,asm,deposition
+Semiconductor equipment,,KLAC,metrology
+Semiconductor equipment,,ONTO,metrology
+Semiconductor equipment,,NVMI,metrology
+Semiconductor equipment,,TER,test
+Semiconductor equipment,,ATEYY,test
+Semiconductor equipment,,TSM,customer
+Semiconductor equipment,,INTC,customer
+Semiconductor equipment,,samsung,customer
+Semiconductor equipment,,MU,customer
+Data center power,"The power generation and grid that growing data center demand requires: generators, power equipment, electrical distribution, cooling and data center operators as the demand side.",VST,power generation
+Data center power,,CEG,power generation
+Data center power,,NRG,power generation
+Data center power,,NEE,power generation
+Data center power,,SO,power generation
+Data center power,,D,power generation
+Data center power,,GEV,turbines and grid
+Data center power,,BE,fuel cells
+Data center power,,CAT,generators
+Data center power,,ETN,electrical distribution
+Data center power,,HUBB,electrical distribution
+Data center power,,PWR,grid construction
+Data center power,,VRT,cooling and power
+Data center power,,DLR,demand
+Data center power,,EQIX,demand
+GLP-1 drugs,"Makers and challengers of weight-loss and diabetes drugs, suppliers of injection pens and manufacturing, and medical devices whose demand the drugs affect.",LLY,drugmaker
+GLP-1 drugs,,NVO,drugmaker
+GLP-1 drugs,,AMGN,challenger
+GLP-1 drugs,,PFE,challenger
+GLP-1 drugs,,WST,packaging
+GLP-1 drugs,,BDX,injection pens
+GLP-1 drugs,,TMO,contract manufacturing
+GLP-1 drugs,,DXCM,glucose monitoring (risk)
+GLP-1 drugs,,PODD,insulin pumps (risk)
+GLP-1 drugs,,ABT,glucose monitoring (risk)
+GLP-1 drugs,,ISRG,bariatric surgery (risk)
+EVs and batteries,"Electric vehicle makers, battery cell makers, lithium and power electronics.",TSLA,maker
+EVs and batteries,,GM,maker
+EVs and batteries,,F,maker
+EVs and batteries,,rivian,maker
+EVs and batteries,,LCID,maker
+EVs and batteries,,NIO,maker
+EVs and batteries,,BYDDF,maker and batteries
+EVs and batteries,,panasonic,battery cells
+EVs and batteries,,lg energy solution,battery cells
+EVs and batteries,,contemporary amperex,battery cells
+EVs and batteries,,ALB,lithium
+EVs and batteries,,ON,power electronics
+EVs and batteries,,WOLF,power electronics
+EVs and batteries,,APTV,components
+Cloud and software,"Cloud platforms and enterprise software: infrastructure, applications, data and security.",MSFT,cloud
+Cloud and software,,AMZN,cloud
+Cloud and software,,GOOGL,cloud
+Cloud and software,,ORCL,cloud and databases
+Cloud and software,,IBM,cloud and services
+Cloud and software,,CRM,applications
+Cloud and software,,NOW,applications
+Cloud and software,,ADBE,applications
+Cloud and software,,WDAY,applications
+Cloud and software,,SAP,applications
+Cloud and software,,PLTR,data
+Cloud and software,,DDOG,observability
+Cloud and software,,NET,networking
+Cloud and software,,CRWD,security
+Cloud and software,,PANW,security

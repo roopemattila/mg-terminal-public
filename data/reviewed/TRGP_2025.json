@@ -1,0 +1,39 @@
+{
+  "ticker": "TRGP",
+  "filing_id": "0001193125-26-059296",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Blackcomb Joint Venture",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "The Blackcomb Joint Venture is owned 70.0% by WPC, 17.5% by Targa, and 12.5% by MPLX LP.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "WestTX",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "We have an approximate 72.8% ownership in WestTX with Exxon Mobil Corporation (“ExxonMobil”) owning the remaining interest.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Stakeholder Midstream, LLC",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On January 6, 2026, we completed the acquisition of Stakeholder Midstream, LLC for $1.25 billion in cash (the “Stakeholder Acquisition”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Targa Badlands LLC",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "In March 2025, we completed the acquisition of Blackstone's 45% interest in Targa Badlands LLC (“Targa Badlands”) for aggregate consideration of $1.8 billion in cash (the “Badlands Transaction”).",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

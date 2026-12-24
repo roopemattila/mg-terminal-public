@@ -1,0 +1,200 @@
+{
+  "ticker": "QCOM",
+  "work": "QCOM@2024",
+  "filing_id": "0000804328-24-000075",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Global Foundries, Samsung Electronics and Semiconductor Manufacturing International Corporation (SMIC).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Global Foundries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Global Foundries, Samsung Electronics and Semiconductor Manufacturing International Corporation (SMIC).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Global Foundries, Samsung Electronics and Semiconductor Manufacturing International Corporation (SMIC).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Semiconductor Manufacturing International Corporation (SMIC)",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits include Taiwan Semiconductor Manufacturing Company (TSMC), Global Foundries, Samsung Electronics and Semiconductor Manufacturing International Corporation (SMIC).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Advanced Semiconductor Engineering",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amkor Technology",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siliconware Precision Industries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "STATSChipPAC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2024, revenues from Apple, Samsung and Xiaomi each comprised 10% or more of our consolidated revenues.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2024, revenues from Apple, Samsung and Xiaomi each comprised 10% or more of our consolidated revenues.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Xiaomi",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In fiscal 2024, revenues from Apple, Samsung and Xiaomi each comprised 10% or more of our consolidated revenues.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "HiSilicon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MediaTek",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Mobileye",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nvidia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NXP Semiconductors",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Qorvo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Skyworks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Texas Instruments",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "UNISOC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "companies such as Broadcom, HiSilicon, MediaTek, Mobileye, Nvidia, NXP Semiconductors, Qorvo, Samsung, Skyworks, Texas Instruments and UNISOC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item7_mdna",
+      "evidence_text": "certain of those customers, such as Apple and Samsung, have developed, are developing or may develop their own integrated circuit products (effectively making them competitors), which they have in the past utilized, currently utilize or may in the future utilize in some or all of their devices, rather than our products.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "competitor",
+      "section": "item7_mdna",
+      "evidence_text": "certain of those customers, such as Apple and Samsung, have developed, are developing or may develop their own integrated circuit products (effectively making them competitors), which they have in the past utilized, currently utilize or may in the future utilize in some or all of their devices, rather than our products.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

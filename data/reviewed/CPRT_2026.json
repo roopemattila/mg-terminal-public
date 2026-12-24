@@ -1,0 +1,55 @@
+{
+  "ticker": "CPRT",
+  "filing_id": "0001193125-26-405731",
+  "reviewer": "Claude (luettu kasin)",
+  "relationships": [
+    {
+      "target": "RB Global",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The largest national or regional vehicle auctioneers in the U.S. include RB Global",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Insurance Auto Auctions, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "RB Global (including its subsidiary Insurance Auto Auctions, Inc.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Carvana",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The largest national or regional vehicle auctioneers in the U.S. include RB Global (including its subsidiary Insurance Auto Auctions, Inc.), Carvana, Openlane, Manheim, Inc. and ACV Auctions Inc.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Openlane",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The largest national or regional vehicle auctioneers in the U.S. include RB Global (including its subsidiary Insurance Auto Auctions, Inc.), Carvana, Openlane, Manheim, Inc. and ACV Auctions Inc.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Manheim, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The largest national or regional vehicle auctioneers in the U.S. include RB Global (including its subsidiary Insurance Auto Auctions, Inc.), Carvana, Openlane, Manheim, Inc. and ACV Auctions Inc.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "LKQ Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The largest national dismantler in the U.S. is LKQ Corporation",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

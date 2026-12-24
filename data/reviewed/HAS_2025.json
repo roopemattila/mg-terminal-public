@@ -1,0 +1,13 @@
+{
+  "ticker": "HAS",
+  "filing_id": "0000046080-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Amazon.com, Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "In 2025, 2024, and 2023 the Company's largest customers were Amazon.com, Inc. and Wal-Mart, Inc. with sales to each of these customers amounting to 11% and 9% of consolidated net revenues in 2025, respectively.",
+     "confidence": 0.95, "share_pct": 11},
+    {"target": "Wal-Mart, Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "In 2025, 2024, and 2023 the Company's largest customers were Amazon.com, Inc. and Wal-Mart, Inc. with sales to each of these customers amounting to 11% and 9% of consolidated net revenues in 2025, respectively.",
+     "confidence": 0.95, "share_pct": 9}
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "ticker": "FOXA",
+  "filing_id": "0001628280-26-053960",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The Walt Disney Company",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "In fiscal 2026 and 2025, the Company leased production and office space on the FOX Studio Lot, which was predominantly utilized by The Walt Disney Company (“Disney”) until March of 2026.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Flutter Entertainment plc",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "Additionally, we own an equity stake in Flutter Entertainment plc",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Netflix",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "FOX Entertainment Studios also produces or co-produces original content for third parties including many of the leading SVOD services (Netflix, Amazon Prime Video and Apple TV)",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Prime Video",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "FOX Entertainment Studios also produces or co-produces original content for third parties including many of the leading SVOD services (Netflix, Amazon Prime Video and Apple TV)",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Apple TV",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "FOX Entertainment Studios also produces or co-produces original content for third parties including many of the leading SVOD services (Netflix, Amazon Prime Video and Apple TV)",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "CNN",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "FOX News' primary competition comes from the broadcast networks' national news divisions and cable news networks such as CNN and MS NOW.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MS NOW",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "FOX News' primary competition comes from the broadcast networks' national news divisions and cable news networks such as CNN and MS NOW.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ESPN",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "On a national level, the primary competitors to FS1, FS2, and the Big Ten Network are national cable networks ESPN, ESPN2, TNT, TBS, USA Network, CBS Sports Network and The CW Network",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TNT",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "On a national level, the primary competitors to FS1, FS2, and the Big Ten Network are national cable networks ESPN, ESPN2, TNT, TBS, USA Network, CBS Sports Network and The CW Network",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ABC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ABC, NBC and CBS each broadcast a significantly greater number of hours of programming than the FOX Network",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "NBC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ABC, NBC and CBS each broadcast a significantly greater number of hours of programming than the FOX Network",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "CBS",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ABC, NBC and CBS each broadcast a significantly greater number of hours of programming than the FOX Network",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

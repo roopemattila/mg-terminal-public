@@ -1,0 +1,13 @@
+{
+  "ticker": "HII",
+  "filing_id": "0001501585-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "General Dynamics", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our Newport News and Ingalls segments compete primarily with General Dynamics and, in the case of certain non-nuclear shipbuilding programs, smaller shipyards.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Electric Boat", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "As a subcontractor to Electric Boat, we leverage our Virginia class (SSN 774) experience to perform design work and build modules for the entire Columbia class (SSBN 826) submarine program.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

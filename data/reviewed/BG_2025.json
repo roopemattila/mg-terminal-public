@@ -1,0 +1,87 @@
+{
+  "ticker": "BG",
+  "filing_id": "0001628280-26-009842",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Archer Daniels Midland Co.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | Archer Daniels Midland Co. (\"ADM\"), Cargill Incorporated (\"Cargill\"), Louis Dreyfus Company B.V. (“Louis Dreyfus”), Wilmar International Limited (\"Wilmar\"), and COFCO International, as well as a variety of regional players in each region",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cargill Incorporated",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | Archer Daniels Midland Co. (\"ADM\"), Cargill Incorporated (\"Cargill\"), Louis Dreyfus Company B.V. (“Louis Dreyfus”), Wilmar International Limited (\"Wilmar\"), and COFCO International, as well as a variety of regional players in each region",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Louis Dreyfus Company B.V.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | Archer Daniels Midland Co. (\"ADM\"), Cargill Incorporated (\"Cargill\"), Louis Dreyfus Company B.V. (“Louis Dreyfus”), Wilmar International Limited (\"Wilmar\"), and COFCO International, as well as a variety of regional players in each region",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wilmar International Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | Archer Daniels Midland Co. (\"ADM\"), Cargill Incorporated (\"Cargill\"), Louis Dreyfus Company B.V. (“Louis Dreyfus”), Wilmar International Limited (\"Wilmar\"), and COFCO International, as well as a variety of regional players in each region",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "COFCO International",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | Archer Daniels Midland Co. (\"ADM\"), Cargill Incorporated (\"Cargill\"), Louis Dreyfus Company B.V. (“Louis Dreyfus”), Wilmar International Limited (\"Wilmar\"), and COFCO International, as well as a variety of regional players in each region",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fuji Oil Co. Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | ADM, AAK AB, Cargill, Fuji Oil Co. Ltd., and Wilmar, as well as a variety",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AAK AB",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | ADM, AAK AB, Cargill, Fuji Oil Co. Ltd., and Wilmar, as well as a variety",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CHS Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | ADM, Cargill, Louis Dreyfus, COFCO International, CHS Inc., and Olam Group Limited, as well as a variety",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Olam Group Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key Competitors | | ADM, Cargill, Louis Dreyfus, COFCO International, CHS Inc., and Olam Group Limited, as well as a variety",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bunge Chevron JV",
+      "relation_type": "investment",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We also have joint ventures with several partners, including the Bunge Chevron JV for manufacturing low lifecycle carbon intensity transportation fuels.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

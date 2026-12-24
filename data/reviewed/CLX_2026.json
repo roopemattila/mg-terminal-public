@@ -1,0 +1,15 @@
+{
+  "ticker": "CLX",
+  "filing_id": "0000021076-26-000034",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart Stores, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Net sales to the Company's largest customer, Walmart Stores, Inc. and its affiliates, were 26%, 27% and 25% of consolidated net sales for each of the fiscal years ended June 30, 2026, 2025 and 2024, respectively, and occurred across all of the Company's reportable segments.",
+      "confidence": 0.95,
+      "share_pct": 26.0
+    }
+  ]
+}

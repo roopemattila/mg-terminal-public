@@ -1,0 +1,135 @@
+{
+  "ticker": "CRWV",
+  "filing_id": "0001769628-26-000104",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Microsoft",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We recognized an aggregate of approximately 67% of our revenue from our top customer, Microsoft, for the year ended December 31, 2025.",
+      "confidence": 0.95,
+      "share_pct": 67.0
+    },
+    {
+      "target": "OpenAI",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In May 2025, we entered into a master services agreement with OpenAI OpCo, LLC (\"OpenAI\") and in September 2025, we entered into an order form under this master services agreement pursuant to which OpenAI has committed to pay us up to approximately $6.5 billion through May 31, 2031 and, as a result, we expect OpenAI to be a significant customer in future periods.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Meta Platforms, Inc.",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Similarly, in September 2025, we entered into an order form under an existing master services agreement pursuant to which Meta Platforms, Inc. (\"Meta\") initially committed to pay us up to approximately $14.2 billion through December 2031 and, as a result, we also expect Meta to be a significant customer in future periods.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, as a result of our obligations in our current customer contracts, all of the GPUs used in our infrastructure today are NVIDIA GPUs.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA Corporation",
+      "relation_type": "owner",
+      "section": "item8_financial_statements",
+      "evidence_text": "In January 2026, NVIDIA Corporation invested $2 billion in the Company's Class A common stock at a purchase price of $87.20 per share.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Magnetar",
+      "relation_type": "owner",
+      "section": "item8_financial_statements",
+      "evidence_text": "Magnetar was a related party of the Company through March 2025, as Magnetar-affiliated funds collectively held a significant equity interest in the Company and Magnetar had representation on the Company's Board.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Weights and Biases, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On May 5, 2025, the Company acquired all of the outstanding equity interests of Weights and Biases, Inc. (\"Weights & Biases\"), an AI developer platform.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Marimo",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "In October 2025, we also acquired Marimo, creator of the marimo notebook, an open-source, AI-native environment, to unify the generative AI development workflow and enable faster, smarter AI development.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "OpenPipe",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "And in September 2025, we acquired OpenPipe, a leading platform for training AI agents with RL.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Monolith AI Limited",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, in November 2025, we acquired Monolith AI Limited, a pioneer in applying artificial intelligence and high performance computing to solve complex physics and engineering challenges.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Key competitors that offer general purpose cloud computing services as part of a broader, diversified product portfolio include Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure), and Oracle, a number of which are also our current customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "CoreWeave clusters also use cutting edge CPUs, including AMD and Intel chips, to power compute-intensive projects and to help our customers get more out of GPU compute.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "CoreWeave clusters also use cutting edge CPUs, including AMD and Intel chips, to power compute-intensive projects and to help our customers get more out of GPU compute.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

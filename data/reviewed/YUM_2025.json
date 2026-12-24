@@ -1,0 +1,15 @@
+{
+ "ticker": "YUM",
+ "filing_id": "0001041061-26-000084",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "McLane Foodservice, Inc.",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "In the U.S., McLane Foodservice, Inc. is the distributor for the majority of items used in Company-owned restaurants and for a substantial number of franchisee restaurants.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

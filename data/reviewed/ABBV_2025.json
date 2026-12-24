@@ -1,0 +1,13 @@
+{
+  "ticker": "ABBV",
+  "filing_id": "0001551152-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "McKesson Corporation", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States.", "confidence": 0.9, "share_pct": null},
+    {"target": "Cardinal Health, Inc.", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States.", "confidence": 0.9, "share_pct": null},
+    {"target": "Cencora, Inc.", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "In 2025, three wholesale distributors (McKesson Corporation, Cardinal Health, Inc. and Cencora, Inc.) accounted for substantially all of AbbVie's pharmaceutical product sales in the United States.", "confidence": 0.9, "share_pct": null}
+  ]
+}

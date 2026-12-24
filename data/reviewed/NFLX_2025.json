@@ -1,0 +1,8 @@
+{
+  "ticker": "NFLX",
+  "filing_id": "0001065280-26-000034",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Amazon Web Services", "relation_type": "supplier", "section": "item1a_risk_factors", "evidence_text": "We rely upon Amazon Web Services to operate certain aspects of our service and any disruption of or interference with our use of the Amazon Web Services operation would impact our operations and our business would be adversely impacted.", "confidence": 0.97, "share_pct": null}
+  ]
+}

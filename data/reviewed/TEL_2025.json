@@ -1,0 +1,5 @@
+{"ticker":"TEL","filing_id":"0001104659-25-109150","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Yazaki","relation_type":"competitor","section":"item1_business","evidence_text":"The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.","confidence":0.9,"share_pct":null},
+{"target":"Aptiv","relation_type":"competitor","section":"item1_business","evidence_text":"The Transportation Solutions segment's major competitors include Yazaki, Aptiv, Sumitomo, Sensata, Honeywell, Molex, and Amphenol.","confidence":0.9,"share_pct":null},
+{"target":"Amphenol","relation_type":"competitor","section":"item1_business","evidence_text":"The Industrial Solutions segment competes primarily against Amphenol, Hubbell, Carlisle Companies, Integer Holdings, Molex, Omron, JST, and Korea Electric Terminal (KET).","confidence":0.9,"share_pct":null}
+]}

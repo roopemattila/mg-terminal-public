@@ -1,0 +1,9 @@
+{
+  "ticker": "SWK",
+  "filing_id": "0000093556-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Home Depot", "relation_type": "customer", "section": "item1_business", "evidence_text": "The Home Depot accounted for approximately 15% and 14% of the Company's consolidated net sales in 2025 and 2024, respectively, while Lowe's accounted for approximately 12% and 14% of the Company's consolidated net sales in 2025 and 2024, respectively.", "confidence": 0.95, "share_pct": 15},
+    {"target": "Lowe's", "relation_type": "customer", "section": "item1_business", "evidence_text": "The Home Depot accounted for approximately 15% and 14% of the Company's consolidated net sales in 2025 and 2024, respectively, while Lowe's accounted for approximately 12% and 14% of the Company's consolidated net sales in 2025 and 2024, respectively.", "confidence": 0.95, "share_pct": 12}
+  ]
+}

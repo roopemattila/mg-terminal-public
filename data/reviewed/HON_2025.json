@@ -1,0 +1,10 @@
+{
+  "ticker": "HON",
+  "filing_id": "0000773840-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Bombardier", "relation_type": "customer", "section": "document",
+     "evidence_text": "During the fourth quarter of 2024, our Commercial Aviation Original Equipment business entered into a strategic agreement with Bombardier (the Bombardier Agreement) to provide advanced technology for current and future Bombardier aircraft in avionics, propulsion, and satellite communications technologies.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

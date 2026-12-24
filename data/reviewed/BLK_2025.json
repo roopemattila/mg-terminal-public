@@ -1,0 +1,103 @@
+{
+  "ticker": "BLK",
+  "filing_id": "0001193125-26-071966",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Viridium",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Generation Life",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Securitize",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Upvest",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Avaloq",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Human Interest",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Circle",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Clarity AI",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Envestnet",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Acorns",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Scalable Capital",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "iCapital",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "minority investments in financial technology and digital distribution providers, data and whole portfolio capabilities including Viridium, Generation Life, Securitize, Upvest, Avaloq, Human Interest, Circle, Clarity AI, Envestnet, Acorns, Scalable Capital and iCapital.",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

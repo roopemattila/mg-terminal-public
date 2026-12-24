@@ -1,0 +1,103 @@
+{
+ "ticker": "SYF",
+ "filing_id": "0001601712-26-000006",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "American Express",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Bread Financial",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Capital One",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "JPMorgan Chase",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Citibank",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TD Bank",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Wells Fargo",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors for partners include major financial institutions such as American Express, Bread Financial, Capital One/Discover, JPMorgan Chase, Citibank, TD Bank and Wells Fargo, as well as",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Ally Financial",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete for deposits with traditional banks, including separately branded direct banking platforms of traditional banks, and other banks that have direct banking models similar to ours, such as Ally Financial, American Express, Barclays, Capital One, CIT, Citi, E-Trade and Marcus by Goldman Sachs.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Barclays",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete for deposits with traditional banks, including separately branded direct banking platforms of traditional banks, and other banks that have direct banking models similar to ours, such as Ally Financial, American Express, Barclays, Capital One, CIT, Citi, E-Trade and Marcus by Goldman Sachs.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "CIT",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete for deposits with traditional banks, including separately branded direct banking platforms of traditional banks, and other banks that have direct banking models similar to ours, such as Ally Financial, American Express, Barclays, Capital One, CIT, Citi, E-Trade and Marcus by Goldman Sachs.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "E-Trade",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete for deposits with traditional banks, including separately branded direct banking platforms of traditional banks, and other banks that have direct banking models similar to ours, such as Ally Financial, American Express, Barclays, Capital One, CIT, Citi, E-Trade and Marcus by Goldman Sachs.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Marcus by Goldman Sachs",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete for deposits with traditional banks, including separately branded direct banking platforms of traditional banks, and other banks that have direct banking models similar to ours, such as Ally Financial, American Express, Barclays, Capital One, CIT, Citi, E-Trade and Marcus by Goldman Sachs.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

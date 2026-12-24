@@ -1,0 +1,10 @@
+{
+  "ticker": "TSLA",
+  "work": "TSLA@2024",
+  "filing_id": "0001628280-25-003063",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Panasonic", "relation_type": "supplier", "section": "item1a_risk_factors", "evidence_text": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells.", "confidence": 0.95, "share_pct": null},
+    {"target": "Contemporary Amperex Technology Co. Limited (CATL)", "relation_type": "supplier", "section": "item1a_risk_factors", "evidence_text": "Currently, we rely on suppliers such as Panasonic and Contemporary Amperex Technology Co. Limited (CATL) for these cells.", "confidence": 0.95, "share_pct": null}
+  ]
+}

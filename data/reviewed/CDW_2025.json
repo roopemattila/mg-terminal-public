@@ -1,0 +1,71 @@
+{
+  "ticker": "CDW",
+  "filing_id": "0001402057-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell Technologies",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "HP Inc.",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "A significant portion of our sales are derived from products manufactured by Apple, Cisco, Dell Technologies, HP Inc., Lenovo, and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Ingram Micro",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In addition, purchases from two wholesale distributors, Ingram Micro and TD SYNNEX, represent over 25% of our total purchases.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TD SYNNEX",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In addition, purchases from two wholesale distributors, Ingram Micro and TD SYNNEX, represent over 25% of our total purchases.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

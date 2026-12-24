@@ -1,0 +1,55 @@
+{
+  "ticker": "UMC",
+  "filing_id": "0001193125-26-193757",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Texas Instruments",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "MediaTek",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Realtek",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Novatek",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our primary customers, in terms of our sales revenues, include premier integrated device manufacturers, such as Texas Instruments and Intel, plus leading fabless design companies, such as MediaTek, Realtek and Novatek.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "USCXM",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "After the completion of the transaction in July 2023, the Company and Hejian hold 100% of the shares of USCXM",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

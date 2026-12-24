@@ -1,0 +1,47 @@
+{
+ "ticker": "FANG",
+ "filing_id": "0001539838-26-000010",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Medallion Midstream",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "For the year ended December 31, 2025, four purchasers each accounted for more than 10% of our revenue: Medallion Midstream (16%), Shell Trading (USA) Company (“Shell”) (13%), Enterprise Crude Oil LLC (“Enterprise”) (12%) and Vitol Inc. (“Vitol”) (11%)",
+   "confidence": 0.95,
+   "share_pct": 16
+  },
+  {
+   "target": "Shell Trading (USA) Company",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "For the year ended December 31, 2025, four purchasers each accounted for more than 10% of our revenue: Medallion Midstream (16%), Shell Trading (USA) Company (“Shell”) (13%), Enterprise Crude Oil LLC (“Enterprise”) (12%) and Vitol Inc. (“Vitol”) (11%)",
+   "confidence": 0.95,
+   "share_pct": 13
+  },
+  {
+   "target": "Enterprise Crude Oil LLC",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "For the year ended December 31, 2025, four purchasers each accounted for more than 10% of our revenue: Medallion Midstream (16%), Shell Trading (USA) Company (“Shell”) (13%), Enterprise Crude Oil LLC (“Enterprise”) (12%) and Vitol Inc. (“Vitol”) (11%)",
+   "confidence": 0.95,
+   "share_pct": 12
+  },
+  {
+   "target": "Vitol Inc.",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "For the year ended December 31, 2025, four purchasers each accounted for more than 10% of our revenue: Medallion Midstream (16%), Shell Trading (USA) Company (“Shell”) (13%), Enterprise Crude Oil LLC (“Enterprise”) (12%) and Vitol Inc. (“Vitol”) (11%)",
+   "confidence": 0.95,
+   "share_pct": 11
+  },
+  {
+   "target": "Deep Blue Midland Basin LLC",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "We and Five Point Energy LLC currently anticipate collectively contributing $500 million in follow-on capital to fund future growth in our Deep Blue Midland Basin LLC joint venture projects and acquisitions",
+   "confidence": 0.75,
+   "share_pct": null
+  }
+ ]
+}

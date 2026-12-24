@@ -1,0 +1,87 @@
+{
+ "ticker": "F",
+ "filing_id": "0000037996-26-000015",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Novelis",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Novelis is a major aluminum supplier to Ford",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Ford Otosan",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Ford Otomotiv Sanayi Anonim Sirketi (“Ford Otosan”) - a joint venture in Türkiye among Ford (41%), the Koc Group of Türkiye (41%), and public investors (18%) that is the sole supplier to us of the Transit, Transit Custom, and Transit Courier commercial vehicles",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Ford Otomotiv Sanayi Anonim Sirketi",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "Ford Otomotiv Sanayi Anonim Sirketi (“Ford Otosan”) - a joint venture in Türkiye among Ford (41%), the Koc Group of Türkiye (41%), and public investors (18%)",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "AutoAlliance (Thailand) Co., Ltd.",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "AutoAlliance (Thailand) Co., Ltd. (“AAT”) - a 50/50 joint venture between Ford and Mazda that owns and operates a manufacturing plant in Rayong, Thailand",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "BlueOval SK, LLC",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "BlueOval SK, LLC (“BOSK”) - a 50/50 joint venture among Ford, SK On Co., Ltd. (“SK On”), and SK Battery America, Inc",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Changan Ford Automobile Corporation, Ltd.",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "Changan Ford Automobile Corporation, Ltd. (“CAF”) - a 50/50 joint venture between Ford and Chongqing Changan Automobile Co., Ltd.",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "Jiangling Motors Corporation, Limited",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "Jiangling Motors Corporation, Limited | 521 | | | 574 | | | 32",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Ionity Holding GmbH & Co. KG",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "Ionity Holding GmbH & Co. KG | 114 | | | 117 | | | 15",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "RouteOne, LLC",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "RouteOne, LLC | 50 | | | 56 | | | 30",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "FFS Finance South Africa (Pty) Limited",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "FFS Finance South Africa (Pty) Limited | 76 | | | 66 | | | 50",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

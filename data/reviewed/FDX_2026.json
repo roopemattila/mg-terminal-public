@@ -1,0 +1,10 @@
+{
+  "ticker": "FDX",
+  "filing_id": "0001048911-26-000105",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Boeing", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "We have several aircraft modernization programs led by the purchase of Boeing 777 Freighters (“B777F”).",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "KEY",
+  "filing_id": "0001628280-26-010546",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Scotiabank", "relation_type": "owner", "section": "item8_financial_statements",
+     "evidence_text": "On August 30, 2024, Scotiabank completed the initial purchase of 47,829,359 of KeyCorp's Common Shares with an investment of approximately $821 million in gross proceeds.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

@@ -1,0 +1,4 @@
+{"ticker":"XEL","filing_id":"0000072903-26-000009","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Google","relation_type":"customer","section":"item7_mdna","evidence_text":"In the first quarter of 2026, NSP-Minnesota entered into an electric service agreement to power a new Google data center in Minnesota.","confidence":0.85,"share_pct":null},
+{"target":"WYCO","relation_type":"investment","section":"item8_financial_statements","evidence_text":"Xcel Energy Inc. has a 50% ownership interest in WYCO.","confidence":0.9,"share_pct":null}
+]}

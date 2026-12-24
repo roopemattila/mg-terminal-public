@@ -1,0 +1,13 @@
+{
+  "ticker": "TGT",
+  "filing_id": "0000027419-26-000016",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Shipt", "relation_type": "subsidiary", "section": "item1a_risk_factors",
+     "evidence_text": "Our Shipt subsidiary, which facilitates delivery services (including same-day delivery to our guests)",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "CVS Pharmacy Inc.", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "Our lease and sublease portfolio consists mainly of operating leases with CVS Pharmacy Inc. (CVS) for space within our stores.",
+     "confidence": 0.7, "share_pct": null}
+  ]
+}

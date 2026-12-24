@@ -1,0 +1,10 @@
+{
+  "ticker": "EME",
+  "filing_id": "0000105634-26-000025",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Miller Electric Company", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "On February 3, 2025, we completed the acquisition of Miller Electric Company (“Miller Electric”), a leading electrical contractor, for total cash consideration of approximately $876.8 million.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

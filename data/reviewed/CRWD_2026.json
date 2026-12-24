@@ -1,0 +1,8 @@
+{
+  "ticker": "CRWD",
+  "filing_id": "0001535527-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Amazon Web Services", "relation_type": "supplier", "section": "item1a_risk_factors", "evidence_text": "We rely on third-party data centers, such as Amazon Web Services, and our own colocation data centers to host and operate our Falcon platform", "confidence": 0.95, "share_pct": null}
+  ]
+}

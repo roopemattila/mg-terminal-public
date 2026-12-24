@@ -1,0 +1,5 @@
+{"ticker":"TRMB","filing_id":"0000864749-26-000015","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Jabil","relation_type":"supplier","section":"item1_business","evidence_text":"We outsource the manufacturing of many of our hardware products to our key contract manufacturing partners, which include Jabil and Benchmark Electronics Inc.","confidence":0.9,"share_pct":null},
+{"target":"Benchmark Electronics Inc.","relation_type":"supplier","section":"item1_business","evidence_text":"We outsource the manufacturing of many of our hardware products to our key contract manufacturing partners, which include Jabil and Benchmark Electronics Inc.","confidence":0.9,"share_pct":null},
+{"target":"Platform Science","relation_type":"investment","section":"item1_business","evidence_text":"On February 8, 2025, we completed the sale of our global transportation telematics (“Mobility”) business to Platform Science, Inc. (“Platform Science”) resulting in our ownership, or rights to acquire ownership of 32","confidence":0.7,"share_pct":null}
+]}

@@ -1,0 +1,31 @@
+{
+  "ticker": "SAP",
+  "filing_id": "0001104659-26-020058",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "SmartRecruiters",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In September, SAP completed the acquisition of SmartRecruiters, a leading provider of enterprise-grade talent acquisition software.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "WalkMe",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "The amounts of revenue and profit or loss of the WalkMe business acquired in 2024 since the acquisition date were included in our Consolidated Income Statements for 2024",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "LeanIX",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "The amounts of revenue and profit or loss of the LeanIX business acquired in 2023 since the acquisition date were included in our Consolidated Income Statements for 2023",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

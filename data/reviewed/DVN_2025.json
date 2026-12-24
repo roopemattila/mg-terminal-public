@@ -1,0 +1,31 @@
+{
+  "ticker": "DVN",
+  "filing_id": "0001193125-26-056485",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "WaterBridge",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Devon received approximately 14% of the equity interests in WaterBridge in connection with these transactions. Devon accounts for its investment in WaterBridge under the equity method.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fervo",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In 2024, Devon invested approximately $117 million in Fervo, a company that generates energy from geothermal wells. The investment allows Devon to exercise significant influence over Fervo, and the investment is accounted for under the equity method of accounting.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Catalyst",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Devon has an interest in Catalyst, which is a joint venture with an affiliate of Howard Energy Partners, LLC (“HEP”), to develop oil gathering and natural gas processing infrastructure in the Stateline area of the Delaware Basin. Under the terms of the arrangement, Devon and an affiliate of HEP each have a 50% voting interest in the joint venture legal entity, and HEP serves as the operator.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

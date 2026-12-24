@@ -1,0 +1,23 @@
+{
+ "ticker": "JBL",
+ "filing_id": "0001628280-25-045293",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amazon",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "During fiscal year 2025, the Company provided manufacturing services to Amazon's home security business.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Rebound Technologies Group Holdings Limited",
+   "relation_type": "subsidiary",
+   "section": "item7_mdna",
+   "evidence_text": "On September 1, 2025, we completed the acquisition of Rebound Technologies Group Holdings Limited (“Rebound Technologies”) for cash consideration transferred of $134 million",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

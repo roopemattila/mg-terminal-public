@@ -1,0 +1,15 @@
+{
+  "ticker": "FLEX",
+  "filing_id": "0000866374-26-000012",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Amazon.com, Inc.",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "On August 15, 2025, we issued a warrant (the “Warrant”) to Amazon.com NV Investment Holdings LLC, a wholly-owned subsidiary of Amazon.com, Inc. (“Parent”) to purchase up to an aggregate of 3,859,851 ordinary shares of the Company (“Warrant Shares”) at an exercise price of $51.29 per share. The Warrant allows for cashless exercise and expires on August 15, 2030. The Warrant Shares are subject to vesting based on qualifying payments (as defined in the Warrant) for the purchase of all products and services by or on behalf of Parent and its affiliates over the term of the Warrant. The expense associated with the Warrant Shares will be recorded as a deduction to revenue as the customer purchases products and services over the vesting period.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

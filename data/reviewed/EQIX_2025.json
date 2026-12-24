@@ -1,0 +1,8 @@
+{
+  "ticker": "EQIX",
+  "filing_id": "0001101239-26-000032",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "TIM NextGen DC Corporation", "relation_type": "subsidiary", "section": "item7_mdna", "evidence_text": "We completed our acquisition of all outstanding shares of TIM NextGen DC Corporation, consisting of three data centers in the Philippines, for total purchase consideration of $183 million.", "confidence": 0.85, "share_pct": null}
+  ]
+}

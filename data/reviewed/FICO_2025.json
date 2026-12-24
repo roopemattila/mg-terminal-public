@@ -1,0 +1,159 @@
+{
+ "ticker": "FICO",
+ "filing_id": "0000814547-25-000030",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Experian",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "During fiscal 2025, 2024 and 2023, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 51%, 45% and 41% of our total revenues, respectively.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "TransUnion",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "During fiscal 2025, 2024 and 2023, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 51%, 45% and 41% of our total revenues, respectively.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Equifax",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "During fiscal 2025, 2024 and 2023, revenues generated from our agreements with Experian, TransUnion and Equifax collectively accounted for 51%, 45% and 41% of our total revenues, respectively.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "VantageScore",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Primary competitors among outside suppliers of scoring models are the three major consumer reporting agencies in the U.S. and Canada, which are also our partners in offering our scoring solutions, and VantageScore (a joint venture entity established by the three major U.S. consumer reporting agencies), which is selling a credit scoring product competitive with our products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "CRIF Ratings",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Additional competitors include consumer reporting agencies outside the U.S. like CRIF Ratings, which operates in the European Union, and other data providers like LexisNexis and ChoicePoint, some of which also are our partners.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "LexisNexis",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Additional competitors include consumer reporting agencies outside the U.S. like CRIF Ratings, which operates in the European Union, and other data providers like LexisNexis and ChoicePoint, some of which also are our partners.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Credit Karma",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian and TransUnion, some of which are also our partners.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Credit Sesame",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian and TransUnion, some of which are also our partners.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Experian",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian and TransUnion, some of which are also our partners.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TransUnion",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we compete with other direct to consumer credit and identity services such as Credit Karma, Credit Sesame, Experian and TransUnion, some of which are also our partners.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Nice Actimize",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Pegasystems",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "BAE Systems Applied Intelligence",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "SAS",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "ACI Worldwide",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "IBM",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Feedzai",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Featurespace",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fraud solutions market for banking, we compete primarily with Nice Actimize, Experian, Pegasystems, BAE Systems Applied Intelligence, SAS, ACI Worldwide, IBM, Feedzai and Featurespace.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Equifax",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the customer origination market, we compete with Experian, Equifax, Moody's, Meridian Link, and CGI, among others.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

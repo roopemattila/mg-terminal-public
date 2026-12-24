@@ -1,0 +1,15 @@
+{
+ "ticker": "OKE",
+ "filing_id": "0001039684-26-000006",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Matterhorn",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "15% ownership interest in Matterhorn, a bidirectional pipeline, which has capacity to transport 2.5 Bcf/d of natural gas from the Waha Hub to Katy, Texas.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

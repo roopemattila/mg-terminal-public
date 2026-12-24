@@ -1,0 +1,22 @@
+{
+  "ticker": "NEM",
+  "filing_id": "0001164727-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Standard Chartered", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Standard Chartered | $ | 6,009 | | | 27 | % |",
+     "confidence": 0.9, "share_pct": 27},
+    {"target": "JPMorgan Chase", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "JPMorgan Chase | $ | 2,499 | | | 11 | % |",
+     "confidence": 0.9, "share_pct": 11},
+    {"target": "Pueblo Viejo", "relation_type": "investment", "section": "item1a_risk_factors",
+     "evidence_text": "Newmont is also exposed to non-managed investments related to its joint venture interest in Pueblo Viejo Mine (40% owned) and Norte Abierto Project (50% owned), and NuevaUnión Project (50% owned)",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Nevada Gold Mines", "relation_type": "investment", "section": "item1_business",
+     "evidence_text": "The Company's 13 reportable segments consist of each of its 12 mining operations that it manages and its 38.5% proportionate interest in Nevada Gold Mines (\"NGM\"), which it does not directly manage",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Lundin Gold", "relation_type": "investment", "section": "item1_business",
+     "evidence_text": "The Company acquired a 32% interest in Lundin Gold through the Newcrest transaction, which is accounted for as an equity method investment on a quarterly lag",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

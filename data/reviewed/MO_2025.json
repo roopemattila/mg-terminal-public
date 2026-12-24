@@ -1,0 +1,31 @@
+{
+ "ticker": "MO",
+ "filing_id": "0000764180-26-000017",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Anheuser-Busch InBev SA/NV",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "At December 31, 2025, we had investments in Anheuser-Busch InBev SA/NV (“ABI”) and Cronos Group Inc. (“Cronos”).",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Cronos Group Inc.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "At December 31, 2025, we had investments in Anheuser-Busch InBev SA/NV (“ABI”) and Cronos Group Inc. (“Cronos”).",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Horizon Innovations LLC",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "At December 31, 2025, we owned a 75% economic interest in Horizon Innovations LLC (“Horizon”), a joint venture with JTI (US) Holding, Inc. (“JTIUH”), a subsidiary of Japan Tobacco Inc., which owned the remaining 25% economic interest.",
+   "confidence": 0.75,
+   "share_pct": null
+  }
+ ]
+}

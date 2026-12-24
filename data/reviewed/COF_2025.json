@@ -1,0 +1,15 @@
+{
+  "ticker": "COF",
+  "filing_id": "0000927628-26-000024",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Discover",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On May 18, 2025, we completed the acquisition of Discover in an all-stock transaction as outlined in the Merger Agreement dated February 19, 2024.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

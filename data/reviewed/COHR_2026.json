@@ -1,0 +1,23 @@
+{
+  "ticker": "COHR",
+  "filing_id": "0000820318-26-000020",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "NVIDIA",
+      "relation_type": "owner",
+      "section": "item1_business",
+      "evidence_text": "On March 2, 2026, NVIDIA made a $2 billion investment in the Company through the purchase of shares of the Company's Common Stock.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "The non-exclusive agreement includes a multi-billion-dollar purchase commitment with NVIDIA, as well as future access and capacity rights for advanced laser and optical networking products.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

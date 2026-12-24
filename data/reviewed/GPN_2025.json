@@ -1,0 +1,23 @@
+{
+  "ticker": "GPN",
+  "filing_id": "0001123360-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Worldpay",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On January 9, 2026, we acquired 100% of Worldpay Holdco, LLC (“Worldpay”) from Fidelity National Information Services, Inc. (“FIS”) and affiliates of GTCR LLC (“GTCR”) and divested our Issuer Solutions business to FIS. Worldpay is an industry-leading payments technology and solutions company.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "China UnionPay Data Services",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We have equity method investments, including a 45% interest in China UnionPay Data Services Co., Ltd., which we account for using the equity method of accounting.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

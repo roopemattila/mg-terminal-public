@@ -1,0 +1,15 @@
+{
+ "ticker": "MLM",
+ "filing_id": "0001193125-26-059193",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Premier Magnesia, LLC",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "On July 25, 2025, the Company acquired Premier Magnesia, LLC (Premier), a privately-owned producer and distributor of magnesia-based products.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

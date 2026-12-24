@@ -1,0 +1,55 @@
+{
+  "ticker": "LMT",
+  "filing_id": "0001628280-26-004195",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The Boeing Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Boeing Company, General Dynamics, L3Harris Technologies, Northrop Grumman, and RTX Corporation are some of our primary competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "General Dynamics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Boeing Company, General Dynamics, L3Harris Technologies, Northrop Grumman, and RTX Corporation are some of our primary competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "L3Harris Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Boeing Company, General Dynamics, L3Harris Technologies, Northrop Grumman, and RTX Corporation are some of our primary competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Northrop Grumman",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Boeing Company, General Dynamics, L3Harris Technologies, Northrop Grumman, and RTX Corporation are some of our primary competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "RTX Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Boeing Company, General Dynamics, L3Harris Technologies, Northrop Grumman, and RTX Corporation are some of our primary competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "United Launch Alliance",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "Operating profit for our Space business segment includes our share of earnings for our investment in United Launch Alliance (ULA), which provides expendable launch services to the U.S. Government and commercial customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

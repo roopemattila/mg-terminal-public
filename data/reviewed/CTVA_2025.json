@@ -1,0 +1,22 @@
+{
+  "ticker": "CTVA",
+  "filing_id": "0001755672-26-000004",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "BASF", "relation_type": "competitor", "section": "document",
+     "evidence_text": "The company's key competitors include BASF, Bayer, FMC, Syngenta and ChemChina, as well as companies trading in generic crop protection chemicals and regional seed companies.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Bayer", "relation_type": "competitor", "section": "document",
+     "evidence_text": "The company's key competitors include BASF, Bayer, FMC, Syngenta and ChemChina, as well as companies trading in generic crop protection chemicals and regional seed companies.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "FMC", "relation_type": "competitor", "section": "document",
+     "evidence_text": "The company's key competitors include BASF, Bayer, FMC, Syngenta and ChemChina, as well as companies trading in generic crop protection chemicals and regional seed companies.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Syngenta", "relation_type": "competitor", "section": "document",
+     "evidence_text": "The company's key competitors include BASF, Bayer, FMC, Syngenta and ChemChina, as well as companies trading in generic crop protection chemicals and regional seed companies.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "ChemChina", "relation_type": "competitor", "section": "document",
+     "evidence_text": "The company's key competitors include BASF, Bayer, FMC, Syngenta and ChemChina, as well as companies trading in generic crop protection chemicals and regional seed companies.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

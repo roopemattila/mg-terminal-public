@@ -1,0 +1,47 @@
+{
+  "ticker": "KIM",
+  "filing_id": "0001193125-26-060760",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The TJX Companies",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "At December 31, 2025, the Company's five largest tenants were The TJX Companies, Ross Stores, Burlington Stores, Inc., Amazon/Whole Foods Market, and Albertsons Companies, Inc., which represented 3.8%, 1.9%, 1.8%, 1.8% and 1.7%, respectively, of the Company's annualized base rental revenues, including the proportionate share of annualized base rental revenues from properties in which the Company has less than a 100% economic interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Ross Stores",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "At December 31, 2025, the Company's five largest tenants were The TJX Companies, Ross Stores, Burlington Stores, Inc., Amazon/Whole Foods Market, and Albertsons Companies, Inc., which represented 3.8%, 1.9%, 1.8%, 1.8% and 1.7%, respectively, of the Company's annualized base rental revenues, including the proportionate share of annualized base rental revenues from properties in which the Company has less than a 100% economic interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Burlington Stores, Inc.",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "At December 31, 2025, the Company's five largest tenants were The TJX Companies, Ross Stores, Burlington Stores, Inc., Amazon/Whole Foods Market, and Albertsons Companies, Inc., which represented 3.8%, 1.9%, 1.8%, 1.8% and 1.7%, respectively, of the Company's annualized base rental revenues, including the proportionate share of annualized base rental revenues from properties in which the Company has less than a 100% economic interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon/Whole Foods Market",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "At December 31, 2025, the Company's five largest tenants were The TJX Companies, Ross Stores, Burlington Stores, Inc., Amazon/Whole Foods Market, and Albertsons Companies, Inc., which represented 3.8%, 1.9%, 1.8%, 1.8% and 1.7%, respectively, of the Company's annualized base rental revenues, including the proportionate share of annualized base rental revenues from properties in which the Company has less than a 100% economic interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Albertsons Companies, Inc.",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "At December 31, 2025, the Company's five largest tenants were The TJX Companies, Ross Stores, Burlington Stores, Inc., Amazon/Whole Foods Market, and Albertsons Companies, Inc., which represented 3.8%, 1.9%, 1.8%, 1.8% and 1.7%, respectively, of the Company's annualized base rental revenues, including the proportionate share of annualized base rental revenues from properties in which the Company has less than a 100% economic interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

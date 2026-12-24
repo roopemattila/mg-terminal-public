@@ -1,0 +1,95 @@
+{
+ "ticker": "AES",
+ "filing_id": "0000874761-26-000063",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amazon",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Bellefield 1 | | US-CA | | Solar | | 500 | | 75 | % | | 2025 | | 2040 | | Amazon |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Microsoft",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-MO | | Solar | | 250 | | | 75 | % | | 2025 | | 2040 | | Microsoft |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Google",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Andes Solar 4 | | Chile | | Solar | | 211 | | | 51 | % | | 2023-2024 | | 2026-2042 | | Google, Various |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Apple",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-VA | | Solar | | 485 | | | 50 | % | | 2020-2021 | | 2035 | | Apple, Akamai, Etsy, Microsoft |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Akamai",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-VA | | Solar | | 485 | | | 50 | % | | 2020-2021 | | 2035 | | Apple, Akamai, Etsy, Microsoft |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Etsy",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-VA | | Solar | | 485 | | | 50 | % | | 2020-2021 | | 2035 | | Apple, Akamai, Etsy, Microsoft |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Constellation Energy Generation",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-VA | | Solar | | 175 | | | 75 | % | | 2022 | | 2036 | | Constellation Energy Generation |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "KER Toki",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "St. Nikola | | Bulgaria | | Wind | | 156 | | | 89 | % | | 2010 | | 2026 | | KER Toki |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Southern California Edison",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-CA | | Energy Storage | | 82 | | | 100 | % | | 2024 | | 2044 | | Southern California Edison |",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "APS",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "| | US-AZ | | Energy Storage | | 59 | | | 75 | % | | 2024 | | 2044 | | APS |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "NEK",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "AES Maritza's entire power output is contracted with NEK, the state-owned public electricity supplier, independent energy producer, and trading company.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

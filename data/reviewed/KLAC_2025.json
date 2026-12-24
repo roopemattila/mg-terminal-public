@@ -1,0 +1,64 @@
+{
+  "ticker": "KLAC",
+  "work": "KLAC@2025",
+  "filing_id": "0000319201-25-000024",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company Limited",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "For the fiscal years ended June 30, 2025, 2024 and 2023, the following customers each accounted for more than 10% of total revenues, primarily in the Semiconductor Process Control segment: | | | | | | | | | | | | | | | Fiscal Year Ended June 30, | 2025 | | 2024 | | 2023 | Taiwan Semiconductor Manufacturing Company Limited | | Taiwan Semiconductor Manufacturing Company Limited | | Taiwan Semiconductor Manufacturing Company Limited | | | | | Samsung Electronics Co., Ltd. | | | | | | | | | | | Sales, Service and Marketing Our sales, service and marketing efforts aim to build deep long-term relationships with our customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics Co., Ltd.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "For the fiscal years ended June 30, 2025, 2024 and 2023, the following customers each accounted for more than 10% of total revenues, primarily in the Semiconductor Process Control segment: | | | | | | | | | | | | | | | Fiscal Year Ended June 30, | 2025 | | 2024 | | 2023 | Taiwan Semiconductor Manufacturing Company Limited | | Taiwan Semiconductor Manufacturing Company Limited | | Taiwan Semiconductor Manufacturing Company Limited | | | | | Samsung Electronics Co., Ltd. | | | | | | | | | | | Sales, Service and Marketing Our sales, service and marketing efforts aim to build deep long-term relationships with our customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Materials, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Technologies Corporation, Onto Innovation, Inc. and Lasertec, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ASML Holding N.V.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Technologies Corporation, Onto Innovation, Inc. and Lasertec, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hitachi High-Technologies Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Technologies Corporation, Onto Innovation, Inc. and Lasertec, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Onto Innovation, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Technologies Corporation, Onto Innovation, Inc. and Lasertec, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lasertec, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In each of our product markets, we have many competitors, including companies such as Applied Materials, Inc., ASML Holding N.V., Hitachi High-Technologies Corporation, Onto Innovation, Inc. and Lasertec, Inc., some of which may have greater financial, research, engineering, manufacturing and marketing resources than we have.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

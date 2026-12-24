@@ -1,0 +1,71 @@
+{
+  "ticker": "CMCSA",
+  "filing_id": "0001628280-26-004994",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Verizon",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We offer a wireless service primarily using our MVNO rights to provide the service over Verizon's wireless network to customers, and beginning in 2026, over T-Mobile's wireless network to business customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "T-Mobile",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We offer a wireless service primarily using our MVNO rights to provide the service over Verizon's wireless network to customers, and beginning in 2026, over T-Mobile's wireless network to business customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lumen",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Certain wireline telecommunications companies, such as AT&T, Lumen and Verizon in the United States and BT and Virgin Media O2 in the United Kingdom, have built and are continuing to build fiber-based wireline network infrastructure",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Verizon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Certain wireline telecommunications companies, such as AT&T, Lumen and Verizon in the United States and BT and Virgin Media O2 in the United Kingdom, have built and are continuing to build fiber-based wireline network infrastructure",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Virgin Media O2",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Certain wireline telecommunications companies, such as AT&T, Lumen and Verizon in the United States and BT and Virgin Media O2 in the United Kingdom, have built and are continuing to build fiber-based wireline network infrastructure",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "T-Mobile",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Various wireless companies, such as AT&T, T-Mobile and Verizon, offer internet services using a variety of wireless technologies, including 5G fixed wireless networks",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Netflix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "subscription-based services, such as Disney+ and Netflix, that offer online services that enable internet streaming and downloading of movies, television shows and other video programming",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Xumo",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "and Xumo, our consolidated streaming platform joint venture with Charter Communications",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

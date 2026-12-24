@@ -1,0 +1,119 @@
+{
+ "ticker": "STZ",
+ "filing_id": "0000016918-26-000011",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Reyes Beer Division entities",
+   "relation_type": "customer",
+   "section": "item8_financial_statements",
+   "evidence_text": "Reyes Beer Division entities | | | | | |\nNet sales | 27.5 | % |",
+   "confidence": 0.85,
+   "share_pct": 27.5
+  },
+  {
+   "target": "Southern Glazer's Wine and Spirits",
+   "relation_type": "customer",
+   "section": "item8_financial_statements",
+   "evidence_text": "Southern Glazer's Wine and Spirits | | | | | |\nNet sales | 6.7 | % |",
+   "confidence": 0.85,
+   "share_pct": 6.7
+  },
+  {
+   "target": "Owens-Illinois",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "we are a partner in an equally-owned joint venture with Owens-Illinois, one of the leading manufacturers of glass containers in the world. The joint venture owns a state-of-the-art Glass Plant adjacent to our Nava Brewery. The Glass Plant supplies approximately 60% of the total annual glass bottle supply for our beer brands.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Anheuser-Busch InBev",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Beer | Anheuser-Busch InBev, The Boston Beer Company, Heineken, Mark Anthony, Molson Coors |",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "The Boston Beer Company",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Beer | Anheuser-Busch InBev, The Boston Beer Company, Heineken, Mark Anthony, Molson Coors |",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Heineken",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Beer | Anheuser-Busch InBev, The Boston Beer Company, Heineken, Mark Anthony, Molson Coors |",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Mark Anthony",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Beer | Anheuser-Busch InBev, The Boston Beer Company, Heineken, Mark Anthony, Molson Coors |",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Molson Coors",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Beer | Anheuser-Busch InBev, The Boston Beer Company, Heineken, Mark Anthony, Molson Coors |",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Deutsch Family Wine & Spirits",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Duckhorn Portfolio",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "GALLO",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Treasury Wine Estates",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "The Wine Group",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Wagner Family of Wine",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Wine | Deutsch Family Wine & Spirits, Duckhorn Portfolio, GALLO, Treasury Wine Estates, The Wine Group, Wagner Family of Wine",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

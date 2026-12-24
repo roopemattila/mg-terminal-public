@@ -1,0 +1,11 @@
+{
+  "ticker": "ES",
+  "filing_id": "0001628280-26-008461",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Hydro-Québec", "relation_type": "supplier", "section": "item8_financial_statements", "evidence_text": "NSTAR Electric entered into a 20-year power purchase agreement for the purchase of renewable hydroelectric energy and renewable energy attributes from Hydro-Québec.", "confidence": 0.9, "share_pct": null},
+    {"target": "Tennessee Gas Pipeline Company", "relation_type": "supplier", "section": "item1_business", "evidence_text": "NSTAR Gas and EGMA purchase transportation, storage, and balancing services from Tennessee Gas Pipeline Company and Algonquin Gas Transmission Company, as well as other upstream pipelines that transport natural gas from major natural gas producing regions in the U.S., including the Gulf Coast, Mid-continent region, and Appalachian Shale (as well as Ontario, Canada specific to EGMA), which supply to the final delivery points in the NSTAR Gas and EGMA service areas.", "confidence": 0.85, "share_pct": null},
+    {"target": "Algonquin Gas Transmission Company", "relation_type": "supplier", "section": "item1_business", "evidence_text": "NSTAR Gas and EGMA purchase transportation, storage, and balancing services from Tennessee Gas Pipeline Company and Algonquin Gas Transmission Company, as well as other upstream pipelines that transport natural gas from major natural gas producing regions in the U.S., including the Gulf Coast, Mid-continent region, and Appalachian Shale (as well as Ontario, Canada specific to EGMA), which supply to the final delivery points in the NSTAR Gas and EGMA service areas.", "confidence": 0.85, "share_pct": null},
+    {"target": "Algonquin Gas Transmission, LLC", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "Natural Gas Pipeline - Algonquin Gas Transmission, LLC | 15%", "confidence": 0.75, "share_pct": null}
+  ]
+}

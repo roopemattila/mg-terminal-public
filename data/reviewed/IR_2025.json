@@ -1,0 +1,127 @@
+{
+ "ticker": "IR",
+ "filing_id": "0001628280-26-008617",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Atlas Copco",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Flowserve",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "IDEX Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Kaeser Compressors",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Kaishan Group Co., Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Elgi Equipments Limited",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors in sales of compression, vacuum and blower products include Atlas Copco, Flowserve, IDEX Corporation, Kaeser Compressors, Kaishan Group Co., Ltd. and Elgi Equipments Limited.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Dover",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Graco",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "KNF Neuberger",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Netzsch",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "NOV",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sartorius",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SPX Flow",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Thermo Fisher Scientific",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Watson-Marlow",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our primary competitors include Dover, Graco, IDEX Corporation, KNF Neuberger, Netzsch, NOV, Sartorius, SPX Flow, Thermo Fisher Scientific, and Watson-Marlow,",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

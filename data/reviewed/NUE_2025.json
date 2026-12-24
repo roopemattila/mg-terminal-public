@@ -1,0 +1,15 @@
+{
+  "ticker": "NUE",
+  "filing_id": "0001193125-26-071575",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "NuMit LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Nucor owns a 50% economic and voting interest in NuMit LLC (“NuMit”).",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

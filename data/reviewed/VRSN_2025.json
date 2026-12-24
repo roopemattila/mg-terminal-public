@@ -1,0 +1,71 @@
+{
+  "ticker": "VRSN",
+  "filing_id": "0001014473-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "CentralNic",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "DENIC eG",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "GoDaddy",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Identity Digital",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nominet",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Public Interest Registry (PIR)",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Radix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Among our competitors operating gTLD and ccTLD registries are CentralNic, China Internet Network, DENIC eG, GoDaddy, Google, Identity Digital, Information Center (CNNIC), Nominet, Public Interest Registry (PIR), Radix, and .xyz.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

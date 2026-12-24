@@ -1,0 +1,10 @@
+{
+  "ticker": "BAX",
+  "filing_id": "0001628280-26-007733",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Vantive", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "Pursuant to the Kidney Care MSA, our sales to Vantive are recognized in net sales in the consolidated statements of income (loss).",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "ticker": "MOS",
+ "filing_id": "0001285785-26-000017",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Ma'aden",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "During 2025 and 2024, we had unrealized gains on the Ma'aden shares of $317.4 million and $28.3 million, respectively.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Canpotex, Limited",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "During 2025, 2024 and 2023, sales to Canpotex were $1.2 billion, $884.3 million and $1.3 billion, respectively.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Fospar, S.A.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "We also have a 62% ownership interest in Fospar, S.A. (“Fospar”).",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

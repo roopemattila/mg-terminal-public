@@ -1,0 +1,63 @@
+{
+ "ticker": "AOS",
+ "filing_id": "0000091142-26-000008",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Lowe's",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "our customers include four of the six largest national hardware and home center chains, including a long-standing exclusive relationship with Lowe's where we sell A. O. Smith branded products.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Rheem",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our principal water heating and boiler competitors in North America include Rheem, Bradford White, Rinnai, Aerco and Navien.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Bradford White",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our principal water heating and boiler competitors in North America include Rheem, Bradford White, Rinnai, Aerco and Navien.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Rinnai",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our principal water heating and boiler competitors in North America include Rheem, Bradford White, Rinnai, Aerco and Navien.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Navien",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our principal water heating and boiler competitors in North America include Rheem, Bradford White, Rinnai, Aerco and Navien.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Haier/Casarte",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors in China in the water heater market segment are Haier/Casarte, Midea/COLMO, and Rinnai.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Midea/COLMO",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "Our primary competitors in China in the water heater market segment are Haier/Casarte, Midea/COLMO, and Rinnai.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

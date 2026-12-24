@@ -1,0 +1,10 @@
+{
+  "ticker": "PODD",
+  "filing_id": "0001145197-26-000028",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Medtronic Diabetes", "relation_type": "competitor", "section": "item1a_risk_factors", "evidence_text": "We compete with established companies that produce insulin pumps, such as Medtronic Diabetes, a division of Medtronic plc (which division is being spun out into a new, independent publicly traded company), Tandem Diabetes Care Inc., as well as emerging companies like Beta Bionics Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "Tandem Diabetes Care Inc.", "relation_type": "competitor", "section": "item1a_risk_factors", "evidence_text": "We compete with established companies that produce insulin pumps, such as Medtronic Diabetes, a division of Medtronic plc (which division is being spun out into a new, independent publicly traded company), Tandem Diabetes Care Inc., as well as emerging companies like Beta Bionics Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "Beta Bionics Inc.", "relation_type": "competitor", "section": "item1a_risk_factors", "evidence_text": "We compete with established companies that produce insulin pumps, such as Medtronic Diabetes, a division of Medtronic plc (which division is being spun out into a new, independent publicly traded company), Tandem Diabetes Care Inc., as well as emerging companies like Beta Bionics Inc.", "confidence": 0.85, "share_pct": null}
+  ]
+}

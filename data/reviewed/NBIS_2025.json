@@ -1,0 +1,191 @@
+{
+  "ticker": "NBIS",
+  "filing_id": "0001104659-26-052948",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Microsoft",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Subject to the satisfaction of deployment and availability of the Microsoft GPU Services, Microsoft has committed to pay the Group fees under the Microsoft Agreement estimated to be up to $17,392.9, irrespective of actual utilization of the GPU capacity, including aggregate upfront payments of approximately $6,958.1, with the remaining consideration invoiced monthly over the service terms of the respective tranches through October 2031.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Meta",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "On March 16, 2026, the Group entered into a long-term AI infrastructure supply agreement with Meta.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Our strong relationships with NVIDIA and OEM partners support our ability to consistently provide the latest and most advanced GPU technology available in the marketplace.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA Corporation",
+      "relation_type": "owner",
+      "section": "document",
+      "evidence_text": "On March 11, 2026, the Group entered into a securities purchase agreement with NVIDIA Corporation (“NVIDIA”), pursuant to which the Group agreed to sell, in a private placement, a pre-funded warrant (the “Warrant”) to purchase an aggregate of 21,065,396 Class A shares, par value €0.01 per share (the “Warrant Shares”), for aggregate gross proceeds of approximately $2.0 billion.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ClickHouse",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "We hold a significant minority stake in ClickHouse, an open-source, column-oriented, database management system provider that was spun off from the group in September 2021.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Toloka",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Consequently, Toloka Group was deconsolidated from the Company's financial statements, and the Company's retained share in Toloka was reclassified as an equity method investment under ASC 323 for the investment in common stock, while the investment in preferred stock was accounted for under ASC 321 using the measurement alternative.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tavily",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "| ● | Agentic Services – In February 2026, we acquired Tavily, an agentic search provider serving large enterprises and AI technology companies.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Avride Holding Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On February 27, 2025, the Company effected a corporate reorganization of the Avride group, pursuant to which Avride Holding Inc., a Delaware corporation and subsidiary of Nebius Group N.V., became the intermediate holding company of the Avride group.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TripleTen",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Nebius Group includes Nebius as well two distinct businesses that operate under separate brands: Avride, a leading developer of autonomous vehicles and delivery robots; and TripleTen, a leading edtech platform reskilling people for careers in tech.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Uber",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "In 2024, Avride signed a multiyear partnership with Uber to deploy its autonomous vehicles and delivery robots for Uber and Uber Eats in the US.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Grubhub",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Avride has also partnered with Grubhub, deploying its sidewalk robots for last-mile deliveries at the Ohio State University campus.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Mitsui Fudosan",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Avride continues to expand its presence beyond campuses and food delivery to include use cases in supermarkets at H-E-B and, in Japan, the company is providing autonomous retail logistics deliveries for Mitsui Fudosan at the country's largest outlet mall.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "As a full-stack AI cloud provider, we face competition from cloud computing providers that are scaling AI-specific offerings, such as Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure) and Oracle.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "As a full-stack AI cloud provider, we face competition from cloud computing providers that are scaling AI-specific offerings, such as Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure) and Oracle.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "As a full-stack AI cloud provider, we face competition from cloud computing providers that are scaling AI-specific offerings, such as Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure) and Oracle.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "As a full-stack AI cloud provider, we face competition from cloud computing providers that are scaling AI-specific offerings, such as Amazon (AWS), Google (Google Cloud Platform), Microsoft (Azure) and Oracle.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "CoreWeave",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "This group of competitors includes CoreWeave, Crusoe, and Lambda Labs, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Crusoe",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "This group of competitors includes CoreWeave, Crusoe, and Lambda Labs, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lambda Labs",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "This group of competitors includes CoreWeave, Crusoe, and Lambda Labs, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fireworks AI",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Solutions such as Token Factory may face competition from AI-native inference-as-a-service solutions such as Fireworks AI and Together AI.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Together AI",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Solutions such as Token Factory may face competition from AI-native inference-as-a-service solutions such as Fireworks AI and Together AI.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Waymo",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, Avride competes with other major developers of self-driving technologies, including Waymo, Zoox, and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Zoox",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, Avride competes with other major developers of self-driving technologies, including Waymo, Zoox, and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

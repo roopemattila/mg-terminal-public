@@ -1,0 +1,15 @@
+{
+ "ticker": "SNPS",
+ "filing_id": "0000883241-25-000028",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "NVIDIA Corporation",
+   "relation_type": "owner",
+   "section": "item8_financial_statements",
+   "evidence_text": "In December 2025, we entered into a securities purchase agreement for a private placement with NVIDIA Corporation, pursuant to which we sold an aggregate of approximately 4.8 million shares of our common stock at a price of $414.79 per share for net proceeds of $2.0 billion.",
+   "confidence": 0.95,
+   "share_pct": null
+  }
+ ]
+}

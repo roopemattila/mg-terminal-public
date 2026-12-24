@@ -1,0 +1,63 @@
+{
+  "ticker": "GFS",
+  "filing_id": "0001709048-26-000022",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Mubadala",
+      "relation_type": "owner",
+      "section": "document",
+      "evidence_text": "Mubadala beneficially owns, in the aggregate, approximately 81% of our outstanding ordinary shares.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company, Limited",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Key competitors include Taiwan Semiconductor Manufacturing Company, Limited (“TSMC”), United Microelectronics Corporation (“UMC”) and Semiconductor Manufacturing International Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "United Microelectronics Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Key competitors include Taiwan Semiconductor Manufacturing Company, Limited (“TSMC”), United Microelectronics Corporation (“UMC”) and Semiconductor Manufacturing International Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Semiconductor Manufacturing International Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Key competitors include Taiwan Semiconductor Manufacturing Company, Limited (“TSMC”), United Microelectronics Corporation (“UMC”) and Semiconductor Manufacturing International Corporation.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Texas Instruments, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We also compete with the foundry operation services of some IDMs, such as Texas Instruments, Inc. (“Texas Instruments”), Samsung Electronics Co., Ltd. (“Samsung”) and, more recently, Intel.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We also compete with the foundry operation services of some IDMs, such as Texas Instruments, Inc. (“Texas Instruments”), Samsung Electronics Co., Ltd. (“Samsung”) and, more recently, Intel.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We also compete with the foundry operation services of some IDMs, such as Texas Instruments, Inc. (“Texas Instruments”), Samsung Electronics Co., Ltd. (“Samsung”) and, more recently, Intel.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

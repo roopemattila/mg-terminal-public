@@ -1,0 +1,111 @@
+{
+ "ticker": "SBAC",
+ "filing_id": "0001034054-26-000002",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "American Tower Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competition Domestic Site Leasing – In the U.S., our primary competitors for our site leasing activities are (1) large independent tower companies including American Tower Corporation and Crown Castle International; (2) a number of regional independent tower owners; (3) wireless service providers that own and operate their own towers and lease, or may in the future decide to lease, antenna space to other providers; (4) owners and operators of alternative facilities such as rooftops, outdoor and indoor distributed antenna system (“DAS”) networks, billboards, utility poles, and electric transmission towers; and (5) owners and operators of alternative wireless technology systems and architectures.",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "Crown Castle International",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competition Domestic Site Leasing – In the U.S., our primary competitors for our site leasing activities are (1) large independent tower companies including American Tower Corporation and Crown Castle International; (2) a number of regional independent tower owners; (3) wireless service providers that own and operate their own towers and lease, or may in the future decide to lease, antenna space to other providers; (4) owners and operators of alternative facilities such as rooftops, outdoor and indoor distributed antenna system (“DAS”) networks, billboards, utility poles, and electric transmission towers; and (5) owners and operators of alternative wireless technology systems and architectures.",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "T-Mobile",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "T-Mobile | | | | 31.1%",
+   "confidence": 0.95,
+   "share_pct": 31.1
+  },
+  {
+   "target": "AT&T Wireless",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "AT&T Wireless | | | | 20.3%",
+   "confidence": 0.95,
+   "share_pct": 20.3
+  },
+  {
+   "target": "Verizon Wireless",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Verizon Wireless | | | | 15.1%",
+   "confidence": 0.95,
+   "share_pct": 15.1
+  },
+  {
+   "target": "EchoStar",
+   "relation_type": "customer",
+   "section": "item1a_risk_factors",
+   "evidence_text": "In December 2025, EchoStar defaulted on its payment obligations to us and such default has continued into 2026.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Telefonica",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Claro",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "TIM",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Tigo",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "MTN",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Vodacom",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Entel",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Airtel Tanzania | Liberty Technologies | Telefonica | C Spire (f/k/a Cellular South) | MTN | Tigo | Claro | Rain | TIM | Entel | SouthernLinc | Vodacom | GIT | Telkom | YAS",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

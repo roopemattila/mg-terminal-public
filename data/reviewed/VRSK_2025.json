@@ -1,0 +1,23 @@
+{
+  "ticker": "VRSK",
+  "filing_id": "0001437749-26-004452",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Simplitium Limited",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On April 2, 2025, we completed the acquisition of 100 percent of the stock of Nasdaq subsidiary Simplitium Limited (\"Simplitium\") for a cash purchase price of $19.7 million.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SuranceBay, LLC",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On July 17, 2025, we completed the acquisition of SuranceBay, LLC (\"SuranceBay\"), a leading provider of producer licensing, onboarding, appointment and compliance solutions for the life and annuity industry for $163.1 million in cash, of which $2.7 million represents indemnity escrows.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

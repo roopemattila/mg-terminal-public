@@ -1,0 +1,135 @@
+{
+  "ticker": "TSM",
+  "filing_id": "0001628280-26-025362",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "VIS",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 27.6% of the equity interest in VIS.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "VIS",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "In 2025, we had total purchases of NT$878 million (US$28 million) from VIS, representing 0.1% of our total cost of revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SSMC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 38.8% of the equity interest in SSMC.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "SSMC",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "In 2025, we had total purchases of NT$4,113 million (US$131 million) from SSMC, representing 0.3% of our total cost of revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "GUC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 34.8% of the equity interest in GUC.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "GUC",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "In 2025, we had total sales of NT$31,094 million (US$991 million) to GUC, representing 0.8% of our total revenue.",
+      "confidence": 0.9,
+      "share_pct": 0.8
+    },
+    {
+      "target": "Xintec",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 41.0% of the equity interest in Xintec.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Xintec",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "In 2025, we incurred total manufacturing expenses of NT$5,448 million (US$174 million) from Xintec, representing 0.4% of our total cost of revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "VisEra Technologies",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 67.2% of the equity interest in VisEra Technologies.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "JASM",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned approximately 72.6% of the equity interest in JASM.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ESMC",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned 70.0% of the equity interest in ESMC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC Arizona",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In November 2020, we established TSMC Arizona (of which the manufacturing entity is Fab 21), a wholly-owned subsidiary that is expected to be primarily engaged in the manufacture and sale of integrated circuits.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC China",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In August 2003, we established TSMC China (of which the manufacturing entity is Fab 10)",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC Nanjing",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In May 2016, we established TSMC Nanjing (of which the manufacturing entity is Fab 16), a wholly-owned subsidiary primarily engaged in the manufacture and sale of integrated circuits.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC Washington",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of February 28, 2026, we owned 100% of the equity interest in TSMC Washington.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC Global",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "TSMC Global is a wholly-owned subsidiary primarily engaged in corporate treasury investment activities.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

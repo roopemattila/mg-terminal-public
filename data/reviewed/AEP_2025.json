@@ -1,0 +1,47 @@
+{
+ "ticker": "AEP",
+ "filing_id": "0000004904-26-000013",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Transource Energy LLC",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Transource Energy LLC, and its subsidiaries Transource Missouri, Transource West Virginia, Transource Maryland, Transource Pennsylvania and Transource Oklahoma are consolidated joint ventures by AEP.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Midcontinent Grid Solutions, LLC",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Midcontinent Grid Solutions, LLC | | Wisconsin | | 2034 | | 50%",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Prairie Wind Transmission, LLC",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Prairie Wind Transmission, LLC | | Kansas | | 2014 | | 25%",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Pioneer Transmission, LLC",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Pioneer Transmission, LLC | | Indiana | | 2018 | | 50%",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Valley Link Transmission Company, LLC",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Valley Link Transmission Company, LLC | | Maryland, Virginia and West Virginia | | 2029 | | 31.1%",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

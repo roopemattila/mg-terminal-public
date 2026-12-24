@@ -1,0 +1,11 @@
+{
+  "ticker": "TTWO",
+  "filing_id": "0001628280-26-037434",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Apple", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Sales to our five largest customers during the fiscal year ended March 31, 2026, accounted for 80.6% of our net revenue, with Apple, Sony, Google, and Microsoft each accounting for more than 10.0% of our net revenue.", "confidence": 0.9, "share_pct": null},
+    {"target": "Sony", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Sales to our five largest customers during the fiscal year ended March 31, 2026, accounted for 80.6% of our net revenue, with Apple, Sony, Google, and Microsoft each accounting for more than 10.0% of our net revenue.", "confidence": 0.9, "share_pct": null},
+    {"target": "Google", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Sales to our five largest customers during the fiscal year ended March 31, 2026, accounted for 80.6% of our net revenue, with Apple, Sony, Google, and Microsoft each accounting for more than 10.0% of our net revenue.", "confidence": 0.9, "share_pct": null},
+    {"target": "Microsoft", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Sales to our five largest customers during the fiscal year ended March 31, 2026, accounted for 80.6% of our net revenue, with Apple, Sony, Google, and Microsoft each accounting for more than 10.0% of our net revenue.", "confidence": 0.9, "share_pct": null}
+  ]
+}

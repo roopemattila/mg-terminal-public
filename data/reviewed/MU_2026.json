@@ -1,0 +1,25 @@
+{
+  "ticker": "MU",
+  "filing_id": "0000723125-26-000023",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Samsung Electronics", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "SK hynix", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "Kioxia Holdings Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "Sandisk Corporation", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "ChangXin Memory Technologies", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null},
+    {"target": "Yangtze Memory Technologies", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "We face intense competition in the semiconductor memory and storage markets from a number of companies, including Samsung Electronics Co., Ltd.; SK hynix Inc.; Kioxia Holdings Corporation; Sandisk Corporation; ChangXin Memory Technologies, Inc. (“CXMT”); and Yangtze Memory Technologies Co., Ltd. (“YMTC”).",
+     "confidence": 0.97, "share_pct": null}
+  ]
+}

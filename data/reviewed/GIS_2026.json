@@ -1,0 +1,31 @@
+{
+  "ticker": "GIS",
+  "filing_id": "0001628280-26-046466",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Walmart Inc. and its affiliates (Walmart) accounted for 22 percent of our consolidated net sales",
+      "confidence": 0.95,
+      "share_pct": 22
+    },
+    {
+      "target": "Cereal Partners Worldwide",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "We have a 50 percent interest in Cereal Partners Worldwide (CPW), which manufactures and markets ready-to-eat cereal products in",
+      "confidence": 0.95,
+      "share_pct": 50
+    },
+    {
+      "target": "Häagen-Dazs Japan, Inc.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "We also have a 50 percent interest in Häagen-Dazs Japan, Inc. (HDJ). This joint venture manufactures and markets Häagen-Dazs ice",
+      "confidence": 0.95,
+      "share_pct": 50
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "ticker": "CINF",
+  "filing_id": "0000020286-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The Cincinnati Insurance Company",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Cincinnati Financial Corporation owns 100% of four subsidiaries: The Cincinnati Insurance Company (Cincinnati Insurance), Cincinnati Global Underwriting Ltd.SM (Cincinnati Global), CSU Producer Resources Inc. and CFC Investment Company.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "CSU Producer Resources Inc.",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Cincinnati Financial Corporation owns 100% of four subsidiaries: The Cincinnati Insurance Company (Cincinnati Insurance), Cincinnati Global Underwriting Ltd.SM (Cincinnati Global), CSU Producer Resources Inc. and CFC Investment Company.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "CFC Investment Company",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Cincinnati Financial Corporation owns 100% of four subsidiaries: The Cincinnati Insurance Company (Cincinnati Insurance), Cincinnati Global Underwriting Ltd.SM (Cincinnati Global), CSU Producer Resources Inc. and CFC Investment Company.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "The Cincinnati Casualty Company",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Our standard market property casualty insurance group includes two of those subsidiaries – The Cincinnati Casualty Company and The Cincinnati Indemnity Company.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "The Cincinnati Indemnity Company",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Our standard market property casualty insurance group includes two of those subsidiaries – The Cincinnati Casualty Company and The Cincinnati Indemnity Company.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "The Cincinnati Life Insurance Company",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "Other subsidiaries of The Cincinnati Insurance Company include: The Cincinnati Life Insurance Company (Cincinnati Life), which provides life insurance policies and fixed annuities; and The Cincinnati Specialty Underwriters Insurance Company (Cincinnati Specialty Underwriters), which offers excess and surplus lines insurance products.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

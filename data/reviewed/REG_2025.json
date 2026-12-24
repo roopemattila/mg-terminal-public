@@ -1,0 +1,47 @@
+{
+  "ticker": "REG",
+  "filing_id": "0001193125-26-051668",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Publix",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Publix | | | 67 | | | | 5.8 | % | | | 2.9 | %",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TJX Companies, Inc.",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "TJX Companies, Inc. | | | 76 | | | | 3.6 | % | | | 2.7 | %",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Albertsons Companies, Inc.",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Albertsons Companies, Inc. | | | 52 | | | | 4.1 | % | | | 2.7 | %",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon/Whole Foods",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Amazon/Whole Foods | | | 39 | | | | 2.6 | % | | | 2.5 | %",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Kroger Co.",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Kroger Co. | | | 51 | | | | 5.9 | % | | | 2.5 | %",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

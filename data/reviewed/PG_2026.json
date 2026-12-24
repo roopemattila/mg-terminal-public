@@ -1,0 +1,10 @@
+{
+  "ticker": "PG",
+  "filing_id": "0000080424-26-000103",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Walmart Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Sales to Walmart Inc. and its affiliates represent approximately 16% of our total sales in 2026, 2025 and 2024.",
+     "confidence": 0.95, "share_pct": 16}
+  ]
+}

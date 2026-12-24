@@ -1,0 +1,4 @@
+{"ticker":"WEC","filing_id":"0000783325-26-000018","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"American Transmission Company","relation_type":"investment","section":"item1_business","evidence_text":"We have an approximately 60% equity interest in ATC (an electric transmission company operating in Illinois, Michigan, Minnesota, and Wisconsin).","confidence":0.9,"share_pct":null},
+{"target":"Tilden","relation_type":"customer","section":"item7_mdna","evidence_text":"Our iron ore mine customer, Tilden, is exempt from this 10% cap based on current law, but Tilden is required under a long-term agreement to purchase electric power from UMERC through March 2039.","confidence":0.9,"share_pct":null}
+]}

@@ -1,0 +1,23 @@
+{
+  "ticker": "PEP",
+  "filing_id": "0000077476-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "In 2025, sales to Walmart Inc. (Walmart) and its affiliates, including Sam's Club (Sam's), represented approximately 14% of our consolidated net revenue",
+      "confidence": 0.97,
+      "share_pct": 14.0
+    },
+    {
+      "target": "Celsius",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "On August 28, 2025, we consummated a transaction with Celsius, pursuant to which we acquired convertible preferred shares",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

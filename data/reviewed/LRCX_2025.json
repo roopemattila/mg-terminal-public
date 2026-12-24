@@ -1,0 +1,80 @@
+{
+  "ticker": "LRCX",
+  "work": "LRCX@2025",
+  "filing_id": "0000707549-25-000075",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Samsung Electronics Company, Ltd.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our most significant customers during the fiscal years ending June 29, 2025, June 30, 2024, and June 25, 2023 included Samsung Electronics Company, Ltd. and Taiwan Semiconductor Manufacturing Company.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our most significant customers during the fiscal years ending June 29, 2025, June 30, 2024, and June 25, 2023 included Samsung Electronics Company, Ltd. and Taiwan Semiconductor Manufacturing Company.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Materials, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd., and our primary competitors in the wet clean market are Screen Holding Co., Ltd.; Semes Co., Ltd.; and Tokyo Electron, Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hitachi, Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd., and our primary competitors in the wet clean market are Screen Holding Co., Ltd.; Semes Co., Ltd.; and Tokyo Electron, Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tokyo Electron, Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd., and our primary competitors in the wet clean market are Screen Holding Co., Ltd.; Semes Co., Ltd.; and Tokyo Electron, Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Screen Holding Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd., and our primary competitors in the wet clean market are Screen Holding Co., Ltd.; Semes Co., Ltd.; and Tokyo Electron, Ltd.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Semes Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the etch market, our primary competitors are Applied Materials, Inc.; Hitachi, Ltd.; and Tokyo Electron, Ltd., and our primary competitors in the wet clean market are Screen Holding Co., Ltd.; Semes Co., Ltd.; and Tokyo Electron, Ltd.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ASM International",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For ALD and PECVD, we also compete against ASM International and Wonik IPS.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Wonik IPS",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For ALD and PECVD, we also compete against ASM International and Wonik IPS.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

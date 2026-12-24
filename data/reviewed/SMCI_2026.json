@@ -1,0 +1,135 @@
+{
+  "ticker": "SMCI",
+  "filing_id": "0001375365-26-000022",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We work closely with NVIDIA, Intel and AMD, among others, to develop products that are compatible with the latest generation of industry-standard technologies under development.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We work closely with NVIDIA, Intel and AMD, among others, to develop products that are compatible with the latest generation of industry-standard technologies under development.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We work closely with NVIDIA, Intel and AMD, among others, to develop products that are compatible with the latest generation of industry-standard technologies under development.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ablecom",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Ablecom also coordinates the manufacturing of chassis for us.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Compuware",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We outsource to Compuware a portion of our design activities and a significant part of our manufacturing of subassemblies, particularly power supplies.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Compuware",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Compuware also serves as a non-exclusive authorized distributor of our products and, from time to time, as our sales representative.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "The complaint alleged that certain Samsung memory products contained in Company's products infringed several Netlist patents.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Micron",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "On August 11, 2026, Netlist filed a similar complaint with the USITC against Micron and certain downstream customers, including the Company, alleging that certain Micron memory products infringe Netlist patents and seeking a limited exclusion order, cease-and-desist orders and a bond.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Leadtek",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "We engaged in transactions whereby we sold servers worth $1.2 million, $0.7 million, and $1.4 million to Leadtek during the fiscal years ended June 30, 2026, 2025 and 2024, respectively.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Quanta Computer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wiwynn Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

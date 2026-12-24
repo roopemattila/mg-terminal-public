@@ -1,0 +1,47 @@
+{
+  "ticker": "AZN",
+  "filing_id": "0001104659-26-019130",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Alexion",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In 2021, the Group acquired Alexion, a rare disease business based in the United States.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sanofi",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Beyfortus sales in the US decreased by 21% to $184 million (2024: $232 million; 2023: $87 million), comprised of sales to Sanofi.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Fuse Biosciences (Cayman) Limited",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "On 22 May 2024, AstraZeneca entered into an agreement with Fuse Biosciences (Cayman) Limited to acquire equity. Under the terms of the agreement, AstraZeneca contributed $11m in initial funds, holds 25% board representation, and holds an 18.75% interest in the associate entity.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cellectis S.A.",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "On 1 November 2023, AstraZeneca entered into an agreement with Cellectis S.A., a clinical-stage biotechnology company, to accelerate the development of next generation therapeutics in areas of high unmet medical need, including oncology, immunology and rare diseases.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wuxi AstraZeneca-CICC Venture Capital Partnership (Limited Partnership)",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "The agreement resulted in the formation of a new entity, Wuxi AstraZeneca-CICC Venture Capital Partnership (Limited Partnership). AstraZeneca holds a 22% interest in the associate entity and has contributed $74m in cumulative funds to date.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

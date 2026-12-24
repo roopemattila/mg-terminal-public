@@ -1,0 +1,71 @@
+{
+  "ticker": "PM",
+  "filing_id": "0001628280-26-005939",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Altria Group, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc, Japan Tobacco Inc., Imperial Brands plc",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "British American Tobacco plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc, Japan Tobacco Inc., Imperial Brands plc",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Japan Tobacco Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc, Japan Tobacco Inc., Imperial Brands plc",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Imperial Brands plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors in our industry include Altria Group, Inc., British American Tobacco plc, Japan Tobacco Inc., Imperial Brands plc",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "JSC TK Megapolis",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "PMI holds a 23% equity interest in JSC TK Megapolis",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Emirati Investors-TA (FZC)",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "PMI holds a 49% equity interest in United Arab Emirates-based Emirati Investors-TA (FZC)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Eastern Company",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In May 2024, PMI acquired an indirect economic interest of 14.7% in Eastern Company",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Société des Tabacs Algéro-Emiratie",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "PMI holds an approximate 25% economic interest in Société des Tabacs Algéro-Emiratie",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

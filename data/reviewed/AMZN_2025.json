@@ -1,0 +1,13 @@
+{
+  "ticker": "AMZN",
+  "filing_id": "0001018724-26-000004",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Anthropic", "relation_type": "investment", "section": "document",
+     "evidence_text": "From Q3 2023 to Q4 2024, we invested $5.3 billion in convertible notes from Anthropic, which are classified as available-for-sale and as Level 3 assets",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "One Medical", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "we acquired 1Life Healthcare, Inc. (One Medical), for cash consideration of approximately $3.5 billion, net of cash acquired",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "ticker": "UBER",
+  "filing_id": "0001543151-26-000015",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Careem Technologies",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "we received two seats on Careem Technologies' board and retained an approximately 42% equity ownership interest consisting of common stock in Careem Technologies.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Delivery Hero",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In May 2024, we paid $300 million to purchase approximately 8.4 million newly issued ordinary shares of Delivery Hero.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Didi",
+      "relation_type": "investment",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As a result, a significant portion of our assets includes minority ownership positions, including in Didi, Grab, and Aurora.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Grab",
+      "relation_type": "investment",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As a result, a significant portion of our assets includes minority ownership positions, including in Didi, Grab, and Aurora.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Aurora",
+      "relation_type": "investment",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As a result, a significant portion of our assets includes minority ownership positions, including in Didi, Grab, and Aurora.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Waabi",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "a $179 million net unrealized gain on our Waabi investment",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Lucid",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "a $155 million net unrealized loss on our Lucid investment",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Lucid",
+      "relation_type": "supplier",
+      "section": "item7_mdna",
+      "evidence_text": "In July 2025, we agreed to purchase, or have our designated fleet operators purchase, a minimum of 20,000 Lucid vehicles equipped with Nuro's Level 4 autonomous driving systems over a six-year period following the start of production, which is targeted for 2026.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Cornershop",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, through our acquisition of Cornershop, a provider of online grocery delivery in several countries including Mexico and Chile, we expanded our Delivery offering to grocery delivery.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Transplace",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In November 2021, our subsidiary Uber Freight acquired Transplace, expanding Uber Freight's business through Transplace's expertise in transportation management.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Bolt",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other ridesharing companies for Drivers and Riders, including Bolt, Didi, Lyft, and Ola.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Didi",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other ridesharing companies for Drivers and Riders, including Bolt, Didi, Lyft, and Ola.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lyft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other ridesharing companies for Drivers and Riders, including Bolt, Didi, Lyft, and Ola.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Ola",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other ridesharing companies for Drivers and Riders, including Bolt, Didi, Lyft, and Ola.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Waymo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "There are also a number of companies developing and introducing autonomous vehicles and technologies that either are competing with us or may compete with us in the future, including Alphabet (Waymo), Amazon (Zoox), and Tesla.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Zoox",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "There are also a number of companies developing and introducing autonomous vehicles and technologies that either are competing with us or may compete with us in the future, including Alphabet (Waymo), Amazon (Zoox), and Tesla.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Tesla",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "There are also a number of companies developing and introducing autonomous vehicles and technologies that either are competing with us or may compete with us in the future, including Alphabet (Waymo), Amazon (Zoox), and Tesla.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

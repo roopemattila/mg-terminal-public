@@ -1,0 +1,31 @@
+{
+  "ticker": "BF-B",
+  "filing_id": "0000014693-26-000024",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Bacardi Limited", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Becle S.A.B. de C.V.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Davide Campari-Milano N.V.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Diageo PLC", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "LVMH Moët Hennessy Louis Vuitton SE", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Pernod Ricard SA", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Rémy Cointreau", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Suntory Global Spirits", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our competitors include major global spirits companies, such as Bacardi Limited, Becle S.A.B. de C.V., Davide Campari-Milano N.V., Diageo PLC, LVMH Moët Hennessy Louis Vuitton SE, Pernod Ricard SA, Rémy Cointreau, and Suntory Global Spirits.",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

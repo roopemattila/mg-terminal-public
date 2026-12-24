@@ -1,0 +1,263 @@
+{
+  "ticker": "GEN",
+  "filing_id": "0000849399-26-000017",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bitdefender",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ESET",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "F-Secure",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Kaspersky",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Malwarebytes",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "McAfee",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Trend Micro",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Webroot",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro and Webroot.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Aura",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Brave",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "DuckDuckGo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "IPVanish",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Kape",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Mozilla",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nord Security",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Proton",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla, Nord Security and Proton.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Equifax",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Experian",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TransUnion",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Allstate",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Generali",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intuit",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bankrate",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Chime",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dave",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "LendingTree",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NerdWallet",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Robinhood",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SoFi",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Secure Financial Wellness: Our principal competitors in this segment include Bankrate, Chime, Dave, Intuit (Credit Karma), LendingTree, NerdWallet, Robinhood and SoFi.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

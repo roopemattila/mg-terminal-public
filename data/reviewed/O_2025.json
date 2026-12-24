@@ -1,0 +1,159 @@
+{
+ "ticker": "O",
+ "filing_id": "0000726728-26-000011",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "7-Eleven",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "7-Eleven | | 812 | | | 3.3 | % |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Dollar General",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Dollar General | | 1,797 | | | 3.2 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Walgreens",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Walgreens | | 400 | | | 3.1 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Family Dollar",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Family Dollar | | 1,257 | | | 2.6 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Life Time Fitness",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Life Time Fitness | | 41 | | | 2.1 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "EG Group",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "EG Group | | 414 | | | 2.0 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "(B&Q) Kingfisher",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "(B&Q) Kingfisher | | 70 | | | 2.0 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Wynn Resorts",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Wynn Resorts | | 1 | | | 1.9 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "FedEx",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "FedEx | | 81 | | | 1.8 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Asda",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Asda | | 41 | | | 1.6 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sainsbury's",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Sainsbury's | | 40 | | | 1.5 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "BJ's Wholesale Club",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "BJ's Wholesale Club | | 45 | | | 1.5 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Tesco",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Tesco | | 30 | | | 1.4 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Tractor Supply",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Tractor Supply | | 243 | | | 1.4 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "CVS Pharmacy",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "CVS Pharmacy | | 208 | | | 1.1 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Home Depot",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Home Depot | | 41 | | | 1.1 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Carrefour",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Carrefour | | 37 | | | 1.0 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "LA Fitness",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "LA Fitness | | 59 | | | 1.0 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Wal-Mart / Sam's Club",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Wal-Mart / Sam's Club | | 62 | | | 1.0 | |",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

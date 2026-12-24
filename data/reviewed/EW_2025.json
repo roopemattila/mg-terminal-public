@@ -1,0 +1,39 @@
+{
+  "ticker": "EW",
+  "filing_id": "0001099800-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Innovalve Bio Medical Ltd",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On October 1, 2024, the Company acquired all the remaining outstanding shares of Innovalve Bio Medical Ltd. (“Innovalve”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Endotronix",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On August 19, 2024, the Company acquired all the remaining outstanding shares of Endotronix, Inc. (“Endotronix”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Medtronic",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe that we are a leading global competitor in each of our product lines. In TAVR, our primary competitors include Medtronic plc (“Medtronic”) and Abbott Laboratories (“Abbott”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Abbott",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In TMTT, our primary competitor is Abbott, and there are a considerable number of large and small companies with development efforts in these fields.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

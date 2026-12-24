@@ -1,0 +1,39 @@
+{
+  "ticker": "BIIB",
+  "filing_id": "0000875045-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Eli Lilly and Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "A competing product, KISUNLA, a treatment for early symptomatic Alzheimer's disease that was developed by Eli Lilly and Company, was approved in the U.S. in 2024 and in the E.U. in 2025.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Eisai",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We currently have a supply agreement with Eisai to manufacture LEQEMBI drug substance and drug product through the end of 2031",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Eisai",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Contract manufacturing revenue includes LEQEMBI inventory produced for Eisai",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "City Therapeutics",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "invested $30.0 million in exchange for a City Therapeutics convertible note, representing a minority equity interest in City Therapeutics, if converted.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

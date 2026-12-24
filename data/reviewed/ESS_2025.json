@@ -1,0 +1,13 @@
+{
+  "ticker": "ESS",
+  "filing_id": "0000920522-26-000003",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Wesco I", "relation_type": "investment", "section": "document", "evidence_text": "The Company has a 58% interest in Wesco I, which is accounted for using the equity method of accounting.", "confidence": 0.8, "share_pct": null},
+    {"target": "Wesco III", "relation_type": "investment", "section": "document", "evidence_text": "The Company has a 50% interest in Wesco III, which is accounted for using the equity method of accounting.", "confidence": 0.85, "share_pct": null},
+    {"target": "Wesco IV", "relation_type": "investment", "section": "document", "evidence_text": "The Company has a 65.1% interest in Wesco IV, which is accounted for using the equity method of accounting.", "confidence": 0.8, "share_pct": null},
+    {"target": "Wesco V", "relation_type": "investment", "section": "document", "evidence_text": "(2)Wesco V, LLC, a joint venture in which the Company owns a 50.0% interest, sold one of its apartment home communities for a total contract price of $94.9 million.", "confidence": 0.85, "share_pct": null},
+    {"target": "Wesco VI", "relation_type": "investment", "section": "document", "evidence_text": "The Company has a 50% interest in Wesco VI, which is accounted for using the equity method of accounting.", "confidence": 0.85, "share_pct": null},
+    {"target": "BEX IV", "relation_type": "investment", "section": "document", "evidence_text": "The Company has a 50.1% interest in BEX IV, which is accounted for using the equity method of accounting.", "confidence": 0.8, "share_pct": null}
+  ]
+}

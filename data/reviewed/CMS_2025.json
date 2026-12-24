@@ -1,0 +1,15 @@
+{
+  "ticker": "CMS",
+  "filing_id": "0000811156-26-000004",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "MCV Partnership",
+      "relation_type": "supplier",
+      "section": "item7_mdna",
+      "evidence_text": "in September 2025, Consumers entered into a new 10‑year PPA with the MCV Partnership for the purchase of up to 1,240 MW of capacity and associated energy from the MCV Facility, effective June 1, 2030.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

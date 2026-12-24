@@ -1,0 +1,63 @@
+{
+ "ticker": "AEE",
+ "filing_id": "0001002910-26-000009",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Panhandle Eastern Pipe Line Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Trunkline Gas Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Natural Gas Pipeline Company of America",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Mississippi River Transmission Corporation",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Northern Border Pipeline Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Spire MoGas Pipeline",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Texas Eastern Transmission Corporation",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Ameren Missouri and Ameren Illinois primarily use Panhandle Eastern Pipe Line Company, Trunkline Gas Company, Natural Gas Pipeline Company of America, Mississippi River Transmission Corporation, Northern Border Pipeline Company, Spire MoGas Pipeline, and Texas Eastern Transmission Corporation interstate pipeline systems to transport natural gas to their systems.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

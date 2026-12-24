@@ -1,0 +1,287 @@
+{
+ "ticker": "FTNT",
+ "filing_id": "0001262039-26-000007",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Check Point Software Technologies Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cisco Systems, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "CrowdStrike Holdings, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "F5 Networks, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Hewlett-Packard Enterprise",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Huawei Technologies Co., Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Microsoft Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Netskope Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Palo Alto Networks, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SonicWALL, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sophos Group Plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Zscaler, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Among others, our competitors include Check Point Software Technologies Ltd. (“Check Point”), Cisco Systems, Inc. (“Cisco”), CrowdStrike Holdings, Inc. (“CrowdStrike”), F5 Networks, Inc. (“F5 Networks”), Hewlett-Packard Enterprise (“HPE”), Huawei Technologies Co., Ltd. (“Huawei”), Microsoft Corporation (“Microsoft”), Netskope Inc. (“Netskope”), Palo Alto Networks, Inc. (“Palo Alto Networks”), SonicWALL, Inc. (“SonicWALL”), Sophos Group Plc (“Sophos”) and Zscaler, Inc. (“Zscaler”).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Accton Technology",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Our current manufacturing partners include Accton Technology (“Accton”), IBASE Technology, Inc. (“IBASE”), Micro-Star International Co. (“Micro-Star”), Senao Networks, Inc. (“Senao”), Wistron Corporation (“Wistron”), and a number of other manufacturers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "IBASE Technology, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Our current manufacturing partners include Accton Technology (“Accton”), IBASE Technology, Inc. (“IBASE”), Micro-Star International Co. (“Micro-Star”), Senao Networks, Inc. (“Senao”), Wistron Corporation (“Wistron”), and a number of other manufacturers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Micro-Star International Co.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Our current manufacturing partners include Accton Technology (“Accton”), IBASE Technology, Inc. (“IBASE”), Micro-Star International Co. (“Micro-Star”), Senao Networks, Inc. (“Senao”), Wistron Corporation (“Wistron”), and a number of other manufacturers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Senao Networks, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Our current manufacturing partners include Accton Technology (“Accton”), IBASE Technology, Inc. (“IBASE”), Micro-Star International Co. (“Micro-Star”), Senao Networks, Inc. (“Senao”), Wistron Corporation (“Wistron”), and a number of other manufacturers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Wistron Corporation",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Our current manufacturing partners include Accton Technology (“Accton”), IBASE Technology, Inc. (“IBASE”), Micro-Star International Co. (“Micro-Star”), Senao Networks, Inc. (“Senao”), Wistron Corporation (“Wistron”), and a number of other manufacturers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Intel Corporation",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Advanced Micro Devices, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Broadcom Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Marvell Technology Group Ltd.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Qualcomm Incorporated",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Micron Technology",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "ADATA Technology Co., Ltd.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Toshiba Corporation",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Samsung Electronics Co., Ltd.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Western Digital Technologies, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Some of the components important to our business, including certain Central Processing Units (“CPUs”) from Intel Corporation (“Intel”) and Advanced Micro Devices, Inc. (“AMD”), network and wireless chips from Broadcom Inc. (“Broadcom”), Marvell Technology Group Ltd. (“Marvell”), Qualcomm Incorporated (“Qualcomm”) and Intel and memory devices from Intel, Micron Technology (“Micron”), ADATA Technology Co., Ltd. (“ADATA”), Toshiba Corporation (“Toshiba”), Samsung Electronics Co., Ltd. (“Samsung”), and Western Digital Technologies, Inc. (“Western Digital”), are available from limited or sole sources of supply.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Toshiba America Electronic Components, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "built by contract manufacturers including Toshiba America Electronic Components, Inc. (“Toshiba America”) and Renesas Electronics America, Inc. (“Renesas”). These contract manufacturers use foundries in Taiwan and Japan operated by either Taiwan Semiconductor Manufacturing Company Limited (“TSMC”) or by the contract manufacturer itself.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Renesas Electronics America, Inc.",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "built by contract manufacturers including Toshiba America Electronic Components, Inc. (“Toshiba America”) and Renesas Electronics America, Inc. (“Renesas”). These contract manufacturers use foundries in Taiwan and Japan operated by either Taiwan Semiconductor Manufacturing Company Limited (“TSMC”) or by the contract manufacturer itself.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We rely on public cloud providers, such as Amazon Web Services, Microsoft Azure and Google Cloud colocation providers, such as Equinix, and our own data centers and PoPs, and any availability interruption in any of these cloud solutions could result in us not meeting our service-level commitments to our customers.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Microsoft Azure",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We rely on public cloud providers, such as Amazon Web Services, Microsoft Azure and Google Cloud colocation providers, such as Equinix, and our own data centers and PoPs, and any availability interruption in any of these cloud solutions could result in us not meeting our service-level commitments to our customers.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Google Cloud",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We rely on public cloud providers, such as Amazon Web Services, Microsoft Azure and Google Cloud colocation providers, such as Equinix, and our own data centers and PoPs, and any availability interruption in any of these cloud solutions could result in us not meeting our service-level commitments to our customers.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Equinix",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We rely on public cloud providers, such as Amazon Web Services, Microsoft Azure and Google Cloud colocation providers, such as Equinix, and our own data centers and PoPs, and any availability interruption in any of these cloud solutions could result in us not meeting our service-level commitments to our customers.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Ingram Micro",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "We work with many technology distributors, including Arrow Electronics, Inc., Exclusive, Ingram Micro, and TD Synnex.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "TD Synnex",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "We work with many technology distributors, including Arrow Electronics, Inc., Exclusive, Ingram Micro, and TD Synnex.",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"ticker":"OXY","filing_id":"0001628280-26-009059","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Berkshire Hathaway","relation_type":"supplier","section":"document","evidence_text":"The Company has, from time to time, contracted with Berkshire Hathaway for the provision of electricity and insurance.","confidence":0.9,"share_pct":null},
+{"target":"Berkshire Hathaway","relation_type":"owner","section":"document","evidence_text":"Berkshire Hathaway is a related party of the Company due to its ownership of Occidental's common stock.","confidence":0.9,"share_pct":null}
+]}

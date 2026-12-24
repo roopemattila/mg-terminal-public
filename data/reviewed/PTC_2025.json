@@ -1,0 +1,87 @@
+{
+  "ticker": "PTC",
+  "filing_id": "0001193125-25-291326",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Autodesk",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For enterprise CAD and PLM solutions, we compete with large established companies including Autodesk, Dassault Systèmes SA, and Siemens AG",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dassault Systèmes SA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For enterprise CAD and PLM solutions, we compete with large established companies including Autodesk, Dassault Systèmes SA, and Siemens AG",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siemens AG",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For enterprise CAD and PLM solutions, we compete with large established companies including Autodesk, Dassault Systèmes SA, and Siemens AG",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IBM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our ALM products, we compete with IBM, Jama Software, Inc. and Siemens AG",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Jama Software, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our ALM products, we compete with IBM, Jama Software, Inc. and Siemens AG",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our SLM products, we compete with enterprise software companies such as Oracle, SAP, IFS AB, Microsoft, and Salesforce, and with companies that offer point solutions",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SAP",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our SLM products, we compete with enterprise software companies such as Oracle, SAP, IFS AB, Microsoft, and Salesforce, and with companies that offer point solutions",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IFS AB",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our SLM products, we compete with enterprise software companies such as Oracle, SAP, IFS AB, Microsoft, and Salesforce, and with companies that offer point solutions",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our SLM products, we compete with enterprise software companies such as Oracle, SAP, IFS AB, Microsoft, and Salesforce, and with companies that offer point solutions",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For our SLM products, we compete with enterprise software companies such as Oracle, SAP, IFS AB, Microsoft, and Salesforce, and with companies that offer point solutions",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ticker": "BE",
+  "filing_id": "0001628280-26-006516",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "American Electric Power", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "Bloom Energy and American Electric Power (AEP) entered into a strategic partnership under a landmark supply agreement announced in November 2024, under which AEP is expected to procure up to 1 GW of Bloom's solid oxide fuel cells to support high-demand commercial applications such as AI data centers.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "SK ecoplant", "relation_type": "owner", "section": "item1_business",
+     "evidence_text": "SK ecoplant has made investments in Bloom and currently owns approximately 2.5% of our Class A common stock.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "SK ecoplant", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "To date, these have primarily been trade receivables from SK ecoplant, a subsidiary of the SK Group, primarily resulting from extended payment terms.",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Bolt US JVCo LLC", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Bolt US JVCo LLC | 9.9% |",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Bolt US Class A JVCo LLC", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Bolt US Class A JVCo LLC | 9.9% |",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "ORC HoldCo LLC", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "ORC HoldCo LLC | 15.0% |",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

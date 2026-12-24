@@ -1,0 +1,8 @@
+{
+  "ticker": "KEYS",
+  "filing_id": "0001601046-25-000127",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "ESI Group", "relation_type": "subsidiary", "section": "item1_business", "evidence_text": "In 2024, we acquired ESI Group SA (“ESI Group”), broadening our software offerings with the addition of computer-aided engineering solutions.", "confidence": 0.85, "share_pct": null}
+  ]
+}

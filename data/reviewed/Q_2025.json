@@ -1,0 +1,63 @@
+{
+  "ticker": "Q",
+  "filing_id": "0002058873-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Samsung Electronics Co., Ltd.",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "For the year ended December 31, 2025, Samsung Electronics Co., Ltd. accounted for approximately 11% of total net sales and Taiwan Semiconductor Manufacturing Company Limited accounted for approximately 8% of total net sales.",
+      "confidence": 0.97,
+      "share_pct": 11
+    },
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company Limited",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "For the year ended December 31, 2025, Samsung Electronics Co., Ltd. accounted for approximately 11% of total net sales and Taiwan Semiconductor Manufacturing Company Limited accounted for approximately 8% of total net sales.",
+      "confidence": 0.97,
+      "share_pct": 8
+    },
+    {
+      "target": "Entegris",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our most notable competitors are Entegris, Merck KGA, Resonac, Element Solutions and MKS Instruments.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Merck KGA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our most notable competitors are Entegris, Merck KGA, Resonac, Element Solutions and MKS Instruments.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Resonac",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our most notable competitors are Entegris, Merck KGA, Resonac, Element Solutions and MKS Instruments.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Element Solutions",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our most notable competitors are Entegris, Merck KGA, Resonac, Element Solutions and MKS Instruments.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MKS Instruments",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our most notable competitors are Entegris, Merck KGA, Resonac, Element Solutions and MKS Instruments.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

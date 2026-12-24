@@ -1,0 +1,19 @@
+{
+  "ticker": "RTX",
+  "filing_id": "0000101829-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Airbus", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "The largest contributor to our Commercial aerospace and other commercial sales is Airbus. Sales to Airbus primarily relate to Pratt & Whitney and Collins products, and prior to discounts and incentives were approximately 14%, 14%, and 17% of total net sales in 2025, 2024, and 2023, respectively.",
+     "confidence": 0.95, "share_pct": 14},
+    {"target": "Boeing", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "Collins' largest commercial customers are Boeing and Airbus with combined sales, prior to discounts and incentives, of 16%, 16%, and 19% of total Collins segment sales in 2025, 2024, and 2023, respectively.",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "International Aero Engines AG", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Pratt & Whitney holds a 61% program share interest in the International Aero Engines AG (IAE) collaboration with MTU Aero Engines AG (MTU) and Japanese Aero Engines Corporation (JAEC), and a 49.5% ownership interest in IAE.",
+     "confidence": 0.7, "share_pct": null},
+    {"target": "Thales-Raytheon Systems", "relation_type": "investment", "section": "item1_business",
+     "evidence_text": "Raytheon Company and its joint venture, Thales-Raytheon Systems (TRS), since 2012 in connection with certain Middle East contracts.",
+     "confidence": 0.7, "share_pct": null}
+  ]
+}

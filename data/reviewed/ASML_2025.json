@@ -1,0 +1,87 @@
+{
+  "ticker": "ASML",
+  "filing_id": "0001628280-26-011378",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Carl Zeiss SMT GmbH",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Carl Zeiss SMT Holding GmbH & Co. KG",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Canon",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We compete primarily with Canon and Nikon in respect of DUV systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nikon",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We compete primarily with Canon and Nikon in respect of DUV systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Materials Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We also compete with providers of applications that support or enhance complex patterning solutions, such as Applied Materials Inc. and KLA-Tencor Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "KLA-Tencor Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "We also compete with providers of applications that support or enhance complex patterning solutions, such as Applied Materials Inc. and KLA-Tencor Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TSMC",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "In November 2025, we were honored to receive the TSMC Supplier ‘Excellence in Green Manufacturing' Award",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Mistral AI",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "This resulted in ASML holding an 11.1% share on a fully diluted basis in Mistral AI as per December 31, 2025.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Cymer",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Goodwill mainly resulted from the acquisitions of Cymer and HMI.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "HMI",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Goodwill mainly resulted from the acquisitions of Cymer and HMI.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

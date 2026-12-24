@@ -1,0 +1,87 @@
+{
+ "ticker": "MNST",
+ "filing_id": "0001104659-26-020831",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Coca-Cola Europacific Partners",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "Coca-Cola Europacific Partners accounted for approximately 15%, 14% and 13% of our net sales for the years ended December 31, 2025, 2024 and 2023, respectively.",
+   "confidence": 0.95,
+   "share_pct": 15
+  },
+  {
+   "target": "Coca-Cola Consolidated, Inc.",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "Coca-Cola Consolidated, Inc. accounted for approximately 10% of our net sales for each of the years ended December 31, 2025, 2024 and 2023.",
+   "confidence": 0.95,
+   "share_pct": 10
+  },
+  {
+   "target": "Costco Wholesale Corporation",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Wal-Mart, Inc. (including Sam's Club), Costco Wholesale Corporation and Amazon.com, Inc.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon.com, Inc.",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Wal-Mart, Inc. (including Sam's Club), Costco Wholesale Corporation and Amazon.com, Inc.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Reyes Beverage Group",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our alcohol customers include Reyes Beverage Group, Ben E. Keith Company, J.J. Taylor Distributing and Admiral Beverage Corporation.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "TCCC",
+   "relation_type": "owner",
+   "section": "item1a_risk_factors",
+   "evidence_text": "As of February 13, 2026, TCCC owned approximately 20.9% of our common stock.",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "TCCC",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "For our Strategic Brands segment, we primarily purchase concentrates and/or beverage bases from ingredient suppliers including TCCC, which are then sold to certain of our various third-party bottlers/distributors.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "PepsiCo, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our products compete with all liquid refreshments, including TCCC, PepsiCo, Inc. (“PepsiCo”), Keurig Dr. Pepper Inc. (“KDP”) and Red Bull GmbH.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Keurig Dr. Pepper Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our products compete with all liquid refreshments, including TCCC, PepsiCo, Inc. (“PepsiCo”), Keurig Dr. Pepper Inc. (“KDP”) and Red Bull GmbH.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Red Bull GmbH",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our products compete with all liquid refreshments, including TCCC, PepsiCo, Inc. (“PepsiCo”), Keurig Dr. Pepper Inc. (“KDP”) and Red Bull GmbH.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "ticker": "AON",
+ "filing_id": "0001628280-26-008116",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Marsh McLennan",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We compete with numerous other global insurance brokers and consulting companies, including, among others, Marsh McLennan, Willis Towers Watson, Arthur J Gallagher & Company, and Lockton Companies, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Willis Towers Watson",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We compete with numerous other global insurance brokers and consulting companies, including, among others, Marsh McLennan, Willis Towers Watson, Arthur J Gallagher & Company, and Lockton Companies, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Arthur J Gallagher & Company",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We compete with numerous other global insurance brokers and consulting companies, including, among others, Marsh McLennan, Willis Towers Watson, Arthur J Gallagher & Company, and Lockton Companies, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Lockton Companies, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We compete with numerous other global insurance brokers and consulting companies, including, among others, Marsh McLennan, Willis Towers Watson, Arthur J Gallagher & Company, and Lockton Companies, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

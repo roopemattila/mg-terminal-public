@@ -1,0 +1,95 @@
+{
+  "ticker": "STM",
+  "filing_id": "0000932787-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "In 2025 our largest customer, Apple, accounted for 17.7% of our total revenues.",
+      "confidence": 0.95,
+      "share_pct": 17.7
+    },
+    {
+      "target": "Bosch",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Continental",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Denso",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Mobileye",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SpaceX",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Tesla",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Vitesco",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Our major customers include (in alphabetical order) Apple, Bosch, Continental, Denso, HP, Mobileye, Samsung, SpaceX, Tesla and Vitesco.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "DNP Photomask Europe S.p.A",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Cost-method investments include a $9 million interest in DNP Photomask Europe S.p.A",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "DustPhotonics Ltd.",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "and a 10 million investment in DustPhotonics Ltd.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

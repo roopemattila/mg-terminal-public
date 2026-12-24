@@ -1,0 +1,23 @@
+{
+ "ticker": "AIG",
+ "filing_id": "0000005272-26-000023",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Corebridge Financial, Inc.",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "lower dividends from AIG's investment in Corebridge Financial, Inc. (Corebridge)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "DaVinciRe Holdings Ltd",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "$300 million in DaVinciRe Holdings Ltd, Class D",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

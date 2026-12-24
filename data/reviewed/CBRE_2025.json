@@ -1,0 +1,10 @@
+{
+  "ticker": "CBRE",
+  "filing_id": "0001138118-26-000005",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Pearce", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "Our largest deployments for the year were approximately $1.2 billion for the acquisition of Pearce, a leading provider of advanced technical services for digital and power infrastructure,",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

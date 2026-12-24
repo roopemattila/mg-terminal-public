@@ -1,0 +1,10 @@
+{
+  "ticker": "CEG",
+  "filing_id": "0001868275-26-000032",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Calpine", "relation_type": "subsidiary", "section": "document", "evidence_text": "On January 7, 2026, we acquired 100% of the outstanding equity of Calpine for a purchase price of approximately $22 billion.", "confidence": 0.85, "share_pct": null},
+    {"target": "Microsoft", "relation_type": "customer", "section": "item7_mdna", "evidence_text": "The restart is supported by a 20-year PPA with Microsoft to purchase the output generated from the renewed plant.", "confidence": 0.9, "share_pct": null},
+    {"target": "Meta Platforms", "relation_type": "customer", "section": "item7_mdna", "evidence_text": "In June 2025, we signed a 20-year PPA with Meta Platforms, Inc. (Meta) for the output of the Clinton Clean Energy Center to support Meta's clean energy goals and operations in the region with emissions-free nuclear energy.", "confidence": 0.9, "share_pct": null}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "ticker": "PWR",
+  "filing_id": "0001050915-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "LUMA Energy", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "The receivables balances and revenues recognized are primarily related to services provided to LUMA Energy, LLC (LUMA), Quanta's joint venture that operates and maintains the electric transmission and distribution system in Puerto Rico, at cost.", "confidence": 0.8, "share_pct": null}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "FITB",
+  "filing_id": "0000035527-26-000124",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Comerica Incorporated",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On February 1, 2026, Fifth Third Bancorp closed the merger with Comerica Incorporated",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

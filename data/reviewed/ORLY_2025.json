@@ -1,0 +1,39 @@
+{
+ "ticker": "ORLY",
+ "filing_id": "0000898173-26-000009",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "AutoZone, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "National retail and wholesale automotive parts chains (such as AutoZone, Inc., Advance Auto Parts, CARQUEST, and NAPA).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Advance Auto Parts",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "National retail and wholesale automotive parts chains (such as AutoZone, Inc., Advance Auto Parts, CARQUEST, and NAPA).",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Wal-Mart Stores, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Mass merchandisers and online retailers that carry automotive replacement parts, maintenance items, and accessories (such as Wal-Mart Stores, Inc. and Amazon.com, Inc.).",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon.com, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Mass merchandisers and online retailers that carry automotive replacement parts, maintenance items, and accessories (such as Wal-Mart Stores, Inc. and Amazon.com, Inc.).",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

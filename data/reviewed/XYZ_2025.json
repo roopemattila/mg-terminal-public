@@ -1,0 +1,23 @@
+{
+ "ticker": "XYZ",
+ "filing_id": "0001628280-26-012254",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Visa",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "Our business depends on our ability to accept credit and debit cards, and this ability is provided by the payment card networks, including Visa, Mastercard, American Express, and Discover.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Mastercard",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "Our business depends on our ability to accept credit and debit cards, and this ability is provided by the payment card networks, including Visa, Mastercard, American Express, and Discover.",
+   "confidence": 0.6,
+   "share_pct": null
+  }
+ ]
+}

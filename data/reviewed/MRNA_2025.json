@@ -1,0 +1,71 @@
+{
+  "ticker": "MRNA",
+  "filing_id": "0001682852-26-000033",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Public Works and Government Services Canada",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Public Works and Government Services Canada | 13 | % | | * | | * | | 33 | % | | * | | |",
+      "confidence": 0.9,
+      "share_pct": 13
+    },
+    {
+      "target": "Cardinal Health",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Cardinal Health | 11 | % | | * | | * | | * | | * | | |",
+      "confidence": 0.9,
+      "share_pct": 11
+    },
+    {
+      "target": "FFF Enterprises",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "FFF Enterprises\n| 15 | % |",
+      "confidence": 0.8,
+      "share_pct": 15
+    },
+    {
+      "target": "United Kingdom Health Security Agency",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "United Kingdom Health Security Agency\n| * | | 16 | % |",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Pfizer",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We compete with larger, well-established and experienced pharmaceutical companies for sales of our products, including against Pfizer and Sanofi for sales of our COVID vaccines and Pfizer and GSK for our RSV vaccine.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Sanofi",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We compete with larger, well-established and experienced pharmaceutical companies for sales of our products, including against Pfizer and Sanofi for sales of our COVID vaccines and Pfizer and GSK for our RSV vaccine.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "GSK",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We compete with larger, well-established and experienced pharmaceutical companies for sales of our products, including against Pfizer and Sanofi for sales of our COVID vaccines and Pfizer and GSK for our RSV vaccine.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "BioNTech",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We largely compete against Pfizer and BioNTech for sales of our COVID vaccines, whose vaccine is also based on mRNA technology.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

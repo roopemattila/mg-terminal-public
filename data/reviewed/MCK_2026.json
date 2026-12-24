@@ -1,0 +1,16 @@
+{
+  "ticker": "MCK",
+  "filing_id": "0000927653-26-000069",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "CVS Health Corporation", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Sales to the Company's largest customer, CVS Health Corporation (“CVS”), accounted for approximately 24% of its total consolidated revenues in fiscal 2026 and comprised approximately 21% of total trade accounts receivable at March 31, 2026.",
+     "confidence": 0.97, "share_pct": 24},
+    {"target": "Core Ventures", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "On June 2, 2025, we completed the acquisition of a controlling interest in Community Oncology Revitalization Enterprise Ventures, LLC (“Core Ventures”), a business and administrative services organization established by Florida Cancer Specialists & Research Institute, LLC, (“FCS”).",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "PRISM Vision", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "On April 1, 2025, we completed the acquisition of a controlling interest in PRISM Vision, a leading provider of general ophthalmology and retina administrative services.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

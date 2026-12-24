@@ -1,0 +1,23 @@
+{
+ "ticker": "MMM",
+ "filing_id": "0000066740-26-000014",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Solventum",
+   "relation_type": "investment",
+   "section": "item7_mdna",
+   "evidence_text": "As of December 31, 2025, 3M owned approximately 15% of Solventum's common stock, with a fair value of $2.0 billion.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Solventum",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "In addition, the Company may be unable to find suitable alternatives for goods and services that Solventum temporarily provides to the Company pursuant to the agreements noted above",
+   "confidence": 0.75,
+   "share_pct": null
+  }
+ ]
+}

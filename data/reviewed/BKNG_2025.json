@@ -1,0 +1,31 @@
+{
+  "ticker": "BKNG",
+  "filing_id": "0001075531-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Airbnb",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "companies like Airbnb and Vrbo (owned by Expedia) compete directly with our accommodations businesses",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Expedia",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "companies like Airbnb and Vrbo (owned by Expedia) compete directly with our accommodations businesses",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, Google links travel search to its dominant search engine and has integrated travel products into Google Maps and its Gemini generative AI (\"Gen AI\") offering.",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

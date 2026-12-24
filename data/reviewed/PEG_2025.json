@@ -1,0 +1,13 @@
+{
+  "ticker": "PEG",
+  "filing_id": "0001193125-26-077446",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "LIPA", "relation_type": "customer", "section": "item1_business",
+     "evidence_text": "PSEG LI has been operating LIPA's electric T&D system in Long Island, New York since 2014 under a 12-year OSA with LIPA that expired on December 31, 2025.",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Durr Mechanical Construction, Inc.", "relation_type": "supplier", "section": "item8_financial_statements",
+     "evidence_text": "In June 2018, a complaint was filed in federal court in Newark, New Jersey against PSEG Fossil LLC, which at the time was a wholly owned subsidiary of PSEG Power, regarding an ongoing dispute with Durr Mechanical Construction, Inc. (Durr), a contractor on the Sewaren 7 project.",
+     "confidence": 0.6, "share_pct": null}
+  ]
+}

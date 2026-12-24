@@ -1,0 +1,9 @@
+{
+  "ticker": "HRL",
+  "filing_id": "0000048465-25-000059",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Walmart Inc.", "relation_type": "customer", "section": "item1_business", "evidence_text": "Sales to the Company's largest customer, Walmart Inc. and its subsidiaries (Walmart), accounted for 15.6 percent of consolidated gross sales less returns and allowances during fiscal 2025.", "confidence": 0.95, "share_pct": 15.6},
+    {"target": "MegaMex Foods", "relation_type": "investment", "section": "item1_business", "evidence_text": "The Company's sales team is also responsible for the product portfolio of MegaMex Foods, a U.S. based Mexican food company, of which the Company owns a minority interest.", "confidence": 0.9, "share_pct": null}
+  ]
+}

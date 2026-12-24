@@ -1,0 +1,16 @@
+{
+  "ticker": "GEHC",
+  "filing_id": "0001932393-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Siemens Healthineers", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the industries we serve, we believe our primary global competitors include Siemens Healthineers, Philips Healthcare, United Imaging, Mindray, and Canon, among others.", "confidence": 0.95, "share_pct": null},
+    {"target": "Philips Healthcare", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the industries we serve, we believe our primary global competitors include Siemens Healthineers, Philips Healthcare, United Imaging, Mindray, and Canon, among others.", "confidence": 0.95, "share_pct": null},
+    {"target": "United Imaging", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the industries we serve, we believe our primary global competitors include Siemens Healthineers, Philips Healthcare, United Imaging, Mindray, and Canon, among others.", "confidence": 0.95, "share_pct": null},
+    {"target": "Mindray", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the industries we serve, we believe our primary global competitors include Siemens Healthineers, Philips Healthcare, United Imaging, Mindray, and Canon, among others.", "confidence": 0.95, "share_pct": null},
+    {"target": "Canon", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the industries we serve, we believe our primary global competitors include Siemens Healthineers, Philips Healthcare, United Imaging, Mindray, and Canon, among others.", "confidence": 0.9, "share_pct": null},
+    {"target": "Bayer", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In our PDx business segment, we primarily compete with Bayer, Bracco, Guerbet, and Curium.", "confidence": 0.95, "share_pct": null},
+    {"target": "Bracco", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In our PDx business segment, we primarily compete with Bayer, Bracco, Guerbet, and Curium.", "confidence": 0.95, "share_pct": null},
+    {"target": "Guerbet", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In our PDx business segment, we primarily compete with Bayer, Bracco, Guerbet, and Curium.", "confidence": 0.95, "share_pct": null},
+    {"target": "Curium", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In our PDx business segment, we primarily compete with Bayer, Bracco, Guerbet, and Curium.", "confidence": 0.95, "share_pct": null}
+  ]
+}

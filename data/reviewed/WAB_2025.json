@@ -1,0 +1,11 @@
+{
+  "ticker": "WAB",
+  "filing_id": "0001628280-26-008067",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Knorr-Bremse AG", "relation_type": "competitor", "section": "document", "evidence_text": "New York Air Brake Company, a subsidiary of the German air brake producer Knorr-Bremse AG", "confidence": 0.9, "share_pct": null},
+    {"target": "Amsted Rail Company, Inc.", "relation_type": "competitor", "section": "document", "evidence_text": "Amsted Rail Company, Inc., a subsidiary of Amsted Industries Corporation, are our principal overall OEM competitors.", "confidence": 0.9, "share_pct": null},
+    {"target": "Progress Rail", "relation_type": "competitor", "section": "document", "evidence_text": "Our primary competition for locomotives is Progress Rail, owned by a subsidiary of Caterpillar.", "confidence": 0.9, "share_pct": null},
+    {"target": "CRRC Corporation Limited", "relation_type": "competitor", "section": "document", "evidence_text": "we can also compete with our customers, such as CRRC Corporation Limited, a China-based manufacturer of rolling stock", "confidence": 0.8, "share_pct": null}
+  ]
+}

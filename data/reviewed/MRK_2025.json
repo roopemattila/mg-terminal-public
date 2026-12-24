@@ -1,0 +1,28 @@
+{
+  "ticker": "MRK",
+  "filing_id": "0000310158-26-000063",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "McKesson Corporation", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "The Company's customers with the largest accounts receivable balances are: McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., which represented approximately 22%, 21% and 13%, respectively, of total accounts receivable at December 31, 2025.",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "Cencora, Inc.", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "The Company's customers with the largest accounts receivable balances are: McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., which represented approximately 22%, 21% and 13%, respectively, of total accounts receivable at December 31, 2025.",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "Cardinal Health, Inc.", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "The Company's customers with the largest accounts receivable balances are: McKesson Corporation, Cencora, Inc. and Cardinal Health, Inc., which represented approximately 22%, 21% and 13%, respectively, of total accounts receivable at December 31, 2025.",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "Organon & Co.", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "revenue from third-party manufacturing arrangements (including sales to Organon & Co.)",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Verona Pharma plc", "relation_type": "subsidiary", "section": "item8_financial_statements",
+     "evidence_text": "In October 2025, Merck acquired Verona Pharma plc (Verona Pharma), a biopharmaceutical company focused on respiratory diseases, for total consideration of $10.4 billion",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Cidara Therapeutics, Inc.", "relation_type": "subsidiary", "section": "item8_financial_statements",
+     "evidence_text": "In January 2026, Merck acquired Cidara Therapeutics, Inc. (Cidara), a biotechnology company developing drug-Fc conjugate (DFC) therapeutics, for approximately $9.2 billion",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Kelun-Biotech", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Also, in connection with the agreement, Merck invested $100 million in Kelun-Biotech shares in January 2023.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

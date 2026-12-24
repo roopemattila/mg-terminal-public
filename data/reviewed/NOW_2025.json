@@ -1,0 +1,47 @@
+{
+  "ticker": "NOW",
+  "filing_id": "0001373715-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "enterprise application software vendors, both cloud-based and on-premises, such as Microsoft, Oracle, SAP, Salesforce and Workday;",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "enterprise application software vendors, both cloud-based and on-premises, such as Microsoft, Oracle, SAP, Salesforce and Workday;",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SAP",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "enterprise application software vendors, both cloud-based and on-premises, such as Microsoft, Oracle, SAP, Salesforce and Workday;",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "enterprise application software vendors, both cloud-based and on-premises, such as Microsoft, Oracle, SAP, Salesforce and Workday;",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Workday",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "enterprise application software vendors, both cloud-based and on-premises, such as Microsoft, Oracle, SAP, Salesforce and Workday;",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

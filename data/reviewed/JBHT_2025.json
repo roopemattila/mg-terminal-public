@@ -1,0 +1,4 @@
+{"ticker":"JBHT","filing_id":"0001437749-26-005294","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"BNSF","relation_type":"supplier","section":"item1a_risk_factors","evidence_text":"While we have agreements with a number of Class I railroads, the majority of our business travels on the BNSF and the Norfolk Southern railways.","confidence":0.9,"share_pct":null},
+{"target":"Norfolk Southern","relation_type":"supplier","section":"item1a_risk_factors","evidence_text":"While we have agreements with a number of Class I railroads, the majority of our business travels on the BNSF and the Norfolk Southern railways.","confidence":0.9,"share_pct":null}
+]}

@@ -1,0 +1,119 @@
+{
+  "ticker": "BKR",
+  "filing_id": "0001701605-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "SLB",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "OFSE competitors include SLB, Halliburton, NOV, Weatherford, and TechnipFMC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Halliburton",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "OFSE competitors include SLB, Halliburton, NOV, Weatherford, and TechnipFMC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "NOV",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "OFSE competitors include SLB, Halliburton, NOV, Weatherford, and TechnipFMC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Weatherford",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "OFSE competitors include SLB, Halliburton, NOV, Weatherford, and TechnipFMC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TechnipFMC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "OFSE competitors include SLB, Halliburton, NOV, Weatherford, and TechnipFMC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Siemens Energy",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IET main competitors include Siemens Energy, Solar (a Caterpillar company), Mitsubishi Heavy Industry, Sulzer, Flowserve, and Emerson",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Mitsubishi Heavy Industry",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IET main competitors include Siemens Energy, Solar (a Caterpillar company), Mitsubishi Heavy Industry, Sulzer, Flowserve, and Emerson",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Sulzer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IET main competitors include Siemens Energy, Solar (a Caterpillar company), Mitsubishi Heavy Industry, Sulzer, Flowserve, and Emerson",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Flowserve",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IET main competitors include Siemens Energy, Solar (a Caterpillar company), Mitsubishi Heavy Industry, Sulzer, Flowserve, and Emerson",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Emerson",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IET main competitors include Siemens Energy, Solar (a Caterpillar company), Mitsubishi Heavy Industry, Sulzer, Flowserve, and Emerson",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "GE Vernova",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "a second amended and restated supply and technology development agreement with GE Vernova, GE Aerospace, and the aeroderivative joint venture (\"Aero JV\") which governs the supply of certain aeroderivative technology to us",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Aero JV",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company has an aeroderivative joint venture (\"Aero JV\") that is jointly controlled by GE Vernova (NYSE: GEV) and the Company, each with ownership interest of 50%.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Aero JV",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company had purchases from the Aero JV of $800 million, $698 million, and $517 million during the years ended December 31, 2025, 2024, and 2023",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Altus Intervention",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "the acquisition of Altus Intervention in the OFSE segment in April 2023.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

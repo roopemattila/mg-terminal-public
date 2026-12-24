@@ -1,0 +1,39 @@
+{
+  "ticker": "ETR",
+  "filing_id": "0000065984-26-000174",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In March 2024, Entergy Mississippi executed a large customer supply and service agreement to serve two data centers campuses located in Madison County, Mississippi in which Amazon Web Services is investing.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Meta Platforms",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In October 2024, Entergy Louisiana filed an application with the LPSC requesting approval of certain generation and transmission assets proposed in connection with service to a new large-scale data center being developed by a subsidiary of Meta Platforms, Inc. in north Louisiana.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Alphabet",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In September 2025, Entergy Arkansas filed an application with the APSC seeking approval of a long-term special rate contract between Altitude, LLC, a subsidiary of Alphabet, Inc. (Google) and Entergy Arkansas for the sale of electricity to a new large-scale data center in West Memphis, Arkansas.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Occidental Chemical Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In November 2016, Entergy Louisiana and Occidental Chemical Corporation executed a 10-year agreement for 500 MW from the Taft Cogeneration facility located in Hahnville, Louisiana.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

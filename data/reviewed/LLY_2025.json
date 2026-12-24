@@ -1,0 +1,31 @@
+{
+  "ticker": "LLY",
+  "filing_id": "0000059478-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "McKesson Corporation",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In 2025, 2024, and 2023, three wholesale distributors in the U.S.-McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.-each accounted for a significant percentage of our consolidated revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cencora, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In 2025, 2024, and 2023, three wholesale distributors in the U.S.-McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.-each accounted for a significant percentage of our consolidated revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cardinal Health, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In 2025, 2024, and 2023, three wholesale distributors in the U.S.-McKesson Corporation, Cencora, Inc., and Cardinal Health, Inc.-each accounted for a significant percentage of our consolidated revenue.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

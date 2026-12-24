@@ -1,0 +1,63 @@
+{
+ "ticker": "EXR",
+ "filing_id": "0001289490-26-000011",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "CubeSmart",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our three primary competitors who are public self-storage REITs are CubeSmart, National Storage Affiliates and Public Storage",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "National Storage Affiliates",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our three primary competitors who are public self-storage REITs are CubeSmart, National Storage Affiliates and Public Storage",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "Public Storage",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our three primary competitors who are public self-storage REITs are CubeSmart, National Storage Affiliates and Public Storage",
+   "confidence": 0.95,
+   "share_pct": null
+  },
+  {
+   "target": "ESM Reinsurance Limited",
+   "relation_type": "subsidiary",
+   "section": "item1a_risk_factors",
+   "evidence_text": "ESM Reinsurance Limited, a wholly-owned subsidiary of Extra Space Management, Inc",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Extra Space Management, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We, jointly with certain corporate subsidiaries, including Extra Space Management, Inc., elected to treat each such subsidiary as a taxable REIT subsidiary",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Strategic Storage Growth Trust III, Inc.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "On February 4, 2025, the Company invested $100,000 in shares of newly issued convertible preferred stock of Strategic Storage Growth Trust III, Inc., an affiliate of SmartStop",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Strategic Storage Trust VI, Inc.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "In May 2023, the Company invested $150,000 in shares of convertible preferred stock of Strategic Storage Trust VI, Inc",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

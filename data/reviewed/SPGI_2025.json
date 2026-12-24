@@ -1,0 +1,15 @@
+{
+ "ticker": "SPGI",
+ "filing_id": "0000064040-26-000013",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "We rely on our information technology environment and certain critical databases, systems, applications and services (e.g. Amazon Web Services (“AWS”)) to support key product and service offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

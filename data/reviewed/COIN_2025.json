@@ -1,0 +1,31 @@
+{
+ "ticker": "COIN",
+ "filing_id": "0001679788-26-000015",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Deribit",
+   "relation_type": "subsidiary",
+   "section": "item7_mdna",
+   "evidence_text": "We completed the acquisition of Deribit in August, which we believe will play a key role in our goal to be the premier global platform for crypto derivatives",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Circle Internet Group, Inc.",
+   "relation_type": "investment",
+   "section": "item7_mdna",
+   "evidence_text": "a gain on the sale of a portion of our investment in Circle Internet Group, Inc. and fair value remeasurement of our remaining holding",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sentillia B.V.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Sentillia B.V., which was acquired on August 14, 2025",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

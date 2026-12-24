@@ -1,0 +1,63 @@
+{
+  "ticker": "PSX",
+  "filing_id": "0001534701-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Chevron Phillips Chemical Company LLC",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "The Chemicals segment consists of our 50% equity investment in Chevron Phillips Chemical Company LLC (CPChem).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Chevron Phillips Chemical Company LLC",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "We sold NGL, other petrochemical feedstocks and solvents to Chevron Phillips Chemical Company LLC (CPChem)",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Excel Paralubes LLC",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "gas oil and hydrogen feedstocks to Excel Paralubes LLC (Excel Paralubes)",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Dakota Access",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Dakota Access is a 25 percent-owned joint venture that owns a pipeline system transporting crude oil from the Bakken/Three Forks production area in North Dakota to Patoka, Illinois",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Front Range Pipeline LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Front Range Pipeline LLC | | | 33.33 | | | 436",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "CF United LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "CF United LLC † | | | 47.09 | | | 298",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "OnCue Holdings, LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "OnCue Holdings, LLC †† | X | | 50.00 | | | 211",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

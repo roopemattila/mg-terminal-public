@@ -1,0 +1,111 @@
+{
+  "ticker": "FISV",
+  "filing_id": "0000798354-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Wells Fargo",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "In connection with the non-renewal of WFMS, we entered into a multi-year agreement with Wells Fargo to provide processing for current and future merchant clients as well as other services to Wells Fargo's merchant business.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Sagent M&C, LLC",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "We maintain noncontrolling ownership interests in Sagent M&C, LLC and defi SOLUTIONS Group, LLC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "defi SOLUTIONS Group, LLC",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "We maintain noncontrolling ownership interests in Sagent M&C, LLC and defi SOLUTIONS Group, LLC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "StoneCastle Cash Management, LLC",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On December 17, 2025, we acquired StoneCastle Cash Management, LLC, INDX Processing, LLC and StoneCastle Trust Co.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CardFree Inc.",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On September 4, 2025, we acquired CardFree Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Money Money Serviços Financeiros S.A.",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On June 4, 2025, we acquired Money Money Serviços Financeiros S.A.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Pinch Payments NZ Limited",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On April 4, 2025, we acquired Pinch Payments NZ Limited",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CCV Group B.V.",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On March 18, 2025, we acquired CCV Group B.V.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Payfare, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On March 2, 2025, we acquired Payfare, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Smith Consulting Group, LLC",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On September 25, 2025, we acquired the Smith Consulting Group, LLC business",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "AIB Merchant Services",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On September 5, 2025, we acquired the remaining 49.9% ownership interest, including cash held of $195 million, in AIB Merchant Services",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ICICI Merchant Services Private Limited",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On April 17, 2025, we acquired the remaining 19% ownership interest in ICICI Merchant Services Private Limited",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "European Merchant Services B.V.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company acquired the remaining 49% ownership interest in European Merchant Services B.V.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

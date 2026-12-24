@@ -1,0 +1,13 @@
+{
+  "ticker": "COR",
+  "filing_id": "0001140859-25-000131",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Walgreens and Boots", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "In fiscal 2025, Walgreens and Boots together accounted for approximately 25% of revenue and Evernorth Health Services accounted for approximately 13% of revenue.",
+     "confidence": 0.97, "share_pct": 25},
+    {"target": "Evernorth Health Services", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "In fiscal 2025, Walgreens and Boots together accounted for approximately 25% of revenue and Evernorth Health Services accounted for approximately 13% of revenue.",
+     "confidence": 0.97, "share_pct": 13}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "VLO",
+  "filing_id": "0001628280-26-011499",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "DGD",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "We are a 50 percent joint venture member in DGD and consolidate its financial statements, and DGD's operations compose our Renewable Diesel segment.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

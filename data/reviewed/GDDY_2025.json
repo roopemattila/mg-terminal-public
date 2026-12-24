@@ -1,0 +1,151 @@
+{
+  "ticker": "GDDY",
+  "filing_id": "0001609711-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As we continue to transition many of our services to Amazon Web Services (AWS) to host our products, we have become, and may further become, more dependent on third parties to accommodate the traffic to our websites and those of our customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We rely on certain relationships with partners to offer and support key products and services, some of whom create integrations with our products, including Microsoft Corporation, a critical provider of email and related productivity tools through Microsoft 365",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "ProofPoint, Inc.",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "advanced email security provided by ProofPoint, Inc.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Shopify",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our A&C products and services: Shopify, Block, BigCommerce, Stripe, PayPal, Liquid Web, SiteGround, WP Engine, Zoho, Mindbody, Toast, Yelp, OpenTable, TikTok, Meta and WeChat;",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Block",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our A&C products and services: Shopify, Block, BigCommerce, Stripe, PayPal, Liquid Web, SiteGround, WP Engine, Zoho, Mindbody, Toast, Yelp, OpenTable, TikTok, Meta and WeChat;",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "BigCommerce",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our A&C products and services: Shopify, Block, BigCommerce, Stripe, PayPal, Liquid Web, SiteGround, WP Engine, Zoho, Mindbody, Toast, Yelp, OpenTable, TikTok, Meta and WeChat;",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Stripe",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our A&C products and services: Shopify, Block, BigCommerce, Stripe, PayPal, Liquid Web, SiteGround, WP Engine, Zoho, Mindbody, Toast, Yelp, OpenTable, TikTok, Meta and WeChat;",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "PayPal",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our A&C products and services: Shopify, Block, BigCommerce, Stripe, PayPal, Liquid Web, SiteGround, WP Engine, Zoho, Mindbody, Toast, Yelp, OpenTable, TikTok, Meta and WeChat;",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Wix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Squarespace",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Newfold Digital",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our Core Platform products and services: Newfold Digital, Namecheap, Tucows, Dynadot, GMO, Cloudflare, Let's Encrypt, SEDO, Comodo, Hostinger and Identity Digital; and",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Namecheap",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our Core Platform products and services: Newfold Digital, Namecheap, Tucows, Dynadot, GMO, Cloudflare, Let's Encrypt, SEDO, Comodo, Hostinger and Identity Digital; and",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Tucows",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our Core Platform products and services: Newfold Digital, Namecheap, Tucows, Dynadot, GMO, Cloudflare, Let's Encrypt, SEDO, Comodo, Hostinger and Identity Digital; and",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Automattic",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Ionos",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Hostinger",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to our Core Platform products and services: Newfold Digital, Namecheap, Tucows, Dynadot, GMO, Cloudflare, Let's Encrypt, SEDO, Comodo, Hostinger and Identity Digital; and",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "With respect to both our Core Platform and A&C products and services: Wix, Squarespace, Automattic, Ionos, Google, Amazon, Microsoft, Alibaba and Tencent.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

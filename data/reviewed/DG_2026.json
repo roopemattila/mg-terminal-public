@@ -1,0 +1,10 @@
+{
+  "ticker": "DG",
+  "filing_id": "0001104659-26-032325",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Walmart", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our primary direct competitors are Walmart, Family Dollar and Dollar Tree.", "confidence": 0.95, "share_pct": null},
+    {"target": "Family Dollar", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our primary direct competitors are Walmart, Family Dollar and Dollar Tree.", "confidence": 0.95, "share_pct": null},
+    {"target": "Dollar Tree", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our primary direct competitors are Walmart, Family Dollar and Dollar Tree.", "confidence": 0.95, "share_pct": null}
+  ]
+}

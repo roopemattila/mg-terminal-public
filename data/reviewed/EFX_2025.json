@@ -1,0 +1,10 @@
+{
+  "ticker": "EFX",
+  "filing_id": "0000033185-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Google", "relation_type": "supplier", "section": "item8_financial_statements",
+     "evidence_text": "Under our agreement with Google, we have agreed to purchase cloud platform services and cloud marketplace software and we have outsourced certain areas of our network and security infrastructure.",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

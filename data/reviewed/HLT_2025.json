@@ -1,0 +1,13 @@
+{
+  "ticker": "HLT",
+  "filing_id": "0001585689-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Accor S.A.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null},
+    {"target": "Marriott International", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null},
+    {"target": "Hyatt Hotels Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null},
+    {"target": "Choice Hotels International", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null},
+    {"target": "Intercontinental Hotel Group", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null},
+    {"target": "Wyndham Hotels & Resorts", "relation_type": "competitor", "section": "item1_business", "evidence_text": "on a global scale, our primary competitors are Accor S.A., Choice Hotels International, Hyatt Hotels Corporation, Intercontinental Hotel Group, Marriott International and Wyndham Hotels & Resorts.", "confidence": 0.9, "share_pct": null}
+  ]
+}

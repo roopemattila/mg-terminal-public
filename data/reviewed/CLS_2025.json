@@ -1,0 +1,183 @@
+{
+  "ticker": "CLS",
+  "filing_id": "0001030894-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Amazon Fulfillment Services",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Meta Platforms",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ciena",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Dell Technologies",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard Enterprise",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IBM",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our CCS segment customers include Amazon Fulfillment Services, Inc., Meta Platforms, Inc., Google Inc., Ciena Corporation, Dell Technologies, Hewlett-Packard Enterprise, and IBM Corporation, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Materials",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our ATS segment customers include Applied Materials, Inc., LAM Research and Honeywell Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "LAM Research",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our ATS segment customers include Applied Materials, Inc., LAM Research and Honeywell Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Honeywell",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our ATS segment customers include Applied Materials, Inc., LAM Research and Honeywell Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Benchmark Electronics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Flex Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hon Hai Precision Industry",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Jabil",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Plexus",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sanmina",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the EMS industry include Benchmark Electronics, Inc., Flex Ltd., Hon Hai Precision Industry Co., Ltd., Jabil Inc., Plexus Corp., and Sanmina Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Quanta Computer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our ODM competitors provide product design capabilities and manufacturing services and include Quanta Computer Inc., Wiwynn Corporation, and Accton Technology Corp.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wiwynn",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our ODM competitors provide product design capabilities and manufacturing services and include Quanta Computer Inc., Wiwynn Corporation, and Accton Technology Corp.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Accton Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our ODM competitors provide product design capabilities and manufacturing services and include Quanta Computer Inc., Wiwynn Corporation, and Accton Technology Corp.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Arista Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "we also face competition from OEMs (including Arista Networks, Inc., Cisco Systems, Inc. and others)",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "we also face competition from OEMs (including Arista Networks, Inc., Cisco Systems, Inc. and others)",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "NCS Global Services",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In April 2024, we completed the acquisition of 100% of the interests of NCS Global Services LLC (NCS)",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

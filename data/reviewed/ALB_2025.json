@@ -1,0 +1,55 @@
+{
+ "ticker": "ALB",
+ "filing_id": "0000915913-26-000018",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Windfield",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "The carrying amount of our 49% equity interest in Windfield",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Fábrica Carioca de Catalisadores S.A.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Fábrica Carioca de Catalisadores S.A. - a joint venture with Petrobras Quimica S.A. - PETROQUISA that produces catalysts",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Nippon Ketjen Company Limited",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Nippon Ketjen Company Limited - a joint venture with Sumitomo Metal Mining Company Limited that produces refinery catalysts",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Nippon Aluminum Alkyls",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Nippon Aluminum Alkyls - a joint venture with Mitsui Chemicals, Inc. that produces aluminum alkyls",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "MARBL",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "to reduce our ownership interest in the MARBL joint venture to 50% from 60%",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Greenbushes",
+   "relation_type": "investment",
+   "section": "item1a_risk_factors",
+   "evidence_text": "Through our Windfield joint venture, we own a 49% interest in the Greenbushes mine",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "ticker": "AMT",
+ "filing_id": "0001053507-26-000035",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "T-Mobile",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Customers. Our customers are primarily wireless service providers, broadcasters and other companies in a variety of industries. For the year ended December 31, 2025, our top four customers by total revenue were T-Mobile (18%), AT&T (17%), Verizon Wireless (14%) and Telefónica (10%).",
+   "confidence": 0.95,
+   "share_pct": 18
+  },
+  {
+   "target": "AT&T",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Customers. Our customers are primarily wireless service providers, broadcasters and other companies in a variety of industries. For the year ended December 31, 2025, our top four customers by total revenue were T-Mobile (18%), AT&T (17%), Verizon Wireless (14%) and Telefónica (10%).",
+   "confidence": 0.95,
+   "share_pct": 17
+  },
+  {
+   "target": "Verizon Wireless",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Customers. Our customers are primarily wireless service providers, broadcasters and other companies in a variety of industries. For the year ended December 31, 2025, our top four customers by total revenue were T-Mobile (18%), AT&T (17%), Verizon Wireless (14%) and Telefónica (10%).",
+   "confidence": 0.95,
+   "share_pct": 14
+  },
+  {
+   "target": "Crown Castle International Corp.",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete, both for new business and for the acquisition of assets, with other public tower companies, such as Crown Castle International Corp., SBA Communications Corporation, Vertical Bridge, Telesites S.A.B. de C.V. and Cellnex Telecom, S.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SBA Communications Corporation",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete, both for new business and for the acquisition of assets, with other public tower companies, such as Crown Castle International Corp., SBA Communications Corporation, Vertical Bridge, Telesites S.A.B. de C.V. and Cellnex Telecom, S.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Vertical Bridge",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete, both for new business and for the acquisition of assets, with other public tower companies, such as Crown Castle International Corp., SBA Communications Corporation, Vertical Bridge, Telesites S.A.B. de C.V. and Cellnex Telecom, S.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cellnex Telecom, S.A.",
+   "relation_type": "competitor",
+   "section": "document",
+   "evidence_text": "We compete, both for new business and for the acquisition of assets, with other public tower companies, such as Crown Castle International Corp., SBA Communications Corporation, Vertical Bridge, Telesites S.A.B. de C.V. and Cellnex Telecom, S.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

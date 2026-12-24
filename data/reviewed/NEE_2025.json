@@ -1,0 +1,9 @@
+{
+  "ticker": "NEE",
+  "filing_id": "0000753308-26-000015",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "XPLR", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "NEE has an approximately 52.5% noncontrolling interest in XPLR, primarily through its limited partner interest in XPLR OpCo, and accounts for its ownership interest in XPLR as an equity method investment", "confidence": 0.8, "share_pct": null},
+    {"target": "Mountain Valley Pipeline", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "NEE has an approximately 33.4% noncontrolling interest in Mountain Valley Pipeline and accounts for its ownership interest as an equity method investment", "confidence": 0.85, "share_pct": null}
+  ]
+}

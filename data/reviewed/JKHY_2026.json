@@ -1,0 +1,22 @@
+{
+  "ticker": "JKHY",
+  "filing_id": "0000779152-26-000067",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Fidelity National Information Services, Inc.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our core solutions compete with large vendors that provide information and transaction processing solutions to banks and credit unions, including Fidelity National Information Services, Inc.; Fiserv, Inc.; Corelation, Inc.; and Finastra.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Fiserv, Inc.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our core solutions compete with large vendors that provide information and transaction processing solutions to banks and credit unions, including Fidelity National Information Services, Inc.; Fiserv, Inc.; Corelation, Inc.; and Finastra.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Corelation, Inc.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our core solutions compete with large vendors that provide information and transaction processing solutions to banks and credit unions, including Fidelity National Information Services, Inc.; Fiserv, Inc.; Corelation, Inc.; and Finastra.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Finastra", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our core solutions compete with large vendors that provide information and transaction processing solutions to banks and credit unions, including Fidelity National Information Services, Inc.; Fiserv, Inc.; Corelation, Inc.; and Finastra.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "IBM Corporation", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "We have established remarketing agreements with IBM Corporation, and many other hardware providers that allow Jack Henry to purchase hardware and related maintenance services at a discount and resell them directly to our clients.",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

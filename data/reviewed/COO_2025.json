@@ -1,0 +1,79 @@
+{
+ "ticker": "COO",
+ "filing_id": "0001628280-25-055615",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Johnson & Johnson Vision Care, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "CooperVision competes in the spherical, toric and multifocal lens categories of the contact lens worldwide market against Johnson & Johnson Vision Care, Inc., Alcon Inc., Bausch + Lomb as well as other smaller companies with limited product offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Alcon Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "CooperVision competes in the spherical, toric and multifocal lens categories of the contact lens worldwide market against Johnson & Johnson Vision Care, Inc., Alcon Inc., Bausch + Lomb as well as other smaller companies with limited product offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Bausch + Lomb",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "CooperVision competes in the spherical, toric and multifocal lens categories of the contact lens worldwide market against Johnson & Johnson Vision Care, Inc., Alcon Inc., Bausch + Lomb as well as other smaller companies with limited product offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Bausch Health Companies Inc.",
+   "relation_type": "competitor",
+   "section": "item1a_risk_factors",
+   "evidence_text": "Our largest competitors in the contact lens business, Johnson & Johnson Vision Care, Inc., Alcon Inc. and Bausch Health Companies Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Vitrolife Group",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the fertility market, CooperSurgical competes against Vitrolife Group, Nexpring, and Fairfax Cryobank and Fairfax EggBank.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ViaCord",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the stem cell storage field, we compete primarily with ViaCord, a division of Revvity, in the United States",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Hologic",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Larger companies such as Johnson & Johnson, Baxter International, Medtronic and Hologic have offerings that compete with our medical device products.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Medtronic",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Larger companies such as Johnson & Johnson, Baxter International, Medtronic and Hologic have offerings that compete with our medical device products.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Baxter International",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Larger companies such as Johnson & Johnson, Baxter International, Medtronic and Hologic have offerings that compete with our medical device products.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "KO",
+  "filing_id": "0001628280-26-010047",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Monster Beverage Corporation", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Monster Beverage Corporation | $ | 15,659",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Coca-Cola Europacific Partners plc", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Coca-Cola Europacific Partners plc | 7,163",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Coca-Cola FEMSA, S.A.B. de C.V.", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Coca-Cola FEMSA, S.A.B. de C.V. | 5,543",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Coca-Cola HBC AG", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Coca-Cola HBC AG | 4,051",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Coca-Cola Bottlers Japan Holdings Inc.", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Coca-Cola Bottlers Japan Holdings Inc. | 822",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Coca-Cola İçecek A.Ş.", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Coca-Cola İçecek A.Ş. | 770",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Embotelladora Andina S.A.", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Embotelladora Andina S.A. | 278",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "AC Bebidas, S. de R.L. de C.V.", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "AC Bebidas, S. de R.L. de C.V.; Coca-Cola FEMSA; CCHBC; and Coca-Cola Bottlers Japan Holdings Inc. As of December 31, 2025, we owned 18%, 21%, 20%, 28%, 22% and 24%, respectively, of these companies' outstanding shares.",
+     "confidence": 0.75, "share_pct": null}
+  ]
+}

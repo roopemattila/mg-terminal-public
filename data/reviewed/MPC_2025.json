@@ -1,0 +1,79 @@
+{
+ "ticker": "MPC",
+ "filing_id": "0001510295-26-000009",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Illinois Extension Pipeline Company, L.L.C.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Illinois Extension Pipeline Company, L.L.C. | | | 35%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "LOOP LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "LOOP LLC | | | 41% | | 313 | | | 310",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "MarEn Bakken Company LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "MarEn Bakken Company LLC | | | 25%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Capline Pipeline Company LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Capline Pipeline Company LLC | | | 33%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Gray Oak Pipeline, LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Gray Oak Pipeline, LLC | | | 25%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "WPC Parent, LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "WPC Parent, LLC | | | 30%",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Martinez Renewables LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "Martinez Renewables LLC | X | | 50%",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Dakota Access",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "MPLX holds a 9.19 percent indirect interest in a joint venture (“Dakota Access”)",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "LF Bioenergy",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "MPC accounts for our ownership interest in LF Bioenergy as an equity method investment.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

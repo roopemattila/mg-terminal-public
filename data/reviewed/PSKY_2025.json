@@ -1,0 +1,16 @@
+{
+  "ticker": "PSKY",
+  "filing_id": "0002041610-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Harbor Lights Entertainment, Inc.", "relation_type": "owner", "section": "document",
+     "evidence_text": "NAI, which was renamed Harbor Lights Entertainment, Inc. (“Harbor Lights”), holds 100% of Paramount Skydance Corporation's Class A common stock.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Oracle", "relation_type": "supplier", "section": "document",
+     "evidence_text": "During the Successor period, we made payments totaling $12 million relating to several multi-year software as a service agreements with Oracle, principally for finance and human resources, as well as Oracle software support agreements and database licenses used by various applications.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "SkyShowtime", "relation_type": "investment", "section": "document",
+     "evidence_text": "our equity-method investments principally included a 50% interest in SkyShowtime-a subscription streaming service in certain European territories",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

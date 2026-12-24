@@ -1,0 +1,10 @@
+{
+  "ticker": "CARR",
+  "filing_id": "0001783180-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Viessmann", "relation_type": "owner", "section": "item1a_risk_factors",
+     "evidence_text": "Additionally, in connection with our acquisition of the VCS Business, we issued 58,608,959 shares of our common stock to Viessmann, with which we entered into an Investor Rights Agreement that provides for, among other things, customary resale, demand and piggyback registration rights.",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

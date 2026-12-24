@@ -1,0 +1,23 @@
+{
+  "ticker": "KMB",
+  "filing_id": "0001628280-26-007567",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our largest customer, Walmart Inc., represented approximately 16% in 2025 and 2024 and 15% in 2023 of our net sales from continuing operations.",
+      "confidence": 0.97,
+      "share_pct": 16
+    },
+    {
+      "target": "Kimberly-Clark de Mexico, S.A.B. de C.V.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "As of December 31, 2025, our ownership interest in Kimberly-Clark de Mexico, S.A.B. de C.V. and subsidiaries (\"KCM\") was 47.9%.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

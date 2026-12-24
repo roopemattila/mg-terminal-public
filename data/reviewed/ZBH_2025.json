@@ -1,0 +1,31 @@
+{
+ "ticker": "ZBH",
+ "filing_id": "0001193125-26-059853",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Johnson & Johnson MedTech",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "products, our major competitors include Johnson & Johnson MedTech (formerly the DePuy Synthes Companies of Johnson & Johnson), Stryker Corporation and Smith & Nephew plc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Stryker Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "products, our major competitors include Johnson & Johnson MedTech (formerly the DePuy Synthes Companies of Johnson & Johnson), Stryker Corporation and Smith & Nephew plc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Smith & Nephew plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "products, our major competitors include Johnson & Johnson MedTech (formerly the DePuy Synthes Companies of Johnson & Johnson), Stryker Corporation and Smith & Nephew plc.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

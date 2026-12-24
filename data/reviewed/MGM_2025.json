@@ -1,0 +1,31 @@
+{
+  "ticker": "MGM",
+  "filing_id": "0000789570-26-000018",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "BetMGM, LLC",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "through our 50% ownership interest in BetMGM, LLC",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MGM Osaka Corporation",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company also has a 50% ownership interest in MGM Osaka Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "VICI",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company leases the real estate assets of Luxor, New York-New York, Park MGM, Excalibur, The Park, MGM Grand Detroit, Beau Rivage, Borgata, Empire City, MGM National Harbor, MGM Northfield Park, and MGM Springfield from VICI.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

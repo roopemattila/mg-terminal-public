@@ -1,0 +1,16 @@
+{
+  "ticker": "ROK",
+  "filing_id": "0001024478-25-000116",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Siemens AG", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "ABB Ltd", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Schneider Electric SA", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Emerson Electric Co.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Mitsubishi Electric Corp.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Honeywell International Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Dassault Systemes", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes.", "confidence": 0.9, "share_pct": null},
+    {"target": "Clearpath Robotics, Inc.", "relation_type": "subsidiary", "section": "item8_financial_statements", "evidence_text": "In October 2023, we acquired Clearpath Robotics, Inc., including its industrial division OTTO Motors (Clearpath), a company that specializes in autonomous robotics for industrial applications, headquartered in Ontario, Canada.", "confidence": 0.85, "share_pct": null},
+    {"target": "Verve Industrial Protection", "relation_type": "subsidiary", "section": "item8_financial_statements", "evidence_text": "In November 2023, we acquired Verve Industrial Protection (Verve), a cybersecurity software and services company that focuses specifically on industrial environments.", "confidence": 0.85, "share_pct": null}
+  ]
+}

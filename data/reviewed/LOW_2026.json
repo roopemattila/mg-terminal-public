@@ -1,0 +1,15 @@
+{
+  "ticker": "LOW",
+  "filing_id": "0000060667-26-000029",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "ADG",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On June 2, 2025, the Company completed the acquisition of ADG for an aggregate cash purchase price of $1.3 billion, which is included in the investing section of the consolidated statements of cash flows, net of cash acquired.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

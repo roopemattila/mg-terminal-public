@@ -1,0 +1,23 @@
+{
+  "ticker": "WDC",
+  "filing_id": "0001628280-26-057139",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Seagate Technology Holdings plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include HDD competitors such as Seagate Technology Holdings plc, and Toshiba Electronic Devices & Storage Corporation along with NAND flash suppliers that provide and enable alternative storage technologies, as well as storage systems and solutions providers.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Toshiba Electronic Devices & Storage Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include HDD competitors such as Seagate Technology Holdings plc, and Toshiba Electronic Devices & Storage Corporation along with NAND flash suppliers that provide and enable alternative storage technologies, as well as storage systems and solutions providers.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

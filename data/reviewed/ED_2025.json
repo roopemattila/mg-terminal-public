@@ -1,0 +1,13 @@
+{
+  "ticker": "ED",
+  "filing_id": "0001047862-26-000031",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Brooklyn Navy Yard Cogeneration Partners, LP", "relation_type": "supplier", "section": "item8_financial_statements",
+     "evidence_text": "CECONY has an ongoing long-term electricity purchase agreement with Brooklyn Navy Yard Cogeneration Partners, LP, a potential VIE.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "New York Transco", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Con Edison's pro rata share of earnings from its equity investment in New York Transco",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

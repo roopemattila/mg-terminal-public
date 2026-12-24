@@ -1,0 +1,55 @@
+{
+  "ticker": "COST",
+  "filing_id": "0000909832-26-000093",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Target",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Kroger",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Walmart, Target, Kroger, and Amazon are among our significant general merchandise retail competitors in the U.S.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Sam's Club",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other warehouse clubs, including Walmart's Sam's Club and BJ's Wholesale Club in the U.S.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "BJ's Wholesale Club",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We also compete with other warehouse clubs, including Walmart's Sam's Club and BJ's Wholesale Club in the U.S.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

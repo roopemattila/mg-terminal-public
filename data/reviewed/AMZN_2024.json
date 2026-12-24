@@ -1,0 +1,48 @@
+{
+  "ticker": "AMZN",
+  "work": "AMZN@2024",
+  "filing_id": "0001018724-25-000004",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Anthropic, PBC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "In Q3 2023, we invested in a $1.25 billion note from Anthropic, PBC, which is convertible to equity.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Rivian",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of December 31, 2024, we held 158 million shares of Rivian's Class A common stock, representing an approximate 14% ownership interest, and an approximate 13% voting interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Rivian",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "We determined that we have the ability to exercise significant influence over Rivian through our equity investment, our commercial arrangement for the purchase of electric vehicles and jointly-owned intellectual property, and one of our employees serving on Rivian's board of directors.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "MGM Holdings Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On March 17, 2022, we acquired MGM Holdings Inc., for cash consideration of approximately $6.1 billion, net of cash acquired, to provide more digital media content options for customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "1Life Healthcare, Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On February 22, 2023, we acquired 1Life Healthcare, Inc. (One Medical), for cash consideration of approximately $3.5 billion, net of cash acquired, to provide healthcare options for customers.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

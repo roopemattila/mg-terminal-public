@@ -1,0 +1,151 @@
+{
+  "ticker": "GNRC",
+  "filing_id": "0001437749-26-004568",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "REFUstor",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On February 1, 2023, the Company acquired REFUstor, headquartered in Pfullingen, Germany. REFUstor is a developer and supplier of battery storage hardware products, advanced software, and platform services for the commercial & industrial energy storage market.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Allmand",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On January 5, 2026, the Company completed the acquisition of Allmand, a leading manufacturer of mobile power equipment for C&I markets, headquartered in Holdrege, Nebraska, for a purchase price of $123,201. Due to the close proximity of the acquisition date and the Company's filing of its annual report on Form 10-K for the year ended December 31, 2025, the initial accounting for the business combination is not yet complete",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Spartronics Vietnam, Inc.",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "On June 9, 2023, Spartronics Vietnam, Inc., a contract manufacturer of Generac Power's clean energy products, filed multiple lawsuits against Generac Power and sub-suppliers accusing Generac Power of fraud, breaching its supply agreement with Spartronics, tortiously interfering with Spartronics' relationships with its sub-suppliers, and requesting a determination of rights under the parties' agreements in state and federal court.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Rehlko",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Briggs & Stratton",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Honda",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Husqvarna",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tesla",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Enphase",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Solar Edge",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "The Toro Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Emerson",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Residential products – Competitors include Rehlko (formerly known as Kohler Power), Briggs & Stratton, Honda, Champion, Techtronics International, Harbor Freight, Husqvarna, Ariens, Tesla, Enphase, Solar Edge, Google, Resideo, The Toro Company, EcoFlow, and Emerson, along with a number of other domestic and foreign competitors",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Caterpillar",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "C&I products – Competitors include Caterpillar, Cummins, Rehlko (formerly known as Kohler Power), IGSA, MTU (Rolls Royce), AKSA, MultiQuip, Wacker, Doosan, Atlas Copco, Himoinsa, Woodward, Planelec, and Co-map, as well as other domestic and foreign competitors that package engines and alternators into power generation equipment in local markets around the world.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cummins",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "C&I products – Competitors include Caterpillar, Cummins, Rehlko (formerly known as Kohler Power), IGSA, MTU (Rolls Royce), AKSA, MultiQuip, Wacker, Doosan, Atlas Copco, Himoinsa, Woodward, Planelec, and Co-map, as well as other domestic and foreign competitors that package engines and alternators into power generation equipment in local markets around the world.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Doosan",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "C&I products – Competitors include Caterpillar, Cummins, Rehlko (formerly known as Kohler Power), IGSA, MTU (Rolls Royce), AKSA, MultiQuip, Wacker, Doosan, Atlas Copco, Himoinsa, Woodward, Planelec, and Co-map, as well as other domestic and foreign competitors that package engines and alternators into power generation equipment in local markets around the world.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Atlas Copco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "C&I products – Competitors include Caterpillar, Cummins, Rehlko (formerly known as Kohler Power), IGSA, MTU (Rolls Royce), AKSA, MultiQuip, Wacker, Doosan, Atlas Copco, Himoinsa, Woodward, Planelec, and Co-map, as well as other domestic and foreign competitors that package engines and alternators into power generation equipment in local markets around the world.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Woodward",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "C&I products – Competitors include Caterpillar, Cummins, Rehlko (formerly known as Kohler Power), IGSA, MTU (Rolls Royce), AKSA, MultiQuip, Wacker, Doosan, Atlas Copco, Himoinsa, Woodward, Planelec, and Co-map, as well as other domestic and foreign competitors that package engines and alternators into power generation equipment in local markets around the world.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

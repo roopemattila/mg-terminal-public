@@ -1,0 +1,13 @@
+{
+  "ticker": "JNJ",
+  "filing_id": "0000200406-26-000016",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Kenvue", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "Johnson & Johnson will manufacture and supply to Kenvue certain products and, similarly, Kenvue will manufacture and supply to Johnson & Johnson certain products.",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Kenvue", "relation_type": "supplier", "section": "item8_financial_statements",
+     "evidence_text": "Johnson & Johnson will manufacture and supply to Kenvue certain products and, similarly, Kenvue will manufacture and supply to Johnson & Johnson certain products.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

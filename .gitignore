@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+data/cache/
+data/*.duckdb
+data/*.duckdb.wal
+# Backups are local; the shareable format is data/export/ (Parquet).
+data/backup/
+logs/
+*.html.tmp
+.pytest_cache/
+.streamlit/secrets.toml
+# Derived market data; build with: python scripts/build_market_data.py
+data/derived/
+
+# Desktop app (app/)
+app/node_modules/
+app/dist/
+app/release/
+app/*.log
+app/build/mgt-config.json
+app/*.tsbuildinfo
+data/reviewed/work/
+

@@ -1,0 +1,55 @@
+{
+  "ticker": "GILD",
+  "filing_id": "0000882095-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Cardinal Health",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Cardinal Health, Inc. (“Cardinal Health”) | | 29 | % | | 29 | % | | 28 | % |",
+      "confidence": 0.9,
+      "share_pct": 29
+    },
+    {
+      "target": "Cencora",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Cencora, Inc. (“Cencora”) | | 21 | % | | 21 | % | | 22 | % |",
+      "confidence": 0.9,
+      "share_pct": 21
+    },
+    {
+      "target": "McKesson",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "McKesson Corporation (“McKesson”) | | 24 | % | | 23 | % | | 24 | % |",
+      "confidence": 0.9,
+      "share_pct": 24
+    },
+    {
+      "target": "Arcus",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "As of December 31, 2025, we held 31.4 million shares, or approximately 30% of the issued and outstanding voting stock of Arcus at the time of our latest purchase of shares.",
+      "confidence": 0.95,
+      "share_pct": 30
+    },
+    {
+      "target": "Galapagos",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Pursuant to the Subscription Agreement, we purchased new ordinary shares of Galapagos and were issued warrants that confer the right to subscribe, from time to time, for a number of new shares to be issued by Galapagos sufficient to bring the number of shares owned by us to 29.9% of the issued and outstanding shares at the time of our exercises. We currently own 16.7 million shares or approximately 25.8% of the shares issued and outstanding at the time of last purchase in 2019. We are subject to a 10-year standstill restricting our ability to acquire voting securities of Galapagos exceeding more than 29.9% of the then-issued and outstanding voting securities of Galapagos. We have two designees appointed to Galapagos' board of directors as of December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": 25.8
+    },
+    {
+      "target": "Arcellx",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "We also made various purchases of Arcellx shares for which we recorded an equity investment of $299 million on our Consolidated Balance Sheets in 2023.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

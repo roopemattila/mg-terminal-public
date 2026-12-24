@@ -1,0 +1,87 @@
+{
+  "ticker": "KVUE",
+  "filing_id": "0001944048-26-000030",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Haleon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Self Care. Haleon, Procter & Gamble, Reckitt Benckiser Group, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Procter & Gamble",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Self Care. Haleon, Procter & Gamble, Reckitt Benckiser Group, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Reckitt Benckiser Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Self Care. Haleon, Procter & Gamble, Reckitt Benckiser Group, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Beiersdorf",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Skin Health and Beauty. Beiersdorf, Estée Lauder, L'Oréal, Procter & Gamble, Unilever, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Estée Lauder",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Skin Health and Beauty. Beiersdorf, Estée Lauder, L'Oréal, Procter & Gamble, Unilever, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "L'Oréal",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Skin Health and Beauty. Beiersdorf, Estée Lauder, L'Oréal, Procter & Gamble, Unilever, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Unilever",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Skin Health and Beauty. Beiersdorf, Estée Lauder, L'Oréal, Procter & Gamble, Unilever, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Church & Dwight",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Essential Health. Church & Dwight, Colgate-Palmolive, Haleon, Kimberly-Clark, Procter & Gamble, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Colgate-Palmolive",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Essential Health. Church & Dwight, Colgate-Palmolive, Haleon, Kimberly-Clark, Procter & Gamble, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Kimberly-Clark",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Essential Health. Church & Dwight, Colgate-Palmolive, Haleon, Kimberly-Clark, Procter & Gamble, and private-label brands",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

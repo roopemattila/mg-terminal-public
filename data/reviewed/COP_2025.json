@@ -1,0 +1,55 @@
+{
+ "ticker": "COP",
+ "filing_id": "0001163165-26-000009",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "PALNG",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "During 2023, we acquired a 30 percent interest in PALNG, a joint venture for the development of a large-scale LNG facility for the first phase of the Port Arthur LNG project",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "APLNG",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "APLNG-47.5 percent owned joint venture with Origin Energy (27.5 percent) and Sinopec (25 percent)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "QatarEnergy LNG N(3)",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "QatarEnergy LNG N(3) (N3)-30 percent owned joint venture with affiliates of QatarEnergy (68.5 percent) and Mitsui & Co., Ltd. (1.5 percent)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "QatarEnergy LNG NFE(4)",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "QatarEnergy LNG NFE(4) (NFE4)-25 percent owned joint venture with affiliates of QatarEnergy (70 percent) and China National Petroleum Corporation (5 percent)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Alba Plant LLC",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "We have guaranteed payment obligations as a shareholder in both Equatorial Guinea LNG Operations, S.A., a fully owned subsidiary of Equatorial Guinea LNG Holdings Limited, and Alba Plant LLC",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "Equatorial Guinea LNG Holdings Limited",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "We have guaranteed payment obligations as a shareholder in both Equatorial Guinea LNG Operations, S.A., a fully owned subsidiary of Equatorial Guinea LNG Holdings Limited, and Alba Plant LLC",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

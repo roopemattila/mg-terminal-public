@@ -1,0 +1,23 @@
+{
+  "ticker": "AAPL",
+  "filing_id": "0000320193-25-000079",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Google",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, the Company earns revenue from licensing arrangements with Google LLC (“Google”) and other companies to offer their search services on the Company's platforms and applications, and certain of these arrangements are currently subject to government investigations and legal proceedings.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nintendo",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "The Company believes that third-party developer support depends on the perceived benefits of creating software and services for the Company's products compared to competitors' platforms, such as Android for smartphones and tablets, Windows for personal computers and tablets, and PlayStation, Nintendo and Xbox for gaming platforms.",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"ticker":"MCD","filing_id":"0000063908-26-000035","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Grand Foods Holding","relation_type":"investment","section":"document","evidence_text":"The Company's primary equity method investments include partial ownership in Grand Foods Holding, an entity that operates and manages McDonald's business in mainland China, Hong Kong and Macau","confidence":0.9,"share_pct":null},
+{"target":"McDonald's Japan Holdings Co., Ltd","relation_type":"investment","section":"document","evidence_text":"partial ownership in McDonald's Japan Holdings Co., Ltd, an entity that operates and manages McDonald's business in Japan","confidence":0.9,"share_pct":null}
+]}

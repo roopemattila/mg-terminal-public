@@ -1,0 +1,31 @@
+{
+  "ticker": "MKC",
+  "filing_id": "0000063754-26-000037",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Wal-Mart Stores, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Sales to one of our Consumer segment customers, Wal-Mart Stores, Inc., accounted for consolidated sales of approximately 12% in 2025, 2024, and 2023.",
+      "confidence": 0.95,
+      "share_pct": 12
+    },
+    {
+      "target": "PepsiCo, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Sales to one of our Flavor Solutions segment customers, PepsiCo, Inc., accounted for consolidated sales of approximately 12% in 2025, and 13% in both 2024 and 2023.",
+      "confidence": 0.95,
+      "share_pct": 12
+    },
+    {
+      "target": "McCormick de Mexico",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our principal earnings from unconsolidated affiliates are from our 50% interest in McCormick de Mexico.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "ticker": "GOOGL",
+  "work": "GOOGL@2024",
+  "filing_id": "0001652044-25-000014",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Waymo",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "Waymo, a fully autonomous driving technology company and a consolidated VIE, received $5.6 billion in funding during the year ended December 31, 2024, the majority of which was funded by Alphabet.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

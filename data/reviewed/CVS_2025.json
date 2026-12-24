@@ -1,0 +1,63 @@
+{
+  "ticker": "CVS",
+  "filing_id": "0000064803-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Prime Therapeutics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Health Services segment has a significant number of competitors offering PBM services, including large, national PBM companies (e.g., Prime Therapeutics and MedImpact), PBMs owned by large national health plans (e.g., the Express Scripts business of Cigna Corporation and the Optum Rx business of UnitedHealth Group) and smaller standalone PBMs",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MedImpact",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Health Services segment has a significant number of competitors offering PBM services, including large, national PBM companies (e.g., Prime Therapeutics and MedImpact), PBMs owned by large national health plans (e.g., the Express Scripts business of Cigna Corporation and the Optum Rx business of UnitedHealth Group) and smaller standalone PBMs",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cigna Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Health Services segment has a significant number of competitors offering PBM services, including large, national PBM companies (e.g., Prime Therapeutics and MedImpact), PBMs owned by large national health plans (e.g., the Express Scripts business of Cigna Corporation and the Optum Rx business of UnitedHealth Group) and smaller standalone PBMs",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "UnitedHealth Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The Health Services segment has a significant number of competitors offering PBM services, including large, national PBM companies (e.g., Prime Therapeutics and MedImpact), PBMs owned by large national health plans (e.g., the Express Scripts business of Cigna Corporation and the Optum Rx business of UnitedHealth Group) and smaller standalone PBMs",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Walgreens",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the areas it serves, the Company competes with other drugstore chains (e.g., Walgreens), supermarkets, discount retailers (e.g., Walmart), independent pharmacies, restrictive pharmacy networks, online retailers (e.g., Amazon), membership clubs, infusion pharmacies, as well as mail order dispensing pharmacies",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Walmart",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the areas it serves, the Company competes with other drugstore chains (e.g., Walgreens), supermarkets, discount retailers (e.g., Walmart), independent pharmacies, restrictive pharmacy networks, online retailers (e.g., Amazon), membership clubs, infusion pharmacies, as well as mail order dispensing pharmacies",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the areas it serves, the Company competes with other drugstore chains (e.g., Walgreens), supermarkets, discount retailers (e.g., Walmart), independent pharmacies, restrictive pharmacy networks, online retailers (e.g., Amazon), membership clubs, infusion pharmacies, as well as mail order dispensing pharmacies",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

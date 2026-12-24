@@ -1,0 +1,39 @@
+{
+  "ticker": "CI",
+  "filing_id": "0001739940-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Centene Corporation",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Express Scripts and Centene Corporation (\"Centene\") have a multiyear agreement, which began January 1, 2024, to manage pharmacy benefit services for Centene's customers, providing them with access to the extensive Express Scripts national network of retail pharmacies.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Prime Therapeutics LLC",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Express Scripts and Prime Therapeutics LLC (\"Prime\") have agreements to deliver improved choice and affordability for Prime's clients and customers by enhancing retail pharmacy networks, providing access to Accredo and Express Scripts Pharmacy, and providing pharmaceutical manufacturer value.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Change Healthcare",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, Change Healthcare, a health technology company owned by UnitedHealth Group and a service provider for certain of our pharmacy benefit management services, was the victim of a ransomware attack in February 2024.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Shields Health Solutions",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In August 2025, the Company entered into a new 364-day term loan facility (the \"Term Loan Facility\") and borrowed $2.0 billion to partially fund an investment in Shields Health Solutions (\"Shields\"), a leading specialty pharmacy management company.",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "EXE",
+  "filing_id": "0000895126-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Momentum Sustainable Ventures LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "We did not make any contributions to equity method investments during the year ended December 31, 2025 and during the years ended December 31, 2024 and 2023, we contributed approximately $58 million and $220 million, respectively, to equity method investments, which primarily consisted of our investment with Momentum Sustainable Ventures LLC. Additional discussion around our investment with Momentum Sustainable Ventures LLC is in Note 15.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

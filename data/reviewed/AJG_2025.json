@@ -1,0 +1,23 @@
+{
+ "ticker": "AJG",
+ "filing_id": "0001628280-26-008662",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Casanueva Perez S.A.P.I. de C.V.",
+   "relation_type": "investment",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We own interests in firms where we do not exercise management control (such as Casanueva Perez S.A.P.I. de C.V. in Mexico and Renomia, A.S. in the Czech Republic)",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Renomia, A.S.",
+   "relation_type": "investment",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We own interests in firms where we do not exercise management control (such as Casanueva Perez S.A.P.I. de C.V. in Mexico and Renomia, A.S. in the Czech Republic)",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

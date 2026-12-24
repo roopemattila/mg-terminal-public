@@ -1,0 +1,47 @@
+{
+  "ticker": "CME",
+  "filing_id": "0001156375-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Google Cloud",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "This includes, but is not limited to, the successful development and migration of our markets and supporting operational and business functions to the Google Cloud in the new private Google Cloud region.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "FanDuel Prediction Markets Holdings LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The company owns 51% of the equity interest in FanDuel Prediction Markets Holdings LLC (FanDuel Prediction Markets), and accounts for its investment in FanDuel Prediction Markets using the equity method of accounting.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "GME Holdings Limited",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The company owns a 33% interest in GME Holdings Limited (GME Holdings), and accounts for its investment in GME Holdings using the equity method of accounting.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "S&P Dow Jones Indices LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The company owns a 27% interest in S&P Dow Jones Indices LLC and accounts for its investment in S&P Dow Jones Indices LLC using the equity method of accounting.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Shanghai CFETS-NEX International Money Broking Co., Ltd.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The company owns a 33% interest in Shanghai CFETS-NEX International Money Broking Co., Ltd. (CFETS) and accounts for its investment in CFETS using the equity method of accounting.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

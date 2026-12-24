@@ -1,0 +1,10 @@
+{
+  "ticker": "TECH",
+  "filing_id": "0001104659-26-100322",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Thermo Fisher Scientific", "relation_type": "customer", "section": "item1_business", "evidence_text": "We sell our products directly to customers who are primarily located in North America, Europe and China, as well as through a distribution agreement with Thermo Fisher Scientific.", "confidence": 0.8, "share_pct": null},
+    {"target": "Wilson Wolf", "relation_type": "investment", "section": "item7_mdna", "evidence_text": "During fiscal 2023, Wilson Wolf met the EBITDA target and the Company paid an additional $232 million to acquire 19.9% of Wilson Wolf.", "confidence": 0.9, "share_pct": null},
+    {"target": "MDxHealth", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "In September 2025, the Company received MDxHealth SA (“MDxHealth”) stock as part of our divestiture of Exosome Diagnostics", "confidence": 0.6, "share_pct": null}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "WMT",
+  "filing_id": "0000104169-26-000055",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "VIZIO", "relation_type": "subsidiary", "section": "item1a_risk_factors",
+     "evidence_text": "the acquisition of VIZIO for net consideration of $1.9 billion in the prior year",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

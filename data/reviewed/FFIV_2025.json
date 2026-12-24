@@ -1,0 +1,63 @@
+{
+ "ticker": "FFIV",
+ "filing_id": "0001048695-25-000157",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Citrix",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our F5 BIG-IP offerings compete against Citrix and Broadcom.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Broadcom",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our F5 BIG-IP offerings compete against Citrix and Broadcom.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our lightweight, agile, developer-friendly F5 NGINX offerings, which provide capabilities like optimizing Kubernetes traffic management and load balancing cloud-native and hybrid cloud applications compete against Amazon Web Services (\"AWS\"), Google Cloud Platform, Envoy, and HAProxy.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Akamai",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "F5 competes with traditional edge players including Akamai, Cloudflare and Fastly, as well as networking vendors including Broadcom and Cisco, and pure-play vendors like Aviatrix, and public cloud providers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cloudflare",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "F5 competes with traditional edge players including Akamai, Cloudflare and Fastly, as well as networking vendors including Broadcom and Cisco, and pure-play vendors like Aviatrix, and public cloud providers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Fastly",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "F5 competes with traditional edge players including Akamai, Cloudflare and Fastly, as well as networking vendors including Broadcom and Cisco, and pure-play vendors like Aviatrix, and public cloud providers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cisco",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "F5 competes with traditional edge players including Akamai, Cloudflare and Fastly, as well as networking vendors including Broadcom and Cisco, and pure-play vendors like Aviatrix, and public cloud providers.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+  "ticker": "ANET",
+  "filing_id": "0001596532-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Jabil Inc.",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sanmina Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn Hon Hai",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation and Foxconn Hon Hai.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In particular, we are primarily reliant upon our predominant merchant silicon vendor, Broadcom, for our switching chips.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell/EMC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Extreme Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Juniper Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nvidia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have historically been dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors that utilize open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Darktrace",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the NDR market, our Arista NDR offerings compete with other network security vendors including Cisco, Darktrace, and ExtraHop.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ExtraHop",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the NDR market, our Arista NDR offerings compete with other network security vendors including Cisco, Darktrace, and ExtraHop.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Gigamon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Keysight",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Netscout",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "VeloCloud",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On June 30, 2025, we completed the acquisition of the VeloCloud business (\"VeloCloud\") from Broadcom for total cash consideration of $300.0 million.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "ticker": "CIEN",
+  "filing_id": "0001628280-25-056698",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "AT&T",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Sales to AT&T were $500.7 million, or 10.5% of total revenue, in fiscal 2025, and $475.3 million, or 11.8% of total revenue, in fiscal 2024.",
+      "confidence": 0.95,
+      "share_pct": 10.5
+    },
+    {
+      "target": "Nokia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ZTE",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors include Nokia, Huawei, Cisco, Hewlett Packard Enterprise, and ZTE.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Marvell Technology Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, as we advance our interconnects and market expansion strategy to address needs inside and around the data center, we will begin to compete with additional competitors, including Marvell Technology Group, Credo Technology Group, and Broadcom.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Credo Technology Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, as we advance our interconnects and market expansion strategy to address needs inside and around the data center, we will begin to compete with additional competitors, including Marvell Technology Group, Credo Technology Group, and Broadcom.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, as we advance our interconnects and market expansion strategy to address needs inside and around the data center, we will begin to compete with additional competitors, including Marvell Technology Group, Credo Technology Group, and Broadcom.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Amdocs",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "ServiceNow",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Netcracker",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Ericsson",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Competitors for our Blue Planet Automation Software include Cisco, Nokia, Amdocs, ServiceNow, Netcracker, and Ericsson.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Nubis",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "In an effort to expand our addressable market, during the fourth quarter of fiscal 2025, we acquired privately-held Nubis, which specializes in high-performance, ultra-compact, low-power optical and electrical interconnects tailored to support AI workloads.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

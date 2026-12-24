@@ -1,0 +1,31 @@
+{
+  "ticker": "DELL",
+  "filing_id": "0001571996-26-000008",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "VMware",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We continue to integrate and embed certain VMware products and services with our VxRail solution for end-user customers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Silver Lake Partners",
+      "relation_type": "owner",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Because of these disparate voting rights, Michael Dell and the Susan Lieberman Dell Separate Property Trust (the “MD stockholders”) and certain investment funds affiliated with Silver Lake Partners (the “SLP stockholders”) collectively held common stock representing approximately 91.7% of the total voting power of our outstanding common stock as of March 9, 2026.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MSD Partners",
+      "relation_type": "owner",
+      "section": "item1a_risk_factors",
+      "evidence_text": "The MD stockholders, the MSD Partners stockholders, and the SLP stockholders and their respective affiliates may have interests that conflict with the interests of other stockholders or those of Dell Technologies.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

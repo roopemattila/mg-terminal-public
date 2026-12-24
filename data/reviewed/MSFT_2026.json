@@ -1,0 +1,23 @@
+{
+  "ticker": "MSFT",
+  "filing_id": "0001193125-26-323660",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "OpenAI",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "We have an investment accounted for under the equity method that represents an approximate 25% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850, Related Party Disclosures (“ASC 850”).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "OpenAI",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "For fiscal year 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $24.1 billion, and accounts receivable from OpenAI as of June 30, 2026 was $6.0 billion.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

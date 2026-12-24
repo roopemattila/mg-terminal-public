@@ -1,0 +1,15 @@
+{
+ "ticker": "MCHP",
+ "filing_id": "0000827054-26-000016",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Arrow Electronics",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "With the exception of Arrow Electronics, our largest distributor, which accounted for 12% and 10% of our net sales in fiscal 2026 and in fiscal 2025, respectively,",
+   "confidence": 0.95,
+   "share_pct": 12
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "ticker": "CHD",
+  "filing_id": "0001193125-26-048139",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In each of the years ended December 31, 2025, 2024 and 2023, net sales to our largest customer, Walmart Inc. and its affiliates (“Walmart”), were approximately 23% of our consolidated net sales.",
+      "confidence": 0.95,
+      "share_pct": 23
+    },
+    {
+      "target": "Tata Chemicals (Soda Ash) Partners",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The partnership agreement and other supply agreements between Tata Chemicals (Soda Ash) Partners and us are terminable upon two years notice by either of us.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Armand Products Company",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We and Occidental Chemical Corporation are equal partners in a joint venture, Armand Products Company (“Armand”), which manufactures and markets potassium carbonate and potassium bicarbonate for sale in domestic and international markets.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Touchland Holding Corp",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "On July 16, 2025, the Company completed the acquisition of Touchland Holding Corp (“Touchland”), the developer of TOUCHLAND® hand sanitizer products",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Procter & Gamble Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the Consumer Domestic and Consumer International segments include, among others, Procter & Gamble Company (“P&G”), The Clorox Company, Colgate-Palmolive Company",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "The Clorox Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the Consumer Domestic and Consumer International segments include, among others, Procter & Gamble Company (“P&G”), The Clorox Company, Colgate-Palmolive Company",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Colgate-Palmolive Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competitors in the Consumer Domestic and Consumer International segments include, among others, Procter & Gamble Company (“P&G”), The Clorox Company, Colgate-Palmolive Company",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cargill Incorporated",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our key competitors with respect to our SPD segment are Cargill Incorporated, Lallemand Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lallemand Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our key competitors with respect to our SPD segment are Cargill Incorporated, Lallemand Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

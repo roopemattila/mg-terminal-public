@@ -1,0 +1,39 @@
+{
+  "ticker": "LNT",
+  "filing_id": "0000352541-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "ATC",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "ATC Holdings is comprised of a 16% ownership interest in ATC and a 20% ownership interest in ATC Holdco LLC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ATC Holdco LLC",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "ATC Holdings is comprised of a 16% ownership interest in ATC and a 20% ownership interest in ATC Holdco LLC.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ITC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "IPL and WPL do not own electric transmission service assets and currently receive transmission services from ITC and ATC, respectively.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ATC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "IPL and WPL do not own electric transmission service assets and currently receive transmission services from ITC and ATC, respectively.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

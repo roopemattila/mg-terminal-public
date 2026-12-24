@@ -1,0 +1,4 @@
+{"ticker":"SO","filing_id":"0000092122-26-000006","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Southern Natural Gas Company, L.L.C.","relation_type":"investment","section":"item8_financial_statements","evidence_text":"We did not audit the financial statements of Southern Natural Gas Company, L.L.C. (SNG), Southern Company Gas' investment which is accounted for by the use of the equity method.","confidence":0.9,"share_pct":null},
+{"target":"SEGCO","relation_type":"investment","section":"item8_financial_statements","evidence_text":"Alabama Power and Georgia Power own equally all of the outstanding capital stock of SEGCO, which owns electric generating units at Plant Gaston with a total rated capacity of 1,020 MWs, as well as associated transmission facilities.","confidence":0.7,"share_pct":null}
+]}

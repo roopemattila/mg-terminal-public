@@ -1,0 +1,15 @@
+{
+  "ticker": "CL",
+  "filing_id": "0000021665-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Walmart, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Our sales to Walmart, Inc. and its affiliates represented approximately 11% of our Net sales in 2025.",
+      "confidence": 0.95,
+      "share_pct": 11.0
+    }
+  ]
+}

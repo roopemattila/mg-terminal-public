@@ -1,0 +1,231 @@
+{
+  "ticker": "NVDA",
+  "filing_id": "0001045810-26-000021",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "TSMC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We utilize foundries, such as Taiwan Semiconductor Manufacturing Company Limited, or TSMC, and Samsung Electronics Co., Ltd., or Samsung, to produce our semiconductor wafers.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "SK Hynix",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Micron Technology",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Hon Hai Precision Industry",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Wistron Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Fabrinet",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We engage with independent subcontractors and contract manufacturers such as Hon Hai Precision Industry Co., Ltd., Wistron Corporation, and Fabrinet to perform assembly, testing and packaging of our final products.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Groq",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "The change in Other income, net, compared to fiscal year 2025, was primarily driven by unrealized gains in non-marketable and publicly-held equity securities, including gains from our previously announced investment in Intel's common stock.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co. Ltd., or Huawei, and Intel Corporation, or Intel;",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co. Ltd., or Huawei, and Intel Corporation, or Intel;",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers and licensors of hardware and software for discrete and integrated GPUs, custom chips and other accelerated computing solutions, including solutions offered for AI, such as Advanced Micro Devices, Inc., or AMD, Huawei Technologies Co. Ltd., or Huawei, and Intel Corporation, or Intel;",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Alibaba Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft;",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Alphabet",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft;",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft;",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Baidu",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft;",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•large cloud services companies with internal teams designing hardware and software that incorporate accelerated or AI computing functionality as part of their internal solutions or platforms, such as Alibaba Group, Alphabet Inc., Amazon, Inc., or Amazon, Baidu, Inc., Huawei, and Microsoft Corporation, or Microsoft;",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ambarella",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Qualcomm",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Renesas Electronics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Tesla",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•suppliers of hardware and software for SoC products that are used in servers or embedded into automobiles, autonomous machines, and gaming devices, such as Ambarella, Inc., AMD, Broadcom, Intel, Qualcomm Incorporated, Renesas Electronics Corporation, and Samsung, or companies with internal teams designing SoC products for their own products and services, such as Tesla, Inc.; and",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Arista Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lumentum",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Marvell Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "•networking products consisting of switches, network adapters (including DPUs), and cable solutions (including optical modules) include such as AMD, Arista Networks, Broadcom, Cisco Systems, Inc., Hewlett Packard Enterprise Company, Huawei, Intel, Lumentum Holdings Inc., and Marvell Technology, Inc, as well as internal teams of system vendors and large cloud services companies.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

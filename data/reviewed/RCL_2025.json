@@ -1,0 +1,79 @@
+{
+  "ticker": "RCL",
+  "filing_id": "0000884887-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "TUI Cruises GmbH",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We also own a 50% joint venture interest in TUI Cruises GmbH",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Chantiers de l'Atlantique",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In December 2025, we signed agreements with Chantiers de l'Atlantique to build two ships of a new generation for Royal Caribbean, known as Discovery-class ships, which are expected to enter service in 2029 and 2032, respectively.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Fincantieri",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Mein Schiff Flow | | Fincantieri | | 2nd Quarter 2026 | | 4,100",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Carnival Corporation & plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal cruise competitors are Carnival Corporation & plc",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Disney Cruise Line",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Disney Cruise Line; MSC Cruises",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "MSC Cruises",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Disney Cruise Line; MSC Cruises",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Norwegian Cruise Line Holdings Ltd",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Norwegian Cruise Line Holdings Ltd",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Viking",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Viking, and Virgin Voyages",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Virgin Voyages",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Viking, and Virgin Voyages",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

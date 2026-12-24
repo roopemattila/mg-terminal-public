@@ -1,0 +1,71 @@
+{
+ "ticker": "CDNS",
+ "filing_id": "0000813672-26-000016",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Synopsys, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Key competitors include Synopsys, Inc., Ansys, Inc. (acquired by Synopsys), Siemens EDA,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Siemens EDA",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Key competitors include Synopsys, Inc., Ansys, Inc. (acquired by Synopsys), Siemens EDA,",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Keysight Technologies, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "U.S.-based competitors include Keysight Technologies, Inc., Schrödinger, Inc., and CEVA, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "CEVA, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "U.S.-based competitors include Keysight Technologies, Inc., Schrödinger, Inc., and CEVA, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Altium Limited",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "international competitors include Altium Limited (acquired by Renesas Electronics Corporation) and Zuken, Inc. (Japan)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Zuken, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "international competitors include Altium Limited (acquired by Renesas Electronics Corporation) and Zuken, Inc. (Japan)",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "VLAB Works",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "With our acquisition of VLAB Works in fiscal 2025, we expanded our automotive electronic software and hardware development capabilities to include advanced virtual prototyping technology.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Secure-IC",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "with the acquisition of Secure-IC, a leader in embedded security IP, solutions, and evaluation tools.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

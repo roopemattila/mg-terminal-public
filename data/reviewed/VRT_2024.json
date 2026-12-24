@@ -1,0 +1,80 @@
+{
+  "ticker": "VRT",
+  "work": "VRT@2024",
+  "filing_id": "0001628280-25-005905",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Delta Electronics, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Stulz GmbH",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Johnson Controls International PLC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Socomec Holding SA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Schneider Electric, S.E.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Eaton Corporation Plc",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Legrand SA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei Investment & Holding Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Across our three geographic segments, we encounter two principal types of competitors: niche players (e.g., Delta Electronics, Inc., Stulz GmbH, Johnson Controls International PLC, and Socomec Holding SA) and large-scale global competitors (e.g., Schneider Electric, S.E., Eaton Corporation Plc, Legrand SA, and Huawei Investment & Holding Co., Ltd.)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CoolTera Ltd.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On December 4, 2023, the Company entered into a sale and purchase agreement to acquire CoolTera Ltd. The transaction closed on December 8, 2023.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

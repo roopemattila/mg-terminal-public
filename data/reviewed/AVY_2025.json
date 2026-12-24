@@ -1,0 +1,111 @@
+{
+ "ticker": "AVY",
+ "filing_id": "0000008818-26-000015",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "UPM Adhesive Materials",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our larger competitors in label materials include UPM Adhesive Materials, a subsidiary of UPM Corporation; Fedrigoni Self-Adhesives; Lintec Corporation; Flexcon Corporation, Inc.; and an array of smaller regional and local companies.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Fedrigoni Self-Adhesives",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our larger competitors in label materials include UPM Adhesive Materials, a subsidiary of UPM Corporation; Fedrigoni Self-Adhesives; Lintec Corporation; Flexcon Corporation, Inc.; and an array of smaller regional and local companies.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Lintec Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our larger competitors in label materials include UPM Adhesive Materials, a subsidiary of UPM Corporation; Fedrigoni Self-Adhesives; Lintec Corporation; Flexcon Corporation, Inc.; and an array of smaller regional and local companies.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Flexcon Corporation, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our larger competitors in label materials include UPM Adhesive Materials, a subsidiary of UPM Corporation; Fedrigoni Self-Adhesives; Lintec Corporation; Flexcon Corporation, Inc.; and an array of smaller regional and local companies.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "3M Company",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "For graphics and reflective products, our largest competitors are 3M Company (“3M”) and the Orafol Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Orafol Group",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "For graphics and reflective products, our largest competitors are 3M Company (“3M”) and the Orafol Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Tesa-SE",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "For performance tapes products, our competitors include 3M; Tesa-SE, a subsidiary of Beiersdorf AG; Nitto Denko Corporation; and numerous regional and specialty suppliers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Nitto Denko Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "For performance tapes products, our competitors include 3M; Tesa-SE, a subsidiary of Beiersdorf AG; Nitto Denko Corporation; and numerous regional and specialty suppliers.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Checkpoint Systems, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the Solutions Group, our primary competitors include Checkpoint Systems, Inc., a subsidiary of CCL Industries Inc.; R-pac International Corporation; SML Group Limited; Arizon RFID Technology Cayman Co Ltd; and Tageos SAS, a subsidiary of Fedrigoni Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "R-pac International Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the Solutions Group, our primary competitors include Checkpoint Systems, Inc., a subsidiary of CCL Industries Inc.; R-pac International Corporation; SML Group Limited; Arizon RFID Technology Cayman Co Ltd; and Tageos SAS, a subsidiary of Fedrigoni Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SML Group Limited",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the Solutions Group, our primary competitors include Checkpoint Systems, Inc., a subsidiary of CCL Industries Inc.; R-pac International Corporation; SML Group Limited; Arizon RFID Technology Cayman Co Ltd; and Tageos SAS, a subsidiary of Fedrigoni Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Arizon RFID Technology Cayman Co Ltd",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the Solutions Group, our primary competitors include Checkpoint Systems, Inc., a subsidiary of CCL Industries Inc.; R-pac International Corporation; SML Group Limited; Arizon RFID Technology Cayman Co Ltd; and Tageos SAS, a subsidiary of Fedrigoni Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Tageos SAS",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "In the Solutions Group, our primary competitors include Checkpoint Systems, Inc., a subsidiary of CCL Industries Inc.; R-pac International Corporation; SML Group Limited; Arizon RFID Technology Cayman Co Ltd; and Tageos SAS, a subsidiary of Fedrigoni Group.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

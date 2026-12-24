@@ -1,0 +1,40 @@
+{
+  "ticker": "MSFT",
+  "work": "MSFT@2025",
+  "filing_id": "0000950170-25-100235",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "OpenAI",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "Microsoft is a major investor in OpenAI, and the companies have reciprocal revenue-sharing arrangements.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "We have distribution agreements covering one or more of our products with virtually all the multinational OEMs, including Dell, Hewlett-Packard, Lenovo, and with many regional and local OEMs",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "We have distribution agreements covering one or more of our products with virtually all the multinational OEMs, including Dell, Hewlett-Packard, Lenovo, and with many regional and local OEMs",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "We have distribution agreements covering one or more of our products with virtually all the multinational OEMs, including Dell, Hewlett-Packard, Lenovo, and with many regional and local OEMs",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

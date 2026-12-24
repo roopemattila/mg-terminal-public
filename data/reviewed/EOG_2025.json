@@ -1,0 +1,10 @@
+{
+  "ticker": "EOG",
+  "filing_id": "0000821189-26-000054",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "National Gas Company of Trinidad and Tobago Limited", "relation_type": "customer", "section": "item1_business", "evidence_text": "In 2025, natural gas volumes from Trinidad were sold to the National Gas Company of Trinidad and Tobago Limited and its subsidiary under two natural gas sales arrangements.", "confidence": 0.9, "share_pct": null},
+    {"target": "Heritage Petroleum Company Limited", "relation_type": "customer", "section": "item1_business", "evidence_text": "Crude oil and condensate are sold to both Heritage Petroleum Company Limited and BP Trinidad and Tobago LLC.", "confidence": 0.9, "share_pct": null},
+    {"target": "BP Trinidad and Tobago LLC", "relation_type": "customer", "section": "item1_business", "evidence_text": "Crude oil and condensate are sold to both Heritage Petroleum Company Limited and BP Trinidad and Tobago LLC.", "confidence": 0.9, "share_pct": null}
+  ]
+}

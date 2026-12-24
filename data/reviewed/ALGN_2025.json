@@ -1,0 +1,39 @@
+{
+ "ticker": "ALGN",
+ "filing_id": "0001097149-26-000014",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Heartland Dental Holding Corporation",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "with Heartland Dental Holding Corporation (“Heartland”). Pursuant to the Heartland Subscription Agreements we acquired less than a 5% equity interest in total",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "New SD Holding Company, L.P.",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "with New SD Holding Company, L.P. (“SD Holding Company”). Pursuant to the Smile Doctors Subscription Agreements, we acquired less than a 3% equity interest through the purchase of Class A Common Units for $40 million",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Cubicure GmbH",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "we completed the acquisition of privately-held Cubicure GmbH",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "United Parcel Service, Inc.",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We depend on commercial freight carriers, primarily United Parcel Service, Inc., to deliver our products.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

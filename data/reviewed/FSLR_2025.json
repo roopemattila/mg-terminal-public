@@ -1,0 +1,31 @@
+{
+  "ticker": "FSLR",
+  "filing_id": "0001274494-26-000021",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Silicon Ranch Corporation",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "During 2025, Silicon Ranch Corporation and NextEra Energy each accounted for 10% or more of our net sales, and the majority of our solar modules were sold to developers and operators of systems in the United States.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NextEra Energy",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "During 2025, Silicon Ranch Corporation and NextEra Energy each accounted for 10% or more of our net sales, and the majority of our solar modules were sold to developers and operators of systems in the United States.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lightsource Renewable Energy Trading, LLC",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "asserting that BP Solar Holding LLC and its affiliate Lightsource Renewable Energy Trading, LLC (together, the “Defendants”) breached their contractual obligations with First Solar, having entered into various master supply agreements to purchase solar modules from First Solar",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "ticker": "GL",
+  "filing_id": "0000320335-26-000090",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Globe Life Re Ltd",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "In 2025, we formed a second Bermuda company, Globe Life Re Ltd. (\"GL Re\"), which is an indirect wholly-owned subsidiary of Globe Life Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TMK Re, Ltd.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "The letters of credit were issued by TMK Re, Ltd., a wholly-owned subsidiary",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

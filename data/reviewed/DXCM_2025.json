@@ -1,0 +1,19 @@
+{
+  "ticker": "DXCM",
+  "filing_id": "0001093557-26-000027",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Abbott Laboratories", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "In selling our current CGM systems, we compete directly with the Diabetes Care division of Abbott Laboratories",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Medtronic", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Medtronic (MiniMed) markets and sells a standalone glucose monitoring product called Guardian Connect",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Roche Diagnostics", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Roche Diabetes Care, a division of Roche Diagnostics",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "LifeScan, Inc.", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "privately-held LifeScan, Inc.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

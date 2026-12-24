@@ -1,0 +1,71 @@
+{
+  "ticker": "CTSH",
+  "filing_id": "0001058290-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Accenture",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Capgemini",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Infosys Technologies",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wipro",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tata Consultancy Services",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "HCL Technologies",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "EPAM Systems",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Genpact",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

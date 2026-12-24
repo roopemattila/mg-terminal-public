@@ -1,0 +1,143 @@
+{
+ "ticker": "SRE",
+ "filing_id": "0001032208-26-000010",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Oncor Holdings",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Sempra Texas Utilities is comprised of our equity method investments in Oncor Holdings and Sharyland Holdings.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sharyland Holdings",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "Sempra owns a 50% interest in Sharyland Holdings, which owns a 100% interest in Sharyland Utilities.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Cameron LNG",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "SI Partners owns 50.2% of Cameron LNG JV. An affiliate of TotalEnergies SE, an affiliate of Mitsui & Co., Ltd., and Japan LNG Investment, LLC (a company jointly owned by Mitsubishi Corporation and Nippon Yusen Kabushiki Kaisha) each own 16.6% of Cameron LNG JV. SI Partners accounts for its ownership interest in Cameron LNG JV under the equity method.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "ConocoPhillips",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "ConocoPhillips for a 20-year term for 4 Mtpa of LNG on a free-on-board basis",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "EQT Corporation",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "EQT Corporation for a 20-year term for 2 Mtpa of LNG on a free-on-board basis",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "JERA Co. Inc.",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "JERA Co. Inc. for a 20-year term for 1.5 Mtpa of LNG on a free-on-board basis",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TotalEnergies SE",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "with an affiliate of TotalEnergies SE for approximately 1.7 Mtpa of LNG",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Mitsui & Co., Ltd.",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "with Mitsui & Co., Ltd. for approximately 0.8 Mtpa of LNG",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Shell",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "a firm storage and nitrogen injection service agreement with Shell that expires in May 2028",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "CFE",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "has customers in both the U.S. and Mexico, including the CFE.",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "Silicon Valley Power",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "SI Partners has a 20-year PPA with Silicon Valley Power for the long-term supply of renewable energy to the City of Santa Clara, California.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Tangguh PSC",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "SI Partners has an LNG SPA through 2029 with Tangguh PSC for the supply of the equivalent of 500 MMcf of natural gas per day at a price based on the SoCal Border index for natural gas.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "El Paso Natural Gas Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Energy companies, primarily El Paso Natural Gas Company, Transwestern Pipeline Company and Kern River Gas Transmission Company, provide transportation services into SoCalGas' intrastate transmission system for supplies purchased by SoCalGas.",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "Transwestern Pipeline Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Energy companies, primarily El Paso Natural Gas Company, Transwestern Pipeline Company and Kern River Gas Transmission Company, provide transportation services into SoCalGas' intrastate transmission system for supplies purchased by SoCalGas.",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "Kern River Gas Transmission Company",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "Energy companies, primarily El Paso Natural Gas Company, Transwestern Pipeline Company and Kern River Gas Transmission Company, provide transportation services into SoCalGas' intrastate transmission system for supplies purchased by SoCalGas.",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "IEnova",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "SI Partners owns a 100% interest in Sempra LNG Holding, LP and a 99.9% interest in IEnova at December 31, 2025.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sempra LNG Holding, LP",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "SI Partners owns a 100% interest in Sempra LNG Holding, LP and a 99.9% interest in IEnova at December 31, 2025.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

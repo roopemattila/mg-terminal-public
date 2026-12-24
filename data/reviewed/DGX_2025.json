@@ -1,0 +1,9 @@
+{
+  "ticker": "DGX",
+  "filing_id": "0001022079-26-000015",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Laboratory Corporation of America Holdings", "relation_type": "competitor", "section": "document", "evidence_text": "Our largest commercial clinical laboratory competitor is Laboratory Corporation of America Holdings, Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "Corewell Health", "relation_type": "customer", "section": "document", "evidence_text": "In addition, we provide the full complement of our Collaborative Lab Solutions offering for Corewell Health.", "confidence": 0.75, "share_pct": null}
+  ]
+}

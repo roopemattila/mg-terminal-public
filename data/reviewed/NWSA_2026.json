@@ -1,0 +1,111 @@
+{
+ "ticker": "NWSA",
+ "filing_id": "0001564708-26-000175",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "The Company relies on Amazon Web Services to supply cloud-based services used in many of the Company's business activities and Google to provide workspace and other enterprise services.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Google",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "The Company relies on Amazon Web Services to supply cloud-based services used in many of the Company's business activities and Google to provide workspace and other enterprise services.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins derives its revenue from the sale and licensing of print and digital books to a customer base that includes global technology companies, traditional brick and mortar booksellers, wholesale clubs and discount stores, including Amazon, Apple, Barnes & Noble and Tesco, as well as from third-party distribution services.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Apple",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins derives its revenue from the sale and licensing of print and digital books to a customer base that includes global technology companies, traditional brick and mortar booksellers, wholesale clubs and discount stores, including Amazon, Apple, Barnes & Noble and Tesco, as well as from third-party distribution services.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Barnes & Noble",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins derives its revenue from the sale and licensing of print and digital books to a customer base that includes global technology companies, traditional brick and mortar booksellers, wholesale clubs and discount stores, including Amazon, Apple, Barnes & Noble and Tesco, as well as from third-party distribution services.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Tesco",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins derives its revenue from the sale and licensing of print and digital books to a customer base that includes global technology companies, traditional brick and mortar booksellers, wholesale clubs and discount stores, including Amazon, Apple, Barnes & Noble and Tesco, as well as from third-party distribution services.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Penguin Random House",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins competes with other large publishers, such as Penguin Random House, Simon & Schuster, Hachette Livre and Macmillan",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Simon & Schuster",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins competes with other large publishers, such as Penguin Random House, Simon & Schuster, Hachette Livre and Macmillan",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Hachette Livre",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins competes with other large publishers, such as Penguin Random House, Simon & Schuster, Hachette Livre and Macmillan",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Macmillan",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "HarperCollins competes with other large publishers, such as Penguin Random House, Simon & Schuster, Hachette Livre and Macmillan",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Reuters News",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "The Dow Jones segment's professional information products that target enterprise customers compete with various information service providers, compliance data providers, global financial newswires and energy and commodities pricing and data providers, including Reuters News, RELX (including LexisNexis and ICIS), LSEG Risk Intelligence, S&P Global, DTN and Argus Media",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "RELX",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "The Dow Jones segment's professional information products that target enterprise customers compete with various information service providers, compliance data providers, global financial newswires and energy and commodities pricing and data providers, including Reuters News, RELX (including LexisNexis and ICIS), LSEG Risk Intelligence, S&P Global, DTN and Argus Media",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "S&P Global",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "The Dow Jones segment's professional information products that target enterprise customers compete with various information service providers, compliance data providers, global financial newswires and energy and commodities pricing and data providers, including Reuters News, RELX (including LexisNexis and ICIS), LSEG Risk Intelligence, S&P Global, DTN and Argus Media",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

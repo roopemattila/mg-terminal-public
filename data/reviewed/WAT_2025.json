@@ -1,0 +1,15 @@
+{
+  "ticker": "WAT",
+  "filing_id": "0001193125-26-062604",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Agilent Technologies, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by Waters, the Company's principal competitors include: Agilent Technologies, Inc., Shimadzu Corporation, Bruker Corporation, Danaher Corporation and Thermo Fisher Scientific Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "Shimadzu Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by Waters, the Company's principal competitors include: Agilent Technologies, Inc., Shimadzu Corporation, Bruker Corporation, Danaher Corporation and Thermo Fisher Scientific Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "Bruker Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by Waters, the Company's principal competitors include: Agilent Technologies, Inc., Shimadzu Corporation, Bruker Corporation, Danaher Corporation and Thermo Fisher Scientific Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "Danaher Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by Waters, the Company's principal competitors include: Agilent Technologies, Inc., Shimadzu Corporation, Bruker Corporation, Danaher Corporation and Thermo Fisher Scientific Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "Thermo Fisher Scientific Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by Waters, the Company's principal competitors include: Agilent Technologies, Inc., Shimadzu Corporation, Bruker Corporation, Danaher Corporation and Thermo Fisher Scientific Inc.", "confidence": 0.95, "share_pct": null},
+    {"target": "PerkinElmer, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In the markets served by TA, the Company's principal competitors include: PerkinElmer, Inc., NETZSCH-Geraetebau GmbH, Malvern PANalytical Ltd., Spectris plc, Anton-Paar GmbH and others not identified here.", "confidence": 0.9, "share_pct": null},
+    {"target": "Revvity, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "The Company's principal competitors in the service market include Revvity, Inc., Agilent Technologies, Inc. and Thermo Fisher Scientific Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "Merck KGaA", "relation_type": "competitor", "section": "item1_business", "evidence_text": "In recent years, the Company's principal competitors for consumable products have included: Danaher Corporation, Merck KGaA, Agilent Technologies,", "confidence": 0.85, "share_pct": null}
+  ]
+}

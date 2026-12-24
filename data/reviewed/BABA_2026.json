@@ -1,0 +1,55 @@
+{
+  "ticker": "BABA",
+  "filing_id": "0001193125-26-231755",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Ant Group",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "As of March 31, 2026, Junhan and Junao held approximately 32% and 22% of Ant Group's equity interest, respectively, we held 33% and other shareholders held the remaining equity interest.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Alipay",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "We rely on Alipay to conduct payment processing and escrow services on our marketplaces for a significant majority of our commerce business.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ant Group",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "We provide Ant Group and its affiliates with cloud computing services, marketplace software technology services and other services.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Cainiao Smart Logistics Network Limited",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Cainiao Smart Logistics Network Limited, a company incorporated on May 20, 2015 under the laws of the Cayman Islands and our consolidated subsidiary",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "LAZADA SOUTH EAST ASIA PTE. LTD.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "LAZADA SOUTH EAST ASIA PTE. LTD., a company incorporated under the laws of the Republic of Singapore on January 19, 2012 and our consolidated subsidiary",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Youku Tudou Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Youku Tudou Inc., a company incorporated under the laws of the Cayman Islands on September 20, 2005 and our indirect wholly-owned subsidiary",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

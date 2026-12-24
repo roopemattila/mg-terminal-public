@@ -1,0 +1,6 @@
+{"ticker":"WMB","filing_id":"0000107263-26-000006","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Gulfstream Natural Gas System, L.L.C.","relation_type":"investment","section":"item1_business","evidence_text":"Williams owns a 50 percent equity-method investment in Gulfstream Natural Gas System, L.L.C.","confidence":0.95,"share_pct":null},
+{"target":"Blue Racer Midstream LLC","relation_type":"investment","section":"item1_business","evidence_text":"Williams operates and owns a 50 percent interest in Blue Racer Midstream LLC (Blue Racer).","confidence":0.9,"share_pct":null},
+{"target":"Louisiana LNG LLC","relation_type":"investment","section":"item1_business","evidence_text":"to acquire a 10 percent equity-method investment in Louisiana LNG LLC (Louisiana LNG)","confidence":0.85,"share_pct":null},
+{"target":"Puget Sound Energy, Inc.","relation_type":"customer","section":"customer_concentration","evidence_text":"was Puget Sound Energy, Inc., which accounted for approximately 31 percent of its operating revenue.","confidence":0.6,"share_pct":null}
+]}

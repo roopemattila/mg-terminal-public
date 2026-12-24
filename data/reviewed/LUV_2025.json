@@ -1,0 +1,31 @@
+{
+  "ticker": "LUV",
+  "filing_id": "0000092380-26-000004",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The Boeing Company",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In the second and fourth quarters of 2025, the Company entered into supplemental agreements (the “Supplements”) to its purchase agreement with The Boeing Company",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "T-Mobile",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "As part of the evolution, Southwest began offering free Wi-Fi for all Rapid Rewards Members through a sponsorship with T-Mobile in October 2025.",
+      "confidence": 0.6,
+      "share_pct": null
+    },
+    {
+      "target": "Airlines Reporting Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The Company utilizes Airlines Reporting Corporation to implement industry standard processes to handle the settlement of tickets booked through Travelport, Amadeus, and Sabre channels.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

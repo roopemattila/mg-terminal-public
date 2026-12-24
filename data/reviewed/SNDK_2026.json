@@ -1,0 +1,95 @@
+{
+  "ticker": "SNDK",
+  "filing_id": "0001628280-26-057406",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Kioxia",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "All of our flash-based memory is obtained from our joint ventures with Kioxia, which provide us with leading-edge, high-quality flash memory wafers.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Kioxia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with vertically-integrated suppliers such as Kioxia, Micron Technology, Inc., Samsung Electronics Co., Ltd., SK Hynix, Inc., Yangtze Memory Technologies Co., Ltd. and numerous smaller companies that assemble flash into products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Micron Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with vertically-integrated suppliers such as Kioxia, Micron Technology, Inc., Samsung Electronics Co., Ltd., SK Hynix, Inc., Yangtze Memory Technologies Co., Ltd. and numerous smaller companies that assemble flash into products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with vertically-integrated suppliers such as Kioxia, Micron Technology, Inc., Samsung Electronics Co., Ltd., SK Hynix, Inc., Yangtze Memory Technologies Co., Ltd. and numerous smaller companies that assemble flash into products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SK Hynix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with vertically-integrated suppliers such as Kioxia, Micron Technology, Inc., Samsung Electronics Co., Ltd., SK Hynix, Inc., Yangtze Memory Technologies Co., Ltd. and numerous smaller companies that assemble flash into products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Yangtze Memory Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with vertically-integrated suppliers such as Kioxia, Micron Technology, Inc., Samsung Electronics Co., Ltd., SK Hynix, Inc., Yangtze Memory Technologies Co., Ltd. and numerous smaller companies that assemble flash into products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Flash Partners Ltd.",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We and Kioxia currently operate three business ventures, Flash Partners Ltd., Flash Alliance Ltd. and Flash Forward Ltd.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Flash Alliance Ltd.",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We and Kioxia currently operate three business ventures, Flash Partners Ltd., Flash Alliance Ltd. and Flash Forward Ltd.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Flash Forward Ltd.",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "We and Kioxia currently operate three business ventures, Flash Partners Ltd., Flash Alliance Ltd. and Flash Forward Ltd.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SDSS",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "the assembly and test facility owned and operated by SDSS, a venture that is owned 20% by Sandisk and 80% by JCET Management Co., Ltd.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Unis Venture",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "The Unis Venture is 48% owned by the Company and 52% owned by Unis.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

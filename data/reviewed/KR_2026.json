@@ -1,0 +1,15 @@
+{
+  "ticker": "KR",
+  "filing_id": "0001104659-26-037723",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Ocado",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "the arrangement with Ocado contains a lease of the robotic equipment used to fulfill customer orders.",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

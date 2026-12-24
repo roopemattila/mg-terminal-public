@@ -1,0 +1,63 @@
+{
+  "ticker": "CNP",
+  "filing_id": "0001130310-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "NRG",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Affiliates of NRG | $ | 1,229 | | | $ | 1,169 | | | $ | 1,106",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Vistra Energy Corp.",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Affiliates of Vistra Energy Corp. | 693 | | | 605 | | | 539",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Sunrise LLC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "For the year ended December 31, 2025, Sunrise LLC accounted for 100% of Indiana Electric's coal purchases.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tenaska Marketing Ventures, LLC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Tenaska Marketing Ventures, LLC | 32 | % | | 30 | % |",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Macquarie Energy, LLC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Macquarie Energy, LLC | 12 | % | | 13 | % |",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "BP Energy Company",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "BP Energy Company | 8 | % |",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Clenera LLC",
+      "relation_type": "supplier",
+      "section": "item7_mdna",
+      "evidence_text": "Indiana Electric sought approval in February 2021 for a 100 MW solar PPA with Clenera LLC in Warrick County, Indiana.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

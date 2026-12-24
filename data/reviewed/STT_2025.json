@@ -1,0 +1,31 @@
+{
+ "ticker": "STT",
+ "filing_id": "0000093751-26-000124",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "PriceStats",
+   "relation_type": "subsidiary",
+   "section": "item1a_risk_factors",
+   "evidence_text": "In recent years, we have undertaken acquisitions, including our 2025 acquisition of PriceStats, our 2024 acquisition of CF Global, our 2021 acquisition of Mercatus and our 2018 acquisition of CRD.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "CF Global",
+   "relation_type": "subsidiary",
+   "section": "item1a_risk_factors",
+   "evidence_text": "In recent years, we have undertaken acquisitions, including our 2025 acquisition of PriceStats, our 2024 acquisition of CF Global, our 2021 acquisition of Mercatus and our 2018 acquisition of CRD.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Mercatus",
+   "relation_type": "subsidiary",
+   "section": "item1a_risk_factors",
+   "evidence_text": "In recent years, we have undertaken acquisitions, including our 2025 acquisition of PriceStats, our 2024 acquisition of CF Global, our 2021 acquisition of Mercatus and our 2018 acquisition of CRD.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

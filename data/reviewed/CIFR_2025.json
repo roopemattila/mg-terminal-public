@@ -1,0 +1,143 @@
+{
+  "ticker": "CIFR",
+  "filing_id": "0001819989-26-000009",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Fluidstack",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In the third quarter of 2025, through our wholly-owned subsidiary Cipher Barber Lake LLC (“Cipher Barber Lake”), we entered into long-term HPC leases with Fluidstack USA II Inc. (“Fluidstack”) to construct a data center at our Barber Lake site (“Barber Lake” or the “Barber Lake Facility”), located near Colorado City, Texas, supported by a lease recognition agreement, pursuant to which Google LLC (“Google”) has agreed to backstop certain obligations of Fluidstack under our HPC leases with Fluidstack.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In October 2025, through our wholly-owned subsidiary Cipher Black Pearl LLC (“Cipher Black Pearl”), we entered into a 15-year lease agreement with Amazon Web Services, Inc. (“Amazon”) to deliver approximately 300 gross MW of turnkey data center capacity at the site (“Black Pearl” or the “Black Pearl Facility”), with phased delivery expected to commence in 2026.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Luminant",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The power at the Odessa Facility is supplied by Luminant ET Services Company LLC (“Luminant”) under a power purchase agreement, pursuant to which we have access, until at least July 2027, to electricity at a cost of approximately 2.7 c/kWh, subject to certain increases related to certain tariffs, price increased in October 2025 to 2.8 c/kWh.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Quanta Services, Inc.",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We have also secured a key partnership with Quanta Services, Inc. (NYSE:PWR), a key engineering, construction and procurement partner for our development of sites like Black Pearl and Barber Lake.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "American Electric Power",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The Colchis Site includes a fully executed direct interconnection agreement with American Electric Power (“AEP”) for a dual interconnection facility targeting energization in 2028 and options to buy approximately 620 acres of land adjacent to an existing substation.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Oncor Electric Delivery Company LLC",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We depend on third parties, including transmission and distribution utilities like Oncor Electric Delivery Company LLC (“Oncor”) and AEP, the Texas grid operator, ERCOT, and manufacturers of critical components for our mining equipment and our data centers, which may be subject to price fluctuations or shortages.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "CoreWeave",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Several companies compete in this industry, including: CoreWeave, Digital Realty, Equinix, Vantage Data Centers and Aligned Data Centers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Digital Realty",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Several companies compete in this industry, including: CoreWeave, Digital Realty, Equinix, Vantage Data Centers and Aligned Data Centers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Equinix",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Several companies compete in this industry, including: CoreWeave, Digital Realty, Equinix, Vantage Data Centers and Aligned Data Centers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Vantage Data Centers",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Several companies compete in this industry, including: CoreWeave, Digital Realty, Equinix, Vantage Data Centers and Aligned Data Centers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Aligned Data Centers",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Several companies compete in this industry, including: CoreWeave, Digital Realty, Equinix, Vantage Data Centers and Aligned Data Centers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hut 8 Corp.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IREN Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TeraWulf Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Core Scientific, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Digital Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Recently, several of our competitors in the bitcoin mining business have expanded their operations to include HPC services and have signed leases with hyperscalers and HPC tenants, including: Hut 8 Corp., IREN Limited, TeraWulf Inc., Core Scientific, Inc., and Applied Digital Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Foundry USA Pool",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "During the year ended December 31, 2025, the Company earned revenue of $157.0 million from pool operator Foundry USA Pool (“Foundry”), representing 70% of total consolidated revenue.",
+      "confidence": 0.8,
+      "share_pct": 70
+    }
+  ]
+}

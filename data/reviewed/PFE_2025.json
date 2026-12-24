@@ -1,0 +1,10 @@
+{
+  "ticker": "PFE",
+  "filing_id": "0000078003-26-000026",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Nimbus", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "dividend income of $211 million from our investment in Nimbus resulting from Takeda's acquisition of Nimbus's oral, selective allosteric tyrosine kinase 2 (TYK2) inhibitor program subsidiary.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

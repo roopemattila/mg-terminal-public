@@ -1,0 +1,23 @@
+{
+  "ticker": "CRM",
+  "filing_id": "0001108524-26-000060",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Spiff, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In February 2024, the Company acquired all outstanding stock of Spiff, Inc. (“Spiff”), an incentive compensation management platform company.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Own Data Company Ltd.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In November 2024, the Company acquired all outstanding stock of Own Data Company Ltd. (“Own”), a leading provider",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

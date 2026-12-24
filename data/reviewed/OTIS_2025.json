@@ -1,0 +1,5 @@
+{"ticker":"OTIS","filing_id":"0001781335-26-000011","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"KONE Oyj","relation_type":"competitor","section":"item1_business","evidence_text":"In both the New Equipment and Service segments, major competitors globally include KONE Oyj, Schindler Group and TK Elevator, while there are a number of additional competitors in the Asia Pacific region.","confidence":0.95,"share_pct":null},
+{"target":"Schindler Group","relation_type":"competitor","section":"item1_business","evidence_text":"In both the New Equipment and Service segments, major competitors globally include KONE Oyj, Schindler Group and TK Elevator, while there are a number of additional competitors in the Asia Pacific region.","confidence":0.95,"share_pct":null},
+{"target":"TK Elevator","relation_type":"competitor","section":"item1_business","evidence_text":"In both the New Equipment and Service segments, major competitors globally include KONE Oyj, Schindler Group and TK Elevator, while there are a number of additional competitors in the Asia Pacific region.","confidence":0.95,"share_pct":null}
+]}

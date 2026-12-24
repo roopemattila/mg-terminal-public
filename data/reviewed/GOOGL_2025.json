@@ -1,0 +1,15 @@
+{
+  "ticker": "GOOGL",
+  "filing_id": "0001652044-26-000018",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Waymo",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In February 2026, Waymo, a consolidated VIE, announced an investment round of $16.0 billion, the significant majority of which was funded by Alphabet.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

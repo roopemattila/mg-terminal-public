@@ -1,0 +1,13 @@
+{
+  "ticker": "KHC",
+  "filing_id": "0001637459-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Walmart Inc.", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Our largest customer, Walmart Inc., represented approximately 21% of our net sales in 2025, 2024, and 2023.",
+     "confidence": 0.97, "share_pct": 21},
+    {"target": "Berkshire Hathaway Inc.", "relation_type": "owner", "section": "item1a_risk_factors",
+     "evidence_text": "As of January 16, 2026, Berkshire Hathaway Inc. (“Berkshire Hathaway”) owns approximately 27.5% of our common stock.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

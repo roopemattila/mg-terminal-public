@@ -1,0 +1,199 @@
+{
+  "ticker": "AMD",
+  "filing_id": "0000002488-26-000018",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "TSMC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We utilize Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of wafers for our HPC, FPGA and adaptive SoC products and GLOBALFOUNDRIES Inc. (GF), with respect to wafer purchases for our HPC products at the 12 nm and 14 nm technology nodes.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "GLOBALFOUNDRIES",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We utilize Taiwan Semiconductor Manufacturing Company Limited (TSMC) for the production of wafers for our HPC, FPGA and adaptive SoC products and GLOBALFOUNDRIES Inc. (GF), with respect to wafer purchases for our HPC products at the 12 nm and 14 nm technology nodes.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "United Microelectronics Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Additionally, we utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co., Ltd. for the production of our ICs in the form of programmable logic devices.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Electronics",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Additionally, we utilize TSMC, United Microelectronics Corporation (UMC) and Samsung Electronics Co., Ltd. for the production of our ICs in the form of programmable logic devices.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siliconware Precision Industries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We are party to two ATMP joint ventures (collectively, the ATMP JVs) with Tongfu Microelectronics Co., Ltd. The ATMP JVs, Siliconware Precision Industries Ltd. (SPIL) and King Yuan Electronics Company (KYEC) provide ATMP services for our products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "King Yuan Electronics",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We are party to two ATMP joint ventures (collectively, the ATMP JVs) with Tongfu Microelectronics Co., Ltd. The ATMP JVs, Siliconware Precision Industries Ltd. (SPIL) and King Yuan Electronics Company (KYEC) provide ATMP services for our products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tongfu Microelectronics",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We are party to two ATMP joint ventures (collectively, the ATMP JVs) with affiliates of Tongfu Microelectronics Co., Ltd. The majority of our ATMP services are provided by the ATMP JVs and there is no guarantee that the ATMP JVs will be able to fulfill our long-term ATMP requirements.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Sanmina",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company also entered into a Manufacturing Services Agreement with Sanmina with an initial term of five years.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "OpenAI",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "In October 2025, we entered into a product purchase agreement with OpenAI OpCo, LLC, (OpenAI) to deploy 6 gigawatts of AMD GPUs, with the deployment of the first gigawatt of capacity powered by our AMD Instinct MI450 series products.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Sony",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "AMD semi-custom SoC products power the Sony PlayStation® 5, the Microsoft® Xbox Series S™ and X™ game consoles, as well as the recently revealed Valve Steam Machine PC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "AMD semi-custom SoC products power the Sony PlayStation® 5, the Microsoft® Xbox Series S™ and X™ game consoles, as well as the recently revealed Valve Steam Machine PC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Valve",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "AMD semi-custom SoC products power the Sony PlayStation® 5, the Microsoft® Xbox Series S™ and X™ game consoles, as well as the recently revealed Valve Steam Machine PC.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Intel",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the Data Center segment, we compete primarily against Intel Corporation (Intel) and Nvidia Corporation (Nvidia with our CPU, GPU DPU and AI NIC server products.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Nvidia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the Data Center segment, we compete primarily against Intel Corporation (Intel) and Nvidia Corporation (Nvidia with our CPU, GPU DPU and AI NIC server products.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Altera",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, we compete against Altera with our FPGA and adaptive SoC server products.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lattice Semiconductor",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsemi",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Marvell Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Analog Devices",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Texas Instruments",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "NXP Semiconductors",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Qualcomm",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We expect continued competition from our primary FPGA competitors such as Altera, Lattice Semiconductor Corporation and Microsemi Corporation, and from ASSP vendors such as Broadcom Corporation, Marvell Technology Group, Ltd., Analog Devices, Texas Instruments Incorporated, NXP Semiconductors N.V., Qualcomm Incorporated and NVIDIA.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "ZT Group Int'l",
+      "relation_type": "subsidiary",
+      "section": "item1_business",
+      "evidence_text": "In March 2025, we acquired ZT Group Int'l, Inc. (ZT Systems), where we retained certain intellectual property and employees associated with the design operations (ZT Design Business).",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

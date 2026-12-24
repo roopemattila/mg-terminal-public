@@ -1,0 +1,71 @@
+{
+ "ticker": "ZBRA",
+ "filing_id": "0001628280-26-007668",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Avery Dennison",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Avery Dennison, Entrust, Honeywell, Sato, Toshiba TEC, and TSC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Entrust",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Avery Dennison, Entrust, Honeywell, Sato, Toshiba TEC, and TSC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Honeywell",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Avery Dennison, Entrust, Honeywell, Sato, Toshiba TEC, and TSC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sato",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Avery Dennison, Entrust, Honeywell, Sato, Toshiba TEC, and TSC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Toshiba TEC",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Avery Dennison, Entrust, Honeywell, Sato, Toshiba TEC, and TSC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Datalogic",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Data Capture, Fixed Industrial Scanning, and Machine Vision: Competitors that provide a broad portfolio of barcode scanning products and related services that are suitable for most global market applications include Datalogic, Honeywell and Newland.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Cognex",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our fixed industrial scanning and machine vision business include Cognex, Keyence, and SICK.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Panasonic",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors include: Datalogic, Honeywell, Panasonic and Urovo.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

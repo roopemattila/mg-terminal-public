@@ -1,0 +1,10 @@
+{
+  "ticker": "VTRS",
+  "filing_id": "0001792044-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Cencora, Inc.", "relation_type": "customer", "section": "item1_business", "evidence_text": "Cencora, Inc. | 11 | % | | 12 | % | | 10 | % |", "confidence": 0.9, "share_pct": 11},
+    {"target": "McKesson Corporation", "relation_type": "customer", "section": "item1_business", "evidence_text": "McKesson Corporation | * | | * | | 10 | % |", "confidence": 0.6, "share_pct": null},
+    {"target": "Cardinal Health, Inc.", "relation_type": "customer", "section": "item1_business", "evidence_text": "Cardinal Health, Inc. | * | | * | | 5 | % |", "confidence": 0.6, "share_pct": null}
+  ]
+}

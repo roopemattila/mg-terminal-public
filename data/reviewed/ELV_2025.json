@@ -1,0 +1,16 @@
+{
+  "ticker": "ELV",
+  "filing_id": "0001156039-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "CVS Health Corporation", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "CarelonRx delegates certain core pharmacy services to CaremarkPCS Health, L.L.C., which is a subsidiary of CVS Health Corporation (“CVS”), pursuant to an agreement (the “CVS Agreement”) with the current contractual term extending through December 31, 2027.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Mosaic Health", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "Other invested assets include non-controlled joint ventures, including our minority interest ownership of approximately 40% of Augusta Topco Holdings, L.P. (“Mosaic Health”)",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "Liberty Dental", "relation_type": "investment", "section": "item8_financial_statements",
+     "evidence_text": "In January 2023, we made an equity investment in Liberty Dental, a joint venture with Welsh, Carson, Anderson & Stowe which engages in dental insurance and dental health care administration.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ticker": "VICI",
+  "filing_id": "0001705696-26-000034",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "MGM",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Revenue from our lease agreements with MGM represented 38%, 38% and 39% of our lease revenues for the years ended December 31, 2025, 2024 and 2023, respectively.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Caesars",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Contractual rent from our lease agreements with Caesars represented 37%, 37% and 39% of our total contractual rent for years ended December 31, 2025, 2024 and 2023, respectively.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "PENN",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "The existing guarantor under the Greektown Lease and Margaritaville Lease remains the same for the PENN Master Lease with PENN continuing to guarantee all obligations.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

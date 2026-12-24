@@ -1,0 +1,87 @@
+{
+ "ticker": "ATO",
+ "filing_id": "0000731802-25-000056",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "ARM Energy Management LLC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cima Energy, LP",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ConocoPhillips Company",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ECO Energy Natural Gas LLC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "EnLink Gas Marketing LP",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sequent Energy Management LLC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Symmetry Energy Solutions, LLC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Targa Gas Marketing LLC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Tenaska Marking Ventures",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Texla Energy Management, Inc.",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "Major suppliers during fiscal 2025 were ARM Energy Management LLC, Cima Energy, LP, ConocoPhillips Company, ECO Energy Natural Gas LLC, EnLink Gas Marketing LP, Sequent Energy Management LLC, Symmetry Energy Solutions, LLC, Targa Gas Marketing LLC, Tenaska Marking Ventures, and Texla Energy Management, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

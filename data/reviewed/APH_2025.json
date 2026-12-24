@@ -1,0 +1,111 @@
+{
+  "ticker": "APH",
+  "filing_id": "0001104659-26-013549",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Aptiv",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Belden",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Corning",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn Interconnect Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Glenair",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "HUBER+SUHNER",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ICT Luxshare",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Jonhon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Molex",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Rosenberger",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sensata",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TE Connectivity",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Yazaki",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Primary competitors include Aptiv, Belden, Corning, Foxconn Interconnect Technology, Glenair, HUBER+SUHNER, ICT Luxshare, Jonhon, Molex, Rosenberger, Sensata, TE Connectivity and Yazaki, among others.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

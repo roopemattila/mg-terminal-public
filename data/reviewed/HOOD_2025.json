@@ -1,0 +1,11 @@
+{
+  "ticker": "HOOD",
+  "filing_id": "0001783879-26-000023",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Citadel Securities, LLC", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Citadel Securities, LLC | 12 | % | | 12 | % | | 13 | % |", "confidence": 0.85, "share_pct": 13},
+    {"target": "Wintermute Trading Ltd", "relation_type": "customer", "section": "customer_concentration", "evidence_text": "Wintermute Trading Ltd | 2 | % | | 10 | % | | 6 | % |", "confidence": 0.85, "share_pct": 6},
+    {"target": "Virtu", "relation_type": "supplier", "section": "item1a_risk_factors", "evidence_text": "Additionally, this risk is heightened for brokerage orders executed outside of regular market hours through Robinhood 24 Hour Market, as currently brokerage trades executed overnight primarily are routed through one Liquidity Provider - Virtu.", "confidence": 0.9, "share_pct": null},
+    {"target": "Amazon Web Services", "relation_type": "supplier", "section": "item1_business", "evidence_text": "Our core infrastructure and data platform are built on Amazon Web Services, and our platform enables application developers to define their microservices in a simple, standardized manner while also providing built-in scalability and resiliency.", "confidence": 0.9, "share_pct": null}
+  ]
+}

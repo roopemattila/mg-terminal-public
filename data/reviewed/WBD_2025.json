@@ -1,0 +1,9 @@
+{
+  "ticker": "WBD",
+  "filing_id": "0001437107-26-000020",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Xfinity", "relation_type": "customer", "section": "item1_business", "evidence_text": "In some cases, those products and services are provided directly to consumers, and in other cases, they can be used and/or purchased through a third-party distributor, such as Xfinity or Hulu.", "confidence": 0.55, "share_pct": null},
+    {"target": "Hulu", "relation_type": "customer", "section": "item1_business", "evidence_text": "In some cases, those products and services are provided directly to consumers, and in other cases, they can be used and/or purchased through a third-party distributor, such as Xfinity or Hulu.", "confidence": 0.55, "share_pct": null}
+  ]
+}

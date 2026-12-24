@@ -1,0 +1,11 @@
+{
+  "ticker": "T",
+  "filing_id": "0000732717-26-000120",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "DriveNets", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "We hold a 16.6% interest in DriveNets, which designs and builds high-scale networking solutions for service providers and AI infrastructures.", "confidence": 0.95, "share_pct": null},
+    {"target": "Gigapower, LLC", "relation_type": "investment", "section": "item8_financial_statements", "evidence_text": "We hold a 50% interest in our joint venture Gigapower, LLC (Gigapower), which provides a fiber network in select areas to internet service providers and other businesses across the United States.", "confidence": 0.95, "share_pct": null},
+    {"target": "América Móvil", "relation_type": "competitor", "section": "item1_business", "evidence_text": "We are one of three facilities-based providers in Mexico (retail and wholesale), with the most significant market share controlled by América Móvil.", "confidence": 0.85, "share_pct": null},
+    {"target": "Crown Castle", "relation_type": "supplier", "section": "item8_financial_statements", "evidence_text": "We are subleasing space on the towers from Crown Castle over an estimated original term of 20 years, at current market rates, subject to further optional renewals in the future", "confidence": 0.7, "share_pct": null}
+  ]
+}

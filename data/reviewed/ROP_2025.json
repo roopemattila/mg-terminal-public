@@ -1,0 +1,8 @@
+{
+  "ticker": "ROP",
+  "filing_id": "0000882835-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Syntellis", "relation_type": "subsidiary", "section": "item8_financial_statements", "evidence_text": "Roper acquired the outstanding membership interests of Syntellis on August 7, 2023, for a purchase price of $1,381, adjusted for cash acquired and certain liabilities assumed.", "confidence": 0.85, "share_pct": null}
+  ]
+}

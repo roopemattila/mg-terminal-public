@@ -1,0 +1,87 @@
+{
+  "ticker": "TMUS",
+  "filing_id": "0001283699-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Verizon Communications",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our wireless communications services competitors include other carriers, such as AT&T Inc. (“AT&T”) and Verizon Communications, Inc. (“Verizon”).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Charter Communications",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, our wireless communications services competitors include numerous smaller and regional providers, including Charter Communications, Inc., Comcast Corporation, EchoStar Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Comcast Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, our wireless communications services competitors include numerous smaller and regional providers, including Charter Communications, Inc., Comcast Corporation, EchoStar Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "EchoStar Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In addition, our wireless communications services competitors include numerous smaller and regional providers, including Charter Communications, Inc., Comcast Corporation, EchoStar Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cox Communications",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Cox Communications, Inc., and Altice USA, Inc., many of which offer no-contract, postpaid and prepaid service plans",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Altice USA",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Cox Communications, Inc., and Altice USA, Inc., many of which offer no-contract, postpaid and prepaid service plans",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "EchoStar",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "We expect Wholesale and other service revenues to remain relatively flat to slightly up, primarily from an increase in advertising revenues, offset by lower MVNO revenues, including lower EchoStar and TracFone MVNO revenues.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "TracFone",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "We expect Wholesale and other service revenues to remain relatively flat to slightly up, primarily from an increase in advertising revenues, offset by lower MVNO revenues, including lower EchoStar and TracFone MVNO revenues.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Metronet",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "We account for the Lumos and Metronet joint ventures under the equity method of accounting",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lumos",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "We account for the Lumos and Metronet joint ventures under the equity method of accounting",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

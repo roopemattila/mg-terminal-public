@@ -1,0 +1,31 @@
+{
+  "ticker": "PLD",
+  "filing_id": "0001193125-26-051453",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Home Depot",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "Home Depot\n|\n2.8\n|\n\n|\n17",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "FedEx",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "FedEx\n|\n1.8\n|\n\n|\n7\n|\n\n|\n3. FedEx\n|\n1.4\n|\n\n|\n11\n|\n\n4. UPS",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "UPS",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "UPS\n|\n1.0\n|\n\n|\n7\n|\n\n|\n4. DHL\n|\n1.2\n|\n\n|\n14\n|\n\n5. Walmart",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

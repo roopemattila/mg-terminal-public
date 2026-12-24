@@ -1,0 +1,15 @@
+{
+  "ticker": "MET",
+  "filing_id": "0001099219-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Chariot Holding Company, LP",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In the third quarter of 2025, the Company invested $216 million in Chariot Holding Company, LP",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

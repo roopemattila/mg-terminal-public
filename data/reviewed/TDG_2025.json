@@ -1,0 +1,8 @@
+{
+  "ticker": "TDG",
+  "filing_id": "0001260221-25-000081",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Simmonds Precision Products, Inc.", "relation_type": "subsidiary", "section": "document", "evidence_text": "On October 6, 2025, the Company completed the acquisition of all the outstanding stock of the Simmonds Precision Products, Inc. Business (“Simmonds”) of Goodrich Corporation from RTX Corporation for approximately $757 million in cash.", "confidence": 0.8, "share_pct": null}
+  ]
+}

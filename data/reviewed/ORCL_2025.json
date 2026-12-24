@@ -1,0 +1,184 @@
+{
+  "ticker": "ORCL",
+  "work": "ORCL@2025",
+  "filing_id": "0000950170-25-087926",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Adobe Systems Incorporated",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Alphabet Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon.com, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intel Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "International Business Machines Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SAP SE",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Workday, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Allscripts Healthcare Solutions, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "athenahealth, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Epic Systems Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "InterSystems Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Azure",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Google Cloud",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle Financial Services Software Limited",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As the majority shareholder of Oracle Financial Services Software Limited, a publicly traded company in India, and Oracle Corporation Japan, a publicly traded company in Japan, we face several additional risks, including being subject to local securities regulations and being unable to exert full control that we would otherwise have if these entities were wholly-owned subsidiaries.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle Corporation Japan",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As the majority shareholder of Oracle Financial Services Software Limited, a publicly traded company in India, and Oracle Corporation Japan, a publicly traded company in Japan, we face several additional risks, including being subject to local securities regulations and being unable to exert full control that we would otherwise have if these entities were wholly-owned subsidiaries.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ampere",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "Our equity investments in Ampere represent an ownership interest of approximately 29% as of May 31, 2025 and 2024.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "TikTok",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "For example, the U.S. enacted a law making it unlawful, beginning in January 2025, to provide internet hosting services to TikTok that are used to enable the distribution, maintenance, or updating of TikTok for users within the U.S. The President issued executive orders that prohibit enforcement until a future date, and also prohibit the imposition of penalties at any time for providing services during the time period covered by the prohibition of enforcement, and ordered the Attorney General to notify relevant service providers that continuing to provide services during the prohibition of enforcement does not violate the statute.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

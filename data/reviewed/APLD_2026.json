@@ -1,0 +1,183 @@
+{
+  "ticker": "APLD",
+  "filing_id": "0001144879-26-000048",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "CoreWeave, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "On May 28, 2025, our subsidiaries APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave's HPC operations at Polaris Forge 1.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Base Electron",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In connection with and as partial consideration for the Company's entry into the Guarantee, Base Electron issued to the Company approximately 10% of Base Electron's outstanding equity.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Corintis",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "During the quarter ended November 30, 2025, the Company invested $15.0 million in exchange for approximately 6% of Corintis's outstanding equity.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ekso Bionics, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "During the year ended May 31, 2026, the Board of Directors of ChronoScale committed to a plan to divest its wholly owned subsidiary, Ekso Bionics, Inc., a Delaware corporation (“Ekso”) which had not previously been announced as being held for sale, and to focus ChronoScale's operations solely on its cloud services business.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "ABB",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Because power distribution, cooling architecture, and data hall layouts are standardized across our campuses, we are able to consolidate purchasing around a common set of trusted, qualified partners-including ABB for electrical equipment, BASX for mechanical and cooling systems, and Caterpillar for backup generation-and to place bulk orders against a multi-gigawatt development pipeline.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "BASX",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Because power distribution, cooling architecture, and data hall layouts are standardized across our campuses, we are able to consolidate purchasing around a common set of trusted, qualified partners-including ABB for electrical equipment, BASX for mechanical and cooling systems, and Caterpillar for backup generation-and to place bulk orders against a multi-gigawatt development pipeline.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Caterpillar",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Because power distribution, cooling architecture, and data hall layouts are standardized across our campuses, we are able to consolidate purchasing around a common set of trusted, qualified partners-including ABB for electrical equipment, BASX for mechanical and cooling systems, and Caterpillar for backup generation-and to place bulk orders against a multi-gigawatt development pipeline.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Digital Realty Trust, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Equinix, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "IREN Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Cipher Digital Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TeraWulf Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hut 8 Corp.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Riot Platforms, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "CleanSpark, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "HIVE Digital Technologies Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Core Scientific, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Bitdeer Technologies Group",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Galaxy Digital Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Fermi Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Keel Infrastructure Corp",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "MARA Holdings, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with established data center owners and operators, including Digital Realty Trust, Inc. and Equinix, Inc., as well as hyperscalers that develop their own capacity, independent and private data center developers, and other power-advantaged developers, including companies that have expanded from blockchain hosting into HPC infrastructure, such as IREN Limited, Cipher Digital Inc., TeraWulf Inc., Hut 8 Corp., Riot Platforms, Inc., CleanSpark, Inc., HIVE Digital Technologies Ltd., Core Scientific, Inc., Bitdeer Technologies Group, Galaxy Digital Inc., Fermi Inc., Keel Infrastructure Corp, and MARA Holdings, Inc. Within our legacy Data Center Hosting Business, we compete with other blo",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

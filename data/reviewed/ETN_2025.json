@@ -1,0 +1,10 @@
+{
+  "ticker": "ETN",
+  "filing_id": "0001551182-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Jiangsu Ryan Electrical Co. Ltd.", "relation_type": "investment", "section": "document", "evidence_text": "On April 23, 2023, Eaton acquired a 49 percent stake in Jiangsu Ryan Electrical Co. Ltd., a manufacturer of power distribution and sub-transmission transformers in China.", "confidence": 0.9, "share_pct": null},
+    {"target": "NordicEPOD AS", "relation_type": "investment", "section": "document", "evidence_text": "On May 31, 2024, Eaton acquired a 49 percent stake in NordicEPOD AS, which designs and assembles standardized power modules for data centers in the Nordic region.", "confidence": 0.9, "share_pct": null},
+    {"target": "Ultra PCS Limited", "relation_type": "subsidiary", "section": "document", "evidence_text": "On January 23, 2026, Eaton acquired Ultra PCS Limited (Ultra PCS)", "confidence": 0.8, "share_pct": null}
+  ]
+}

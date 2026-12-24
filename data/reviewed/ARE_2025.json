@@ -1,0 +1,135 @@
+{
+ "ticker": "ARE",
+ "filing_id": "0001035443-26-000013",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Bristol-Myers Squibb Company",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Bristol-Myers Squibb Company | | | 5.6 | | | | 1,344,987 | | | $ | 116,140 | | | 6.1%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Eli Lilly and Company",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Eli Lilly and Company | | | 9.3 | | | | 1,000,591 | | | | 84,928 | | | 4.5 | | | Aa3 | | A+ | | $784.24 | 3 | | Moderna, Inc. | | | 12.9 | | | | 462,100 | | | | 71,571 | | | 3.8 | | | - | | - | | $11.32 | 4 | | Takeda Pharmaceutical Company Limited | | | 9.4 | | | | 549,759 | | | | 47,899 | | | 2.5 | | | Baa1 | | BBB+ | | $46.08 | 5 | | Eikon Therapeutics, Inc.(2) | | | 13.1 | | | | 311,806 | | | | 40,005 | | | 2.1 | | | - | | - | | $- | 6 | | AstraZeneca PLC | | | 6.1 | | | | 440,087 | | | | 39,413 | | | 2.1 | | | A1 | | A+ | | $237.13 | 7 | | Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Moderna, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Moderna, Inc. | | | 12.9 | | | | 462,100 | | | | 71,571 | | | 3.8 | | | - | | - | | $11.32 | 4 | | Takeda Pharmaceutical Company Limited | | | 9.4 | | | | 549,759 | | | | 47,899 | | | 2.5 | | | Baa1 | | BBB+ | | $46.08 | 5 | | Eikon Therapeutics, Inc.(2) | | | 13.1 | | | | 311,806 | | | | 40,005 | | | 2.1 | | | - | | - | | $- | 6 | | AstraZeneca PLC | | | 6.1 | | | | 440,087 | | | | 39,413 | | | 2.1 | | | A1 | | A+ | | $237.13 | 7 | | Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Takeda Pharmaceutical Company Limited",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Takeda Pharmaceutical Company Limited | | | 9.4 | | | | 549,759 | | | | 47,899 | | | 2.5 | | | Baa1 | | BBB+ | | $46.08 | 5 | | Eikon Therapeutics, Inc.(2) | | | 13.1 | | | | 311,806 | | | | 40,005 | | | 2.1 | | | - | | - | | $- | 6 | | AstraZeneca PLC | | | 6.1 | | | | 440,087 | | | | 39,413 | | | 2.1 | | | A1 | | A+ | | $237.13 | 7 | | Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Eikon Therapeutics, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Eikon Therapeutics, Inc.(2) | | | 13.1 | | | | 311,806 | | | | 40,005 | | | 2.1 | | | - | | - | | $- | 6 | | AstraZeneca PLC | | | 6.1 | | | | 440,087 | | | | 39,413 | | | 2.1 | | | A1 | | A+ | | $237.13 | 7 | | Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "AstraZeneca PLC",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "AstraZeneca PLC | | | 6.1 | | | | 440,087 | | | | 39,413 | | | 2.1 | | | A1 | | A+ | | $237.13 | 7 | | Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Illumina, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Illumina, Inc. | | | 5.8 | | | | 792,687 | | | | 29,977 | | | 1.6 | | | Baa3 | | BBB | | $15.91 | 8 | | Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Novartis AG",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Novartis AG | | | 2.1 | | | | 377,095 | | | | 29,463 | | | 1.6 | | | Aa3 | | AA- | | $251.26 | 9 | | United States Government | | | 4.6 | | | | 414,499 | | | | 29,243 | (3) | | 1.5 | | | Aaa | | AA+ | | $- | 10 | | Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Uber Technologies, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Uber Technologies, Inc. | | | 56.8 | (4) | | | 1,009,188 | | | | 27,831 | | | 1.5 | | | Baa1 | | BBB | | $176.44 | 11 | | Boston Children's Hospital | | | 11.2 | | | | 309,231 | | | | 26,294 | | | 1.4 | | | Aa2 | | AA | | $- | 12 | | Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sanofi",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Sanofi | | | 5.0 | | | | 267,278 | | | | 21,851 | | | 1.2 | | | Aa3 | | AA | | $125.29 | 13 | | Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Alphabet Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Alphabet Inc. | | | 2.4 | | | | 418,600 | | | | 21,837 | | | 1.1 | | | Aa2 | | AA+ | | $2,562.42 | 14 | | New York University | | | 6.6 | | | | 218,983 | | | | 21,110 | | | 1.1 | | | Aa2 | | AA- | | $- | 15 | | Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cloud Software Group Holdings, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Cloud Software Group Holdings, Inc. | | | 0.7 | | | | 216,278 | | | | 20,553 | | | 1.1 | | | - | | - | | $- | 16 | | Massachusetts Institute of Technology | | | 4.0 | | | | 242,428 | | | | 20,529 | | | 1.1 | | | Aaa | | AAA | | $- | 17 | | Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Charles River Laboratories, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Charles River Laboratories, Inc. | | | 9.7 | | | | 242,693 | | | | 20,207 | | | 1.1 | | | - | | - | | $7.97 | 18 | | Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Merck & Co., Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Merck & Co., Inc. | | | 8.0 | (5) | | | 308,356 | | | | 19,610 | | | 1.0 | | | Aa3 | | A+ | | $219.09 | 19 | | Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Vaxcyte, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Vaxcyte, Inc. | | | 9.0 | | | | 230,755 | | | | 18,692 | | | 1.0 | | | - | | - | | $6.09 | 20 | | Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Altos Labs, Inc.",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "Altos Labs, Inc.(6) | | | 15.3 | | | | 158,990 | | | | 18,406 | | | 1.0 | | | - | | - | | $- | | | Total/weighted-average | | | 9.7 | (4) | | | 9,316,391 | | | | $725,559 | | | 38.4%",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

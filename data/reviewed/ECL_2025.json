@@ -1,0 +1,10 @@
+{
+  "ticker": "ECL",
+  "filing_id": "0001104659-26-018357",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "TPC", "relation_type": "customer", "section": "item8_financial_statements",
+     "evidence_text": "Nalco Company LLC, a subsidiary of Ecolab, supplied process chemicals to TPC used in TPC's production processes.",
+     "confidence": 0.75, "share_pct": null}
+  ]
+}

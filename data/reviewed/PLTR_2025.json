@@ -1,0 +1,9 @@
+{
+  "ticker": "PLTR",
+  "filing_id": "0001321655-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Amazon Web Services", "relation_type": "supplier", "section": "item7_mdna", "evidence_text": "We depend on computing infrastructure operated by Amazon Web Services", "confidence": 0.9, "share_pct": null},
+    {"target": "Microsoft Azure", "relation_type": "supplier", "section": "item7_mdna", "evidence_text": "AWS, Microsoft Azure, and other third parties have no obligation to renew their agreements with us on commercially reasonable terms, or at all.", "confidence": 0.85, "share_pct": null}
+  ]
+}

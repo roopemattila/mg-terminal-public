@@ -1,0 +1,87 @@
+{
+  "ticker": "WDAY",
+  "filing_id": "0001327811-26-000014",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Oracle Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We currently compete with large, well-established, enterprise software vendors, such as Oracle Corporation (“Oracle”) and SAP SE (“SAP”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SAP SE",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We currently compete with large, well-established, enterprise software vendors, such as Oracle Corporation (“Oracle”) and SAP SE (“SAP”).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Anaplan, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ADP",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Coupa Software Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Dayforce, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "NetSuite",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ServiceNow, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "UKG Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "These vendors include, without limitation, Anaplan, Inc.; ADP; Coupa Software Inc.; Dayforce, Inc.; Microsoft; NetSuite; ServiceNow, Inc.; and UKG Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

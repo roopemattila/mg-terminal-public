@@ -1,0 +1,13 @@
+{
+  "ticker": "CB",
+  "filing_id": "0000896159-26-000005",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Marsh & McLennan Companies, Inc.", "relation_type": "customer", "section": "document",
+     "evidence_text": "Marsh & McLennan Companies, Inc. generated or placed approximately 11 percent of our gross premiums written for each of the years ended December 31, 2025, 2024, and 2023.",
+     "confidence": 0.6, "share_pct": null},
+    {"target": "Healthy Paws Pet Insurance LLC", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "In 2024, Westchester expanded its operations through the acquisition of Healthy Paws Pet Insurance LLC, a managing general agent specializing in pet insurance, from Aon plc.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

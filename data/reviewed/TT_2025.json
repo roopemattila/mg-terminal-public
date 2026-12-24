@@ -1,0 +1,8 @@
+{
+  "ticker": "TT",
+  "filing_id": "0001628280-26-005731",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Kieback&Peter", "relation_type": "investment", "section": "item7_mdna", "evidence_text": "The Company also acquired a 49% interest in Kieback&Peter, a provider of building automation hardware, software and solutions across the building lifecycle and energy management.", "confidence": 0.9, "share_pct": null}
+  ]
+}

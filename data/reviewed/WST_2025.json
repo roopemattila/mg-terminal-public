@@ -1,0 +1,8 @@
+{"ticker":"WST","filing_id":"0000105770-26-000010","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Daikyo Seiko, Ltd.","relation_type":"investment","section":"item8_financial_statements","evidence_text":"Daikyo Seiko, Ltd. (\"Daikyo\")","confidence":0.9,"share_pct":null},
+{"target":"Datwyler","relation_type":"competitor","section":"item1_business","evidence_text":"With our range of proprietary technologies, we compete with several companies, such as Datwyler and Aptar, across our Proprietary Products product lines.","confidence":0.9,"share_pct":null},
+{"target":"Aptar","relation_type":"competitor","section":"item1_business","evidence_text":"With our range of proprietary technologies, we compete with several companies, such as Datwyler and Aptar, across our Proprietary Products product lines.","confidence":0.9,"share_pct":null},
+{"target":"SMC Ltd.","relation_type":"competitor","section":"item1_business","evidence_text":"The competition for device manufacturing varies from smaller regional companies such as SMC Ltd. to large global assembly manufacturers such as Phillips Medisize.","confidence":0.85,"share_pct":null},
+{"target":"Phillips Medisize","relation_type":"competitor","section":"item1_business","evidence_text":"The competition for device manufacturing varies from smaller regional companies such as SMC Ltd. to large global assembly manufacturers such as Phillips Medisize.","confidence":0.85,"share_pct":null},
+{"target":"PCI Pharma Services","relation_type":"competitor","section":"item1_business","evidence_text":"which expands our competitive set to include CMO's such as Sharp and PCI Pharma Services.","confidence":0.8,"share_pct":null}
+]}

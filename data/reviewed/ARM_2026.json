@@ -1,0 +1,47 @@
+{
+  "ticker": "ARM",
+  "filing_id": "0001973239-26-000097",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "SoftBank Group",
+      "relation_type": "owner",
+      "section": "document",
+      "evidence_text": "As of May 21, 2026, SoftBank Group beneficially owns approximately 86.4% of our total issued and outstanding share capital, representing a majority of the total voting power of our ordinary shares.",
+      "confidence": 0.98,
+      "share_pct": null
+    },
+    {
+      "target": "Arm China",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "and our largest customer individually, Arm China, accounted for approximately 16%, 17% and 21% of our total revenue, respectively, during those fiscal years.",
+      "confidence": 0.95,
+      "share_pct": 16
+    },
+    {
+      "target": "Qualcomm",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Qualcomm, which is currently a major customer of ours and accounted for 9% of our total revenue for the fiscal year ended March 31, 2026",
+      "confidence": 0.95,
+      "share_pct": 9
+    },
+    {
+      "target": "SoftBank Group",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "In particular, our top five customers (including Arm China and SoftBank Group) collectively accounted for approximately 57%, 56% and 54% of our total revenue for the fiscal years ended March 31, 2026, 2025 and 2024, respectively",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Kigen",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Pursuant to the subscription letter, we and the subsidiary of SoftBank Vision Fund each invested $10 million in exchange for preference shares of Kigen.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

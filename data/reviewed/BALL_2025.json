@@ -1,0 +1,31 @@
+{
+  "ticker": "BALL",
+  "filing_id": "0001104659-26-017410",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Anheuser-Busch InBev",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Anheuser-Busch InBev and affiliates\n| ​\n| 15\n| %",
+      "confidence": 0.9,
+      "share_pct": 15.0
+    },
+    {
+      "target": "Coca-Cola Bottlers' Sales & Services Company LLC",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Coca-Cola Bottlers' Sales & Services Company LLC and affiliates\n| ​\n| 14\n| %",
+      "confidence": 0.9,
+      "share_pct": 14.0
+    },
+    {
+      "target": "Red Bull GmbH",
+      "relation_type": "customer",
+      "section": "customer_concentration",
+      "evidence_text": "Red Bull GmbH and affiliates\n| ​\n| 11\n| %",
+      "confidence": 0.9,
+      "share_pct": 11.0
+    }
+  ]
+}

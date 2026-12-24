@@ -1,0 +1,15 @@
+{
+ "ticker": "APA",
+ "filing_id": "0001841666-26-000015",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "EGPC",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "During 2025, sales to EGPC in Egypt accounted for approximately 15 percent of the Company's worldwide crude oil, natural gas, and NGLs revenues.",
+   "confidence": 0.9,
+   "share_pct": 15
+  }
+ ]
+}

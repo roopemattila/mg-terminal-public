@@ -1,0 +1,47 @@
+{
+  "ticker": "AVGO",
+  "filing_id": "0001730168-25-000121",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "TSMC",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "During fiscal year 2025, approximately 95% of the wafers manufactured by our CMs were produced by TSMC.",
+      "confidence": 0.97,
+      "share_pct": null
+    },
+    {
+      "target": "Advanced Semiconductor Engineering",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party CMs for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd. We use our internal fabrication facilities for products utilizing our innovative and proprietary processes, such as our FBAR filters for wireless communications and our vertical-cavity surface emitting laser and side emitting lasers based on gallium arsenide (“GaAs”) and indium phosphide (“InP”) lasers for fiber optic communications, while outsourcing commodity processes such as standard CMOS.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn Technology Group",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party CMs for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd. We use our internal fabrication facilities for products utilizing our innovative and proprietary processes, such as our FBAR filters for wireless communications and our vertical-cavity surface emitting laser and side emitting lasers based on gallium arsenide (“GaAs”) and indium phosphide (“InP”) lasers for fiber optic communications, while outsourcing commodity processes such as standard CMOS.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amkor Technology",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party CMs for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd. We use our internal fabrication facilities for products utilizing our innovative and proprietary processes, such as our FBAR filters for wireless communications and our vertical-cavity surface emitting laser and side emitting lasers based on gallium arsenide (“GaAs”) and indium phosphide (“InP”) lasers for fiber optic communications, while outsourcing commodity processes such as standard CMOS.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siliconware Precision Industries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party CMs for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd. We use our internal fabrication facilities for products utilizing our innovative and proprietary processes, such as our FBAR filters for wireless communications and our vertical-cavity surface emitting laser and side emitting lasers based on gallium arsenide (“GaAs”) and indium phosphide (“InP”) lasers for fiber optic communications, while outsourcing commodity processes such as standard CMOS.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

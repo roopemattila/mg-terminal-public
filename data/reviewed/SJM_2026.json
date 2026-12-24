@@ -1,0 +1,15 @@
+{
+ "ticker": "SJM",
+ "filing_id": "0000091419-26-000050",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Walmart Inc.",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "3 Customers: Sales to Walmart Inc. and subsidiaries, including Sam's Club, amounted to 34 percent of net sales in 2026 and 33 percent of net sales in both 2025 and 2024.",
+   "confidence": 0.95,
+   "share_pct": 34
+  }
+ ]
+}

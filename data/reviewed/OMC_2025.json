@@ -1,0 +1,15 @@
+{
+ "ticker": "OMC",
+ "filing_id": "0000029989-26-000006",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "IPG",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Merger Sub merged with and into IPG, with IPG continuing as the surviving corporation and a direct wholly owned subsidiary of Omnicom.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

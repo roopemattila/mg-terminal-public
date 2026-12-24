@@ -1,0 +1,23 @@
+{
+ "ticker": "SLB",
+ "filing_id": "0001193125-26-021017",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "SLB OneSubsea",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Through its SLB OneSubsea joint venture, offers integrated solutions, products, systems, and services for the subsea market, including wellheads, subsea trees, manifolds, flowline connectors, control systems to maximize reservoir recovery and extending field life. SLB owns 70% of the joint venture, while Aker Solutions ASA owns 20% and Subsea7 S.A. owns 10%.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "SLB Capturi",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "SLB Capturi, which is 80% owned by SLB, is a dedicated carbon capture company with solutions, services, and technologies servicing a range of hard-to-abate industries, including the cement, waste-to-energy, gas-to-power, and biogenic emissions segments.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "ticker": "ILMN",
+ "filing_id": "0001110803-26-000024",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "GRAIL",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "We retained approximately 14.5% of the shares of GRAIL common stock immediately following the Spin-Off.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SomaLogic",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "On January 30, 2026, we acquired SomaLogic and other specified assets from Standard BioTools for a $350 million upfront cash payment, subject to customary adjustments.",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "ticker": "EVRG",
+  "filing_id": "0001711269-26-000017",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Transource Energy",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Evergy Transmission Company, LLC (Evergy Transmission Company) owns 13.5% of Transource Energy, LLC (Transource) with the remaining 86.5% owned by AEP Transmission Holding Company, LLC, a subsidiary of American Electric Power Company, Inc. (AEP).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Prairie Wind Transmission",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Evergy Kansas Central also owns a 50% interest in Prairie Wind Transmission, LLC (Prairie Wind), which is a joint venture between Evergy Kansas Central and subsidiaries of AEP and Berkshire Hathaway Energy Company.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "ticker": "FCX",
+ "filing_id": "0000831259-26-000012",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Mitsubishi Materials Corporation",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "the only customer that accounted for 10% or more of our consolidated revenues was Mitsubishi Materials Corporation, PTFI's joint venture partner in PT Smelting",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "PT Smelting",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "PTFI has a tolling arrangement with PT Smelting. Under the arrangement, PTFI pays PT Smelting a tolling fee",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "PT Smelting",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "PT Smelting is PTFI's 66%-owned (39.5%-owned prior to June 30, 2024) smelter and refinery in Gresik, Indonesia",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

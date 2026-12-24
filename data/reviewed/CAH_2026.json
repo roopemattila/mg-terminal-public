@@ -1,0 +1,25 @@
+{
+  "ticker": "CAH",
+  "filing_id": "0000721371-26-000038",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "CVS Health", "relation_type": "customer", "section": "document",
+     "evidence_text": "In fiscal 2026, CVS Health was our largest customer. CVS Health accounted for 28 percent of our fiscal 2026 revenue and 22 percent of our gross trade receivable balance at June 30, 2026.",
+     "confidence": 0.97, "share_pct": 28},
+    {"target": "McKesson Corporation", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the Pharma segment, we compete with wholesale distributors with national reach, including McKesson Corporation and Cencora, Inc., regional wholesale distributors, self-warehousing chains, specialty distributors, third-party logistics companies, and companies that provide specialty pharmaceutical services and managed services to specialty physicians, among others.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Cencora, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the Pharma segment, we compete with wholesale distributors with national reach, including McKesson Corporation and Cencora, Inc., regional wholesale distributors, self-warehousing chains, specialty distributors, third-party logistics companies, and companies that provide specialty pharmaceutical services and managed services to specialty physicians, among others.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Medline Industries, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the GMPD segment, we compete with many diversified healthcare companies and national medical product distributors, such as Medline Industries, Inc. and Owens & Minor, Inc., as well as regional medical product distributors and companies that are focused on specific product categories.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Owens & Minor, Inc.", "relation_type": "competitor", "section": "document",
+     "evidence_text": "In the GMPD segment, we compete with many diversified healthcare companies and national medical product distributors, such as Medline Industries, Inc. and Owens & Minor, Inc., as well as regional medical product distributors and companies that are focused on specific product categories.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Solaris Health", "relation_type": "subsidiary", "section": "document",
+     "evidence_text": "On November 3, 2025, we, through The Specialty Alliance, completed the acquisition of Solaris Health, a urology MSO, for a purchase price of approximately $1.9 billion in cash, subject to certain adjustments.",
+     "confidence": 0.75, "share_pct": null}
+  ]
+}

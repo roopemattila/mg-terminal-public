@@ -1,0 +1,159 @@
+{
+  "ticker": "LDOS",
+  "filing_id": "0001336920-26-000030",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Accenture Federal Services LLC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amentum Services Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "KBR, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "BAE Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Booz Allen Hamilton Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "CACI International Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Deloitte",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "General Dynamics Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "GovCIO",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "IBM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "L3Harris Technologies, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lockheed Martin Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ManTech",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Northrop Grumman Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Optum",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Parsons Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Peraton Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "RTX Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SAIC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our principal competitors currently include the following companies: Accenture Federal Services LLC, Amentum Services Inc., KBR, Inc., BAE Systems, Booz Allen Hamilton Inc., CACI International Inc., Deloitte, General Dynamics Corporation, GovCIO, IBM, KBR Inc., L3Harris Technologies, Inc., Lockheed Martin Corporation, ManTech, Northrop Grumman Corporation, Optum, Parsons Corporation, Peraton Inc., RTX Corporation and SAIC.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

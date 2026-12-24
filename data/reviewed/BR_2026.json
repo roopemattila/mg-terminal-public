@@ -1,0 +1,23 @@
+{
+  "ticker": "BR",
+  "filing_id": "0001628280-26-052243",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "CQG, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In April 2026, the Company acquired CQG, Inc. (“CQG”). CQG is a Denver-based execution management system provider to futures and options market participants.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Signal Agency Limited",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In August 2025, the Company acquired Signal Agency Limited (“Signal”), a UK-based provider of design, technology and consulting services that support omni-channel communications for financial services and other firms.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

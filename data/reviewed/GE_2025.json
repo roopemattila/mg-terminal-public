@@ -1,0 +1,87 @@
+{
+ "ticker": "GE",
+ "filing_id": "0000040545-26-000008",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "CFM International",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "CFM International, a 50-50 non-consolidated joint venture with Safran Aircraft Engines, a subsidiary of Safran Group of France.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "CFM International",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We make substantial sales of parts and services to CFM International.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "BETA Technologies, Inc.",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "Included investment income of $295 million related to our investment in BETA Technologies, Inc. for the year ended December 31, 2025.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Qatar Airways",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Emirates International Airlines Group",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "ANA Holdings",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Malaysia Aviation Group",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Korean Air",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Cathay Pacific",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Pegasus",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "include major selections by Qatar Airways, Emirates International Airlines Group, ANA Holdings, Malaysia Aviation Group, Korean Air, Cathay Pacific and Pegasus.",
+   "confidence": 0.6,
+   "share_pct": null
+  }
+ ]
+}

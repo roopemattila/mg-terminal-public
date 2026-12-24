@@ -1,0 +1,10 @@
+{
+  "ticker": "PCG",
+  "filing_id": "0001004980-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Citizens Energy Corporation", "relation_type": "customer", "section": "item7_mdna",
+     "evidence_text": "On January 29, 2025, the Utility entered into an amended and restated agreement with Citizens Energy Corporation (“Citizens”) pursuant to which the Utility may lease to Citizens entitlements to certain transmission assets.",
+     "confidence": 0.7, "share_pct": null}
+  ]
+}

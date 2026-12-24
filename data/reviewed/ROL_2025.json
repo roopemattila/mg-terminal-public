@@ -1,0 +1,10 @@
+{
+  "ticker": "ROL",
+  "filing_id": "0000084839-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Rentokil", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our major competitors include Rentokil, Ecolab, Anticimex, and numerous other regional and local companies.", "confidence": 0.9, "share_pct": null},
+    {"target": "Ecolab", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our major competitors include Rentokil, Ecolab, Anticimex, and numerous other regional and local companies.", "confidence": 0.9, "share_pct": null},
+    {"target": "Anticimex", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Our major competitors include Rentokil, Ecolab, Anticimex, and numerous other regional and local companies.", "confidence": 0.9, "share_pct": null}
+  ]
+}

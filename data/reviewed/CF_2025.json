@@ -1,0 +1,47 @@
+{
+  "ticker": "CF",
+  "filing_id": "0001324404-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "CHS",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "In 2025, 2024 and 2023, CHS accounted for approximately 13%, 12% and 13% of our consolidated net sales, respectively.",
+      "confidence": 0.95,
+      "share_pct": 13
+    },
+    {
+      "target": "CHS",
+      "relation_type": "owner",
+      "section": "item1_business",
+      "evidence_text": "We have a strategic venture with CHS under which CHS owns an equity interest in CFN, a subsidiary of CF Holdings, which represents approximately 11% of the membership interests of CFN.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dyno Nobel, Inc.",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "In connection with our December 1, 2023 acquisition of the Waggaman ammonia production facility, we entered into a long-term ammonia offtake agreement providing for us to supply up to 200,000 tons of ammonia per year to Dyno Nobel, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "ExxonMobil",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "For each facility we have contracted with ExxonMobil to transport and permanently store the captured CO2.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Linde plc",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In June 2025, the Blue Point joint venture executed agreements, including a long-term supply agreement, with a subsidiary of Linde plc",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

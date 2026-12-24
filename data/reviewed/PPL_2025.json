@@ -1,0 +1,8 @@
+{
+  "ticker": "PPL",
+  "filing_id": "0000922224-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "OVEC", "relation_type": "supplier", "section": "item8_financial_statements", "evidence_text": "LG&E and KU have a PPA with OVEC expiring in June 2040.", "confidence": 0.9, "share_pct": null}
+  ]
+}

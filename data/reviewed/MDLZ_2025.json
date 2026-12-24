@@ -1,0 +1,15 @@
+{
+  "ticker": "MDLZ",
+  "filing_id": "0001628280-26-005345",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Dong Suh Oil & Fats Co. Ltd.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our current equity method investments primarily relate to our ownership interests in Dong Suh Foods Corporation and Dong Suh Oil & Fats Co. Ltd. As of December 31, 2025, we owned 50.0% and 49.0%, respectively, of these companies' outstanding shares.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+ "ticker": "TSM",
+ "work": "TSM@2024",
+ "filing_id": "0001193125-25-083423",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "VIS",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "In 2024, we had total purchases of NT$759 million (US$23 million) from VIS, representing 0.1% of our total cost of revenue.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SSMC",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "In 2024, we had total purchases of NT$3,861 million (US$118 million) from SSMC, representing 0.3% of our total cost of revenue.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Xintec",
+   "relation_type": "supplier",
+   "section": "document",
+   "evidence_text": "In 2024, we incurred total manufacturing expenses of NT$5,233 million (US$160 million) from Xintec, representing 0.4% of our total cost of revenue.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "GUC",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "In 2024, we had total sales of NT$14,089 million (US$430 million) to GUC, representing 0.5% of our total revenue.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "VIS",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 27.6% of the equity interest in VIS.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SSMC",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 38.8% of the equity interest in SSMC.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "GUC",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 34.8% of the equity interest in GUC.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Xintec",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 41.0% of the equity interest in Xintec.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "VisEra Technologies",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 67.3% of the equity interest in VisEra Technologies.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "JASM",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned approximately 72.6% of the equity interest in JASM.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ESMC",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned 70.0% of the equity interest in ESMC.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "TSMC Washington",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "As of February 28, 2025, we owned 100% of the equity interest in TSMC Washington.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "TSMC Arizona",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "In November 2020, we established TSMC Arizona (of which the manufacturing entity is Fab 21), a wholly-owned subsidiary",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TSMC China",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "In August 2003, we established TSMC China (of which the manufacturing entity is Fab 10), a wholly-owned subsidiary",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TSMC Nanjing",
+   "relation_type": "subsidiary",
+   "section": "document",
+   "evidence_text": "In May 2016, we established TSMC Nanjing (of which the manufacturing entity is Fab 16), a wholly-owned subsidiary",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Advanced Micro Devices",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Broadcom",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Intel",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "MediaTek",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "NVIDIA",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "NXP Semiconductors",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Qualcomm",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Renesas Electronics",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Sony Semiconductor Solutions",
+   "relation_type": "customer",
+   "section": "document",
+   "evidence_text": "We count among our customers many of the world's leading semiconductor companies, ranging from fabless semiconductor companies, system companies to integrated device manufacturers, including, but not limited to, Advanced Micro Devices, Inc., Amazon Web Services, Inc., Broadcom Inc., Intel Corporation, MediaTek Inc., NVIDIA Corporation, NXP Semiconductors N.V., Qualcomm Inc., Renesas Electronics Corporation and Sony Semiconductor Solutions Corporation.",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

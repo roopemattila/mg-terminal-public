@@ -1,0 +1,103 @@
+{
+ "ticker": "MRVL",
+ "filing_id": "0001835632-26-000011",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Advanced Micro Devices, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Broadcom Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Intel Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Nvidia Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Qualcomm Incorporated",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Microchip Technology Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "NXP Semiconductors N.V.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cisco Systems, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Credo Technology Group Holding Ltd",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Astera Labs, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Companies that compete directly with our businesses include, but are not limited to, Advanced Micro Devices, Inc. (“AMD”), Alchip Technologies (“Alchip”), Astera Labs, Inc., Ayar Labs, Inc. (“Ayar Labs”), Broadcom Inc. (“Broadcom”), Cisco Systems, Inc. (“Cisco”), Credo Technology Group Holding Ltd, Intel Corporation, Global Unichip Corporation (“GUC”), Lightmatter, Inc. (“Lightmatter”), MACOM Technology Solutions Holdings, Inc., MediaTek Inc., Microchip Technology Inc., Montage Technology, Nvidia Corporation, NXP Semiconductors N.V., Phison Electronics Corporation, Qualcomm Incorporated (“Qualcomm”), Rambus, Inc., Ranovus Inc. (“Ranovus”), Realtek Semiconductor Corporation, Semtech Corporation, Silicon Motion Technology Corporation, and Socionext Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Celestial AI, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Subsequent to our fiscal 2026 year end, on February 2, 2026, we completed the previously announced acquisition of Celestial AI, Inc. (“Celestial”)",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "XConn Technologies Holdings, Ltd.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Subsequent to our fiscal 2026 year end, on February 10, 2026, we completed the previously announced acquisition of XConn Technologies Holdings, Ltd. (“XConn”)",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

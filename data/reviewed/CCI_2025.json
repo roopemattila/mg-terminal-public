@@ -1,0 +1,16 @@
+{
+  "ticker": "CCI",
+  "filing_id": "0001051470-26-000016",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "T-Mobile", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "T-Mobile | 40 | % | | 42 | % | | 42 | % |",
+     "confidence": 0.95, "share_pct": 40},
+    {"target": "AT&T", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "AT&T | 27 | % | | 25 | % | | 25 | % |",
+     "confidence": 0.95, "share_pct": 27},
+    {"target": "Verizon Wireless", "relation_type": "customer", "section": "customer_concentration",
+     "evidence_text": "Verizon Wireless | 22 | % | | 21 | % | | 20 | % |",
+     "confidence": 0.95, "share_pct": 22}
+  ]
+}

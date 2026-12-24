@@ -1,0 +1,55 @@
+{
+  "ticker": "ASX",
+  "filing_id": "0001193125-26-135585",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "TSMC",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "TSMC designates us as its non-exclusive preferred provider of packaging and testing services for semiconductors manufactured by TSMC.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SPIL",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "The Share Exchange consummated on April 30, 2018, and ASE and SPIL became privately held and wholly owned subsidiaries of ASEH concurrently.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "USI Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of January 31, 2026, we held 100.0% interest in USI Inc., 71.6% interest in USI Shanghai through USI Inc. and ASE Shanghai, 75.1% interest in HCC Group through USI Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "HCC Group",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "As of January 31, 2026, we held 100.0% interest in USI Inc., 71.6% interest in USI Shanghai through USI Inc. and ASE Shanghai, 75.1% interest in HCC Group through USI Inc.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hung Ching",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Hung Ching is our equity method investee. As of February 28, 2026, we held 26.22% of the outstanding shares of Hung Ching.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "ChipMOS",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "During 2025, ChipMOS repurchased its ordinary shares and led the Group's percentage of ownership in ChipMOS increased to 11.27%.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"ticker":"TKO","filing_id":"0001193125-26-071651","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Paramount","relation_type":"customer","section":"item1_business","evidence_text":"In August 2025, UFC announced a new seven-year partnership with Paramount, a Skydance Corporation (\"Paramount\"), to become the exclusive home of all UFC events in the U.S.","confidence":0.9,"share_pct":null},
+{"target":"ESPN","relation_type":"customer","section":"item1_business","evidence_text":"From 2019 through 2025, ESPN was the exclusive broadcaster of UFC live events in the U.S., including PPV events.","confidence":0.8,"share_pct":null},
+{"target":"Netflix","relation_type":"customer","section":"item1_business","evidence_text":"Across our portfolio, we have agreements with leading distributors, including Paramount, Disney's ESPN, Netflix, Versant, the CW, Rogers Sportsnet, WBDSports, and DAZN, among others, enabling our content to reach audiences around the globe.","confidence":0.7,"share_pct":null}
+]}

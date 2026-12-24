@@ -1,0 +1,39 @@
+{
+  "ticker": "AXP",
+  "filing_id": "0000004962-26-000080",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "American Express Global Business Travel",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "Our embedded derivative related to seller earnout shares granted to us upon the completion of a business combination in the second quarter of 2022 between our equity method investee, American Express Global Business Travel",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Visa",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our global card network competes in the global payments industry with other card networks, including, among others, Visa, China UnionPay, Mastercard, JCB, Discover and Diners Club International",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Mastercard",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our global card network competes in the global payments industry with other card networks, including, among others, Visa, China UnionPay, Mastercard, JCB, Discover and Diners Club International",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Discover",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our global card network competes in the global payments industry with other card networks, including, among others, Visa, China UnionPay, Mastercard, JCB, Discover and Diners Club International",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

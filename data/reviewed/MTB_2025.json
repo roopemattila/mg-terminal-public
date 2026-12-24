@@ -1,0 +1,55 @@
+{
+ "ticker": "MTB",
+ "filing_id": "0000036270-26-000010",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "BLG",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "M&T holds a 20% minority interest in BLG, a privately-held commercial mortgage company.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Bayview Financial",
+   "relation_type": "customer",
+   "section": "item8_financial_statements",
+   "evidence_text": "Revenues earned for sub-servicing loans for Bayview Financial were $224 million, $123 million and $125 million in 2025, 2024 and 2023, respectively.",
+   "confidence": 0.75,
+   "share_pct": null
+  },
+  {
+   "target": "Tricolor Holdings, LLC",
+   "relation_type": "customer",
+   "section": "item8_financial_statements",
+   "evidence_text": "Wilmington Trust, N.A. has served in certain corporate custodian and trust capacities for multiple Tricolor Holdings, LLC warehouse facilities and asset-backed securitization transactions since 2018.",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "LEAF Commercial Capital Inc.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "LEAF Commercial Capital Inc. and M&T Equipment Finance Corp. which provide equipment leasing and financing services.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "M&T Equipment Finance Corp.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "M&T Equipment Finance Corp. which provide equipment leasing and financing services.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Wilmington Trust Company",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Trust and other fiduciary services are offered by M&T Bank and through its wholly-owned subsidiary, Wilmington Trust Company.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

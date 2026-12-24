@@ -1,0 +1,32 @@
+{
+  "ticker": "META",
+  "work": "META@2024",
+  "filing_id": "0001326801-25-000017",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "TikTok",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "User growth and engagement are also impacted by a number of other factors, including competitive products and services, such as TikTok, that have reduced some users' engagement with our products and services",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, each of Apple and Google have integrated competitive products with iOS and Android, respectively.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, each of Apple and Google have integrated competitive products with iOS and Android, respectively.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

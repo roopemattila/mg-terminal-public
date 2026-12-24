@@ -1,0 +1,79 @@
+{
+ "ticker": "MRSH",
+ "filing_id": "0000062709-26-000022",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Arthur C. Hall Insurance, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Arthur C. Hall Insurance, Inc., a Pennsylvania-based insurance broker that provides commercial and personal lines solutions to clients, with specialties in life sciences, information management, non-profit, craft beverage manufacturing and municipal industries.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Excel Insurance LLC",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Excel Insurance LLC, a Florida-based insurance broker that provides property and casualty insurance solutions to small businesses and individuals in South Florida, with specialties in watercraft and motor vehicle protection; and Donald S. Barberie Insurance Agency, Inc. (d/b/a Olympic Insurance Agency), a California-based insurance broker that provides business insurance, employee benefits, and personal asset protection expertise to clients in Southern California, serving real estate investors, property managers, and manufacturing businesses.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Robins Insurance Agency Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Robins Insurance Agency Inc., a Tennessee-based insurance broker that provides business insurance and personal lines solutions, with expertise in real estate, construction, hospitality, community associations and manufacturing.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Robison Insurance Services Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Robison Insurance Services Inc., a North Carolina-based insurance broker that provides life, health, disability and long term care insurance services to businesses and individuals; and Hayden Wood Insurance Agency, a Massachusetts-based insurance broker that provides personal lines insurance solutions to clients nationally, with a specialty in collector auto and motorsports products.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Hayden Wood Insurance Agency",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Hayden Wood Insurance Agency, a Massachusetts-based insurance broker that provides personal lines insurance solutions to clients nationally, with a specialty in collector auto and motorsports products.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Mitsubishi Electric Insurance Service Co, Ltd.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Mitsubishi Electric Insurance Service Co, Ltd., a Japan-based insurance broker offering clients access to high-value, cost-effective insurance solutions across a broad range of commercial lines, including liability, property, cargo, workers compensation, commercial auto, commercial umbrella, directors and officers, and cyber, as well as non-life/life insurance, medical care, and nursing care; and Jointly – il Welfare Condiviso S.r.l., an Italy-based provider of integrated corporate well-being solutions for organizations and their employees, including parenting and family care support programs, mental and physical well-being initiatives, and flexible benefits.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Atlas Insurance Agency, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Atlas Insurance Agency, Inc., Pyramid Insurance Centre, Ltd., and NMF Insurance, Inc. d/b/a IC International, a collective group of Hawaii-based insurance brokers offering insurance solutions to businesses and individuals throughout Hawaii with a niche industry specialization in municipality, transportation and hospitality; and Marsh Risk acquired Finassur, a France-",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Validate Health Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Validate Health Inc., an Illinois-based healthcare analytics consultancy that provides analytics solutions to healthcare providers and accountable care organizations to help clients to better manage costs, risk and performance. Mercer acquired ConvictionsRH, a France-based consulting firm specializing in Human Resources transformation, supporting companies of all sizes in their strategic, organizational, digital, technological and cultural changes.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Hexarem Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "Hexarem Inc., a Canada-based human resources consulting firm specializing in executive compensation and governance advisory services.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

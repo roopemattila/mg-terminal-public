@@ -1,0 +1,151 @@
+{
+ "ticker": "GLW",
+ "filing_id": "0000024741-26-000124",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amphenol",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Amphenol, Fujikura and their subsidiary America Fujikura Ltd., Sumitomo and Prysmian Group S.p.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Fujikura",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Amphenol, Fujikura and their subsidiary America Fujikura Ltd., Sumitomo and Prysmian Group S.p.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sumitomo",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Amphenol, Fujikura and their subsidiary America Fujikura Ltd., Sumitomo and Prysmian Group S.p.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Prysmian Group",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Amphenol, Fujikura and their subsidiary America Fujikura Ltd., Sumitomo and Prysmian Group S.p.A.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "AGC Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include AGC Inc. and Nippon Electric Glass Co., Ltd.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Nippon Electric Glass",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include AGC Inc. and Nippon Electric Glass Co., Ltd.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Schott AG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Schott AG, AGC Inc., Nippon Electric Glass Co., Ltd., Heraeus and JENOPTIK Industrial Metrology Germany GmbH.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Heraeus",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Schott AG, AGC Inc., Nippon Electric Glass Co., Ltd., Heraeus and JENOPTIK Industrial Metrology Germany GmbH.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "NGK Insulators",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include NGK Insulators, Ltd., Ibiden Co., Ltd., AGC Inc. and LENS.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Ibiden",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include NGK Insulators, Ltd., Ibiden Co., Ltd., AGC Inc. and LENS.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "LENS",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include NGK Insulators, Ltd., Ibiden Co., Ltd., AGC Inc. and LENS.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Thermo Fisher Scientific",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Avantor",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Greiner AG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Eppendorf SE",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sarstedt AG & Co. KG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Danaher Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our principal competitors include Thermo Fisher Scientific Inc., Avantor, Inc., Greiner AG, Eppendorf SE, Sarstedt AG & Co. KG and Danaher Corporation.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Samsung Display Co., Ltd.",
+   "relation_type": "owner",
+   "section": "document",
+   "evidence_text": "Pursuant to the Share Repurchase Agreement (“SRA”) with Samsung Display Co., Ltd. (“SDC”), 22 million common shares held by SDC can be offered to be sold to Corning in specified tranches from time to time in calendar years 2024 through 2027.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

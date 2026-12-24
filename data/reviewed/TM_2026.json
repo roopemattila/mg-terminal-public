@@ -1,0 +1,31 @@
+{
+  "ticker": "TM",
+  "filing_id": "0001193125-26-264811",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Daihatsu",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Toyota Motor Corporation's subsidiary, Daihatsu, produces and sells mini-vehicles and compact cars",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hino",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Hino, a Japanese company that produces and sells commercial trucks and buses, and of which Toyota owns 66.16% of the voting interests as of March 31, 2026",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Toyota Financial Services Corporation",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In July 2000, Toyota established a wholly-owned subsidiary, Toyota Financial Services Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

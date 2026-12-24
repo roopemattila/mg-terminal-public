@@ -1,0 +1,119 @@
+{
+ "ticker": "TER",
+ "filing_id": "0001193125-26-059002",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Advantest Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We face significant competition throughout the world in each of our reportable segments. Competitors in the Semiconductor Test segment include, among others, Advantest Corporation, SPEA S.p.A., and Cohu, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SPEA S.p.A.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We face significant competition throughout the world in each of our reportable segments. Competitors in the Semiconductor Test segment include, among others, Advantest Corporation, SPEA S.p.A., and Cohu, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Cohu, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "We face significant competition throughout the world in each of our reportable segments. Competitors in the Semiconductor Test segment include, among others, Advantest Corporation, SPEA S.p.A., and Cohu, Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Keysight Technologies",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Test Research, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Rohde & Schwarz GmbH & Co. KG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Anritsu Company",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "National Instruments Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Welzek",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "iTest",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors in our Product Test operating segment include, among others, Keysight Technologies, Test Research, Inc., Rohde & Schwarz GmbH & Co. KG, Anritsu Company, National Instruments Corporation, Welzek and iTest.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Flex Ltd.",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We depend on Flex Ltd. (“Flex”) to manufacture and test our FLEX and J750 family of products from its facility in Malaysia; Plexus Corp. (“Plexus”) to manufacture and test our FLEX and Magnum products from its facilities in Malaysia and Thailand and our ETS family of products from its facility in Malaysia; SAM Meerkat to manufacture and test our storage test family of products from its facilities in Malaysia and Thailand",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Plexus Corp.",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We depend on Flex Ltd. (“Flex”) to manufacture and test our FLEX and J750 family of products from its facility in Malaysia; Plexus Corp. (“Plexus”) to manufacture and test our FLEX and Magnum products from its facilities in Malaysia and Thailand and our ETS family of products from its facility in Malaysia; SAM Meerkat to manufacture and test our storage test family of products from its facilities in Malaysia and Thailand",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "SAM Meerkat",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We depend on Flex Ltd. (“Flex”) to manufacture and test our FLEX and J750 family of products from its facility in Malaysia; Plexus Corp. (“Plexus”) to manufacture and test our FLEX and Magnum products from its facilities in Malaysia and Thailand and our ETS family of products from its facility in Malaysia; SAM Meerkat to manufacture and test our storage test family of products from its facilities in Malaysia and Thailand",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Technoprobe",
+   "relation_type": "investment",
+   "section": "item8_financial_statements",
+   "evidence_text": "The shares purchased represent 10% of the issued and outstanding shares of Technoprobe. Teradyne also received a board seat as part of the purchase.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

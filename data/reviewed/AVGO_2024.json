@@ -1,0 +1,120 @@
+{
+  "ticker": "AVGO",
+  "work": "AVGO@2024",
+  "filing_id": "0001730168-24-000139",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Taiwan Semiconductor Manufacturing Company Limited",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The majority of our front-end wafer manufacturing operations is outsourced to external foundries, including Taiwan Semiconductor Manufacturing Company Limited (“TSMC”).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Advanced Semiconductor Engineering",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party contract manufacturers for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn Technology Group",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party contract manufacturers for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Amkor Technology",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party contract manufacturers for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Siliconware Precision Industries",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use third-party contract manufacturers for a significant majority of our assembly and test operations, including TSMC, Advanced Semiconductor Engineering, Inc., Foxconn Technology Group, Amkor Technology, Inc. and Siliconware Precision Industries Co., Ltd.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Advanced Micro Devices",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Intel Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Marvell Technology",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Qualcomm Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In infrastructure software, we compete with large enterprise software vendors who continue to expand their product and service offerings and consolidate offerings into broad product lines, and smaller, niche players focused on specific markets, such as Atlassian Corporation, Plc, BeyondTrust Corporation, BMC Software Inc., Cisco Systems, Inc., CrowdStrike Holdings, Inc., CyberArk Software, Ltd., Dino-Software Corporation, Fortinet, Inc., Hewlett Packard Enterprise Company, International Business Machines Corporation, Microsoft Corporation, New Relic, Inc., OpenText Corporation, Oracle Corporation, Palo Alto Networks, Inc., Proofpoint, Inc., Rocket Software, Inc., SailPoint Technologies Holdings, Inc., Salesforce.com, Inc., ServiceNow, Inc., SolarWinds Corporation, Versa Networks, Inc., and Zscaler, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In infrastructure software, we compete with large enterprise software vendors who continue to expand their product and service offerings and consolidate offerings into broad product lines, and smaller, niche players focused on specific markets, such as Atlassian Corporation, Plc, BeyondTrust Corporation, BMC Software Inc., Cisco Systems, Inc., CrowdStrike Holdings, Inc., CyberArk Software, Ltd., Dino-Software Corporation, Fortinet, Inc., Hewlett Packard Enterprise Company, International Business Machines Corporation, Microsoft Corporation, New Relic, Inc., OpenText Corporation, Oracle Corporation, Palo Alto Networks, Inc., Proofpoint, Inc., Rocket Software, Inc., SailPoint Technologies Holdings, Inc., Salesforce.com, Inc., ServiceNow, Inc., SolarWinds Corporation, Versa Networks, Inc., and Zscaler, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In semiconductor solutions, we compete with integrated device manufacturers, fabless semiconductor companies and the internal resources of large integrated OEMs, such as Advanced Micro Devices, Inc., Amlogic Inc., Analog Devices, Inc., Cisco Systems, Inc., Coherent Corp., Hamamatsu Photonics K.K., Heidenhain Corporation, iC-Haus GmbH, Intel Corporation, Lumentum Holdings Inc., MACOM Technology Solutions Holdings, Inc., Marvell Technology, Inc., MaxLinear, Inc., MediaTek Inc., Microchip Technology Incorporated, Mitsubishi Electric Corporation, Murata Manufacturing Co., Ltd., NVIDIA Corporation, NXP Semiconductors N.V., ON Semiconductor Corporation, OSRAM Licht AG, Qorvo, Inc., Qualcomm Inc., Realtek Semiconductor Corp., Renesas Electronics Corporation, Skyworks Solutions, Inc., STMicroelectronics N.V., Sumitomo Corporation, Synaptics Incorporated, Texas Instruments, Inc., TDK-EPC Corporation, Toshiba Corporation, and Wolfspeed, Inc. (f/k/a Cree, Inc.).",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In infrastructure software, we compete with large enterprise software vendors who continue to expand their product and service offerings and consolidate offerings into broad product lines, and smaller, niche players focused on specific markets, such as Atlassian Corporation, Plc, BeyondTrust Corporation, BMC Software Inc., Cisco Systems, Inc., CrowdStrike Holdings, Inc., CyberArk Software, Ltd., Dino-Software Corporation, Fortinet, Inc., Hewlett Packard Enterprise Company, International Business Machines Corporation, Microsoft Corporation, New Relic, Inc., OpenText Corporation, Oracle Corporation, Palo Alto Networks, Inc., Proofpoint, Inc., Rocket Software, Inc., SailPoint Technologies Holdings, Inc., Salesforce.com, Inc., ServiceNow, Inc., SolarWinds Corporation, Versa Networks, Inc., and Zscaler, Inc.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "ticker": "ISRG",
+ "filing_id": "0001035267-26-000010",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Johnson & Johnson",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we face greater competition from larger and well-established companies, such as Johnson & Johnson and Medtronic plc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Medtronic plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "we face greater competition from larger and well-established companies, such as Johnson & Johnson and Medtronic plc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "CMR Surgical Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Karl Storz SE & Co. KG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Medicaroid Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Distalmotion SA",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Noah Medical Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "SS Innovations International, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "include, but are not limited to, the following: Beijing Surgerii Robotics Company Limited; CMR Surgical Ltd.; Distalmotion SA; Harbin Sizhe Rui Intelligent Medical Equipment Co., Ltd.; Johnson & Johnson; Karl Storz SE & Co. KG; Medicaroid Corporation; Medtronic plc; meerecompany Inc.; Noah Medical Corporation; Shandong Weigao Group Medical Polymer Company Ltd.; Shanghai Microport Medbot (Group) Co., Ltd.; Shenzhen Edge Medical Co., Ltd.; and SS Innovations International, Inc.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

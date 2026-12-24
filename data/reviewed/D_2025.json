@@ -1,0 +1,10 @@
+{
+  "ticker": "D",
+  "filing_id": "0001193125-26-063120",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Cove Point", "relation_type": "supplier", "section": "item8_financial_statements",
+     "evidence_text": "In June 2023, Dominion Energy entered into an agreement with Cove Point for transportation and storage services at market rates for a 20-year period commencing August 2023.",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

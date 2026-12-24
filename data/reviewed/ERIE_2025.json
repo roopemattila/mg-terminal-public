@@ -1,0 +1,8 @@
+{
+  "ticker": "ERIE",
+  "filing_id": "0001628280-26-010666",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Erie Insurance Exchange", "relation_type": "customer", "section": "item1_business", "evidence_text": "Erie Insurance Exchange As our primary purpose is to manage the affairs at the Exchange for the benefit of the subscribers (policyholders) through the policy issuance and renewal services and administrative services, the Exchange is our sole customer.", "confidence": 0.85, "share_pct": null}
+  ]
+}

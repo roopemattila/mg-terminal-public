@@ -1,0 +1,184 @@
+{
+  "ticker": "ANET",
+  "work": "ANET@2024",
+  "filing_id": "0001596532-25-000028",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Jabil Inc.",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation, Flex Ltd. and Foxconn Hon Hai. These partners manufacture our products internationally in Malaysia, Vietnam, Mexico and other countries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sanmina Corporation",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation, Flex Ltd. and Foxconn Hon Hai. These partners manufacture our products internationally in Malaysia, Vietnam, Mexico and other countries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Flex Ltd.",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation, Flex Ltd. and Foxconn Hon Hai. These partners manufacture our products internationally in Malaysia, Vietnam, Mexico and other countries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn Hon Hai",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our primary manufacturing partners are Jabil Inc., Sanmina Corporation, Flex Ltd. and Foxconn Hon Hai. These partners manufacture our products internationally in Malaysia, Vietnam, Mexico and other countries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "In particular, we are primarily reliant upon our predominant merchant silicon vendor, 9 Table of Contents Broadcom, for our switching chips.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "For example, sales to our end customer Microsoft represented 20%, 18% and 16% of our total revenue for the years ended 2024, 2023 and 2022 respectively.",
+      "confidence": 0.9,
+      "share_pct": 20.0
+    },
+    {
+      "target": "Meta Platforms",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "And sales to our end customer Meta Platforms represented 15%, 21% and 26% of our total revenue, respectively for the years ended 2024, 2023 and 2022.",
+      "confidence": 0.9,
+      "share_pct": 15.0
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell/EMC",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Extreme Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Juniper Networks",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Nvidia",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "The data center and campus networking markets have been historically dominated by Cisco, with competition also coming from other large network equipment and system vendors, including Dell/EMC, Extreme Networks, Hewlett Packard Enterprise, Huawei, Juniper Networks, Nvidia, and white box networking vendors utilizing open-source operating systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Darktrace",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the NDR market, our Arista NDR offerings compete with other network security vendors including Cisco, Darktrace, and ExtraHop.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "ExtraHop",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the NDR market, our Arista NDR offerings compete with other network security vendors including Cisco, Darktrace, and ExtraHop.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Gigamon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Keysight",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Netscout",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the network packet broker (\"NPB\") market, Arista DANZ Monitoring Fabric (\"DMF\") competes with Cisco, Gigamon, Keysight, Netscout and other network monitoring software providers.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Untangle Holdings",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, we completed the acquisition of Untangle Holdings and Pluribus Networks in 2022, which required management to focus efforts on integrating these acquisitions with the company.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Pluribus Networks",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "For example, we completed the acquisition of Untangle Holdings and Pluribus Networks in 2022, which required management to focus efforts on integrating these acquisitions with the company.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Awake Security",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Furthermore, our acquisition of Awake Security and our provision of its NDR platform may result in us being a more attractive target for such attacks.",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

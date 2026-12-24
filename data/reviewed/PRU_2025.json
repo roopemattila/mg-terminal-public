@@ -1,0 +1,8 @@
+{
+  "ticker": "PRU",
+  "filing_id": "0001137774-26-000048",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Prismic Life Holding Company LP", "relation_type": "investment", "section": "item1_business", "evidence_text": "Through our Corporate and Other operations, we own an approximate 20% equity interest in Prismic Life Holding Company LP (“Prismic”), the Bermuda-exempted limited partnership that owns all of the outstanding capital stock of Prismic Re and Prismic Life Reinsurance International, Ltd. (“Prismic Re International”).", "confidence": 0.85, "share_pct": null}
+  ]
+}

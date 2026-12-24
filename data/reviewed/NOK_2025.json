@@ -1,0 +1,55 @@
+{
+  "ticker": "NOK",
+  "filing_id": "0001628280-26-015034",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "T-Mobile US",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "our largest US customer, T-Mobile US, is an active participant in the partnership, using it to drive and test AI-RAN",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Broadcom",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "our new 7220 IXR H6 switching platform, powered by Broadcom's Tomahawk 6 chipset.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Infinera Corporation",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On 28 February 2025, Nokia completed the acquisition of Infinera Corporation (Infinera)",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Nokia Shanghai Bell",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "In December 2025, Nokia completed the purchase of China Huaxin's approximately 50% share in Nokia Shanghai Bell.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "HMD",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Nokia has held an ownership interest in HMD since 2020 which it has accounted for as an investment in associate.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Alcatel Submarine Networks",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "In 2024, Nokia completed the sale of Alcatel Submarine Networks (ASN) to the French State. Nokia retained a 20% shareholding with board representation",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

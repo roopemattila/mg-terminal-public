@@ -1,0 +1,16 @@
+{
+  "ticker": "DDOG",
+  "filing_id": "0001628280-26-008819",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Microsoft Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to on-premise infrastructure monitoring, we compete with diversified technology companies and systems management vendors including IBM, Microsoft Corporation, and SolarWinds Corporation.", "confidence": 0.9, "share_pct": null},
+    {"target": "SolarWinds Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to on-premise infrastructure monitoring, we compete with diversified technology companies and systems management vendors including IBM, Microsoft Corporation, and SolarWinds Corporation.", "confidence": 0.9, "share_pct": null},
+    {"target": "IBM", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to on-premise infrastructure monitoring, we compete with diversified technology companies and systems management vendors including IBM, Microsoft Corporation, and SolarWinds Corporation.", "confidence": 0.85, "share_pct": null},
+    {"target": "Dynatrace Software Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to APM, we compete with companies including Cisco Systems, Inc., New Relic, Inc. and Dynatrace Software Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "New Relic, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to APM, we compete with companies including Cisco Systems, Inc., New Relic, Inc. and Dynatrace Software Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "Cisco Systems, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to APM, we compete with companies including Cisco Systems, Inc., New Relic, Inc. and Dynatrace Software Inc.", "confidence": 0.9, "share_pct": null},
+    {"target": "Elastic N.V.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to log management, we compete with companies including Cisco Systems, Inc. and Elastic N.V.", "confidence": 0.9, "share_pct": null},
+    {"target": "AWS", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to cloud monitoring, we compete with native solutions from cloud providers such as AWS, GCP and Microsoft Azure.", "confidence": 0.8, "share_pct": null},
+    {"target": "Microsoft Azure", "relation_type": "competitor", "section": "item1_business", "evidence_text": "With respect to cloud monitoring, we compete with native solutions from cloud providers such as AWS, GCP and Microsoft Azure.", "confidence": 0.8, "share_pct": null}
+  ]
+}

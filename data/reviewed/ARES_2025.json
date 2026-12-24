@@ -1,0 +1,23 @@
+{
+ "ticker": "ARES",
+ "filing_id": "0001628280-26-011413",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "SMBC",
+   "relation_type": "owner",
+   "section": "document",
+   "evidence_text": "The Company also has non-voting common stock solely held by SMBC, which has the same economic rights as the Class A common stock.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Aspida Re",
+   "relation_type": "investment",
+   "section": "document",
+   "evidence_text": "considers us to be the “shareholder controller” (as defined in the Bermuda Insurance Act) of Aspida Re, a Bermuda Class E insurance company.",
+   "confidence": 0.6,
+   "share_pct": null
+  }
+ ]
+}

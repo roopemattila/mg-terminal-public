@@ -1,0 +1,55 @@
+{
+  "ticker": "REGN",
+  "filing_id": "0000872589-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Catalent Indiana, LLC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Catalent Indiana, LLC (\"Catalent\"), part of Novo Nordisk A/S, the manufacturing filler in the EYLEA HD BLA.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sanofi",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "We supply certain commercial bulk product to Sanofi.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Genentech/Roche",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Genentech/Roche | | wAMD, DME, RVO, and choroidal neovascularization (\"CNV\") with angioid streaks",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Amgen Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Amgen Inc. | | wAMD, DME, RVO, and DR | | United States, EU(c)",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Pfizer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Pfizer | | Moderate-to-severe atopic dermatitis | | United States, EU, Japan",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung Bioepis Co., Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Samsung Bioepis Co., Ltd. and Harrow, Inc. | | wAMD, DME, RVO, DR, and CNV",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

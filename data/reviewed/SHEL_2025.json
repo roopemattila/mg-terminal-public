@@ -1,0 +1,63 @@
+{
+  "ticker": "SHEL",
+  "filing_id": "0001628280-26-017024",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Nederlandse Aardolie Maatschappij B.V. (NAM)",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Shell and ExxonMobil are 50:50 shareholders in Nederlandse Aardolie Maatschappij B.V. (NAM).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "LNG Canada",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Shell has a 40% interest in LNG Canada which is a joint venture with Petronas, PetroChina, Mitsubishi and Kogas.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Adura Energy Limited",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "On December 1, 2025, Shell and Equinor ASA completed the combination of their UK offshore oil and gas assets and expertise to form an incorporated joint venture, Adura Energy Limited.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sakhalin Energy Investment Company Ltd. (SEIC)",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Shell still holds a 27.5% (minus one share) interest in Sakhalin Energy Investment Company Ltd. (SEIC)",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Northern Lights",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "In August 2025, the Northern Lights joint venture (Shell interest 33.3%) with Equinor and TotalEnergies",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Arrow",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Also in Queensland, we have a 50% interest in the Arrow joint venture with China National Petroleum Corporation (CNPC).",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Nigeria LNG Ltd (NLNG)",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "In October 2025, we announced an FID on the HI gas project under OML 144, following the conclusion of a gas supply agreement with Nigeria LNG Ltd (NLNG).",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

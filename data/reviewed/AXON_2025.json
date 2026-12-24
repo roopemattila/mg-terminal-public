@@ -1,0 +1,55 @@
+{
+  "ticker": "AXON",
+  "filing_id": "0001628280-26-011360",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Motorola Solutions",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competition includes 10-8 Video Systems, 365Labs, Applied Concepts, Axis Communications, Coreforce, Digital Ally, Duress, Genetec, Getac, HALOS Body Cameras, Hikvision, Hytera, Insight LPR, IONODES, i-PRO, Kustom Signals, LensLock, Motorola Solutions, Tait Communications, Oracle, PatrolEyes, Pinnacle Response, Pro-Vision, Recoda, Reveal Media, Safe Fleet, Versaterm, Wireless CCTV, Wolfcom Enterprises, Wrap Technologies and Zepcam.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hexagon AB",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competition in this space includes CentralSquare Technologies (Vertex NG911 Call Handling), Hexagon AB (call-handling capabilities within its public safety platforms such as I/CAD and OnCall)",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Byrna Technologies, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Leading competitors in the less-than-lethal space include Byrna Technologies, Inc., Mace, PepperBall, SABRE, Salt Supply Co.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Flock Safety",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our competition in this area includes Flock Safety, Genetec (AutoVu), Jenoptik, Motorola Solutions (including its Vigilant and fixed LPR solutions), Neology (including its PIPS Technology business), NDI Recognition Systems, PlateSmart Technologies, and Rekor Systems.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Fusus, LLC",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On January 31, 2024, we acquired the remaining 79.7% equity interests in Fusus, LLC",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Carbyne Ltd.",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "In February 2026, we acquired Carbyne Ltd.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

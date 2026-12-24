@@ -1,0 +1,22 @@
+{
+  "ticker": "NCLH",
+  "filing_id": "0001104659-26-022067",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Carnival", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our primary competition includes operators such as Carnival and Royal Caribbean, as well as other cruise lines such as MSC Cruises, Viking Ocean Cruises and Virgin Voyages.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Royal Caribbean", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our primary competition includes operators such as Carnival and Royal Caribbean, as well as other cruise lines such as MSC Cruises, Viking Ocean Cruises and Virgin Voyages.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "MSC Cruises", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our primary competition includes operators such as Carnival and Royal Caribbean, as well as other cruise lines such as MSC Cruises, Viking Ocean Cruises and Virgin Voyages.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Viking Ocean Cruises", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our primary competition includes operators such as Carnival and Royal Caribbean, as well as other cruise lines such as MSC Cruises, Viking Ocean Cruises and Virgin Voyages.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Virgin Voyages", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "Our primary competition includes operators such as Carnival and Royal Caribbean, as well as other cruise lines such as MSC Cruises, Viking Ocean Cruises and Virgin Voyages.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

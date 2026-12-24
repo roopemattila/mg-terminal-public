@@ -1,0 +1,55 @@
+{
+ "ticker": "IFF",
+ "filing_id": "0000051253-26-000006",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Givaudan",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Novonesis",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "DSM-Firmenich",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Symrise",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Kerry",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ADM",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our main competitors consist of (1) other large global companies, such as Givaudan, Novonesis, DSM-Firmenich, Symrise, Kerry, and ADM, (2) mid-sized companies, (3) numerous regional and local manufacturers and (4) consumer product companies who may develop their own competing products.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

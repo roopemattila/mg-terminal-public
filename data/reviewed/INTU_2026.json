@@ -1,0 +1,39 @@
+{
+ "ticker": "INTU",
+ "filing_id": "0000896878-26-000037",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "We use public cloud providers, such as Amazon Web Services and Google Cloud Platform, for most of our systems, networks, and databases used to operate these online offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Google Cloud Platform",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "We use public cloud providers, such as Amazon Web Services and Google Cloud Platform, for most of our systems, networks, and databases used to operate these online offerings.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Apple",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We increasingly utilize third-party platforms, such as Apple's App Store, Google's Play Store, AI platforms and other digital channels, for the discovery and distribution of certain of our offerings",
+   "confidence": 0.6,
+   "share_pct": null
+  },
+  {
+   "target": "Google",
+   "relation_type": "supplier",
+   "section": "item1a_risk_factors",
+   "evidence_text": "We increasingly utilize third-party platforms, such as Apple's App Store, Google's Play Store, AI platforms and other digital channels, for the discovery and distribution of certain of our offerings",
+   "confidence": 0.6,
+   "share_pct": null
+  }
+ ]
+}

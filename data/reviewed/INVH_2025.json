@@ -1,0 +1,15 @@
+{
+ "ticker": "INVH",
+ "filing_id": "0001687229-26-000016",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "ResiBuilt Homes, LLC",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "On January 14, 2026, we acquired ResiBuilt Homes, LLC (“ResiBuilt”), a leading fee homebuilder specializing in single-family rental communities with expertise in land development and construction general contracting across high-growth Southeast markets.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

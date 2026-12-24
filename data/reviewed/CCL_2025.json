@@ -1,0 +1,31 @@
+{
+  "ticker": "CCL",
+  "filing_id": "0000815097-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Fincantieri",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our ship construction contracts are with Fincantieri in Italy and Meyer Werft in Germany.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Meyer Werft",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "Our ship construction contracts are with Fincantieri in Italy and Meyer Werft in Germany.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Floating Docks S. de RL.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "At November 30, 2025 and 2024, we had a 33% and 50% noncontrolling interest in Floating Docks S. de RL.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

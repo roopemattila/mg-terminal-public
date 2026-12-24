@@ -1,0 +1,15 @@
+{
+  "ticker": "L",
+  "filing_id": "0000060086-26-000008",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Altium Packaging LLC",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "The Company also has interests in Altium Packaging LLC (“Altium Packaging”), which is engaged in the manufacture of rigid packaging solutions.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

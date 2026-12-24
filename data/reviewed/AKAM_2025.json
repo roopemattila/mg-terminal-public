@@ -1,0 +1,303 @@
+{
+ "ticker": "AKAM",
+ "filing_id": "0001086222-26-000022",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "StorageOS, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "In March 2023, the Company acquired all the outstanding equity interests of StorageOS, Inc. (\"StorageOS\"), also known as Ondat",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Neosec, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "In May 2023, Akamai acquired Neosec, Inc. (\"Neosec\")",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "adidas",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Adobe",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Aflac",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Airbnb",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Asus",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Autodesk",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Bank of Montreal",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Carnival Corporation",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Comcast",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Commerzbank",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Daiwa Institute of Research",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "eBay",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Electronic Arts",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Epic Games",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Fidelity Investments",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Honda",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Japan Airlines",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Liberty Mutual",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Maersk Transportation & Logistics",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Marriott",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "NBCUniversal",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Panasonic",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Panera Bread",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Paramount Global",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Philips",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Rabobank",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Riot Games",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Sony Interactive Entertainment",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "RTL",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Spotify",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Telefonica",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Toshiba",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "Ubisoft",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "WarnerMedia",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  },
+  {
+   "target": "The Washington Post",
+   "relation_type": "customer",
+   "section": "item1_business",
+   "evidence_text": "Our customers include many of the world's leading corporations, such as adidas, Adobe, Aflac, Airbnb, Asus, Autodesk, Bank of Montreal, Carnival Corporation, Comcast, Commerzbank, Daiwa Institute of Research, eBay, Electronic Arts, Epic Games, Fidelity Investments, Honda, Japan Airlines, Liberty Mutual, Maersk Transportation & Logistics, Marriott, NBCUniversal, Panasonic, Panera Bread, Paramount Global, Philips, Rabobank, Riot Games, Sony Interactive Entertainment, RTL, Spotify, Telefonica, Toshiba, Ubisoft, WarnerMedia and The Washington Post.",
+   "confidence": 0.7,
+   "share_pct": null
+  }
+ ]
+}

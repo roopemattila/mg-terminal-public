@@ -1,0 +1,159 @@
+{
+  "ticker": "ORCL",
+  "filing_id": "0001193125-26-277521",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "OCI's multicloud services work with a number of our competitors' products, including Microsoft Azure, Amazon Web Services and Google Cloud.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle Financial Services Software Limited",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As the majority shareholder of Oracle Financial Services Software Limited, a publicly traded company in India, and Oracle Corporation Japan, a publicly traded company in Japan, we face several additional risks, including being subject to local securities regulations and being unable to exert full control that we would otherwise have if these entities were wholly-owned subsidiaries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle Corporation Japan",
+      "relation_type": "subsidiary",
+      "section": "item1a_risk_factors",
+      "evidence_text": "As the majority shareholder of Oracle Financial Services Software Limited, a publicly traded company in India, and Oracle Corporation Japan, a publicly traded company in Japan, we face several additional risks, including being subject to local securities regulations and being unable to exert full control that we would otherwise have if these entities were wholly-owned subsidiaries.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Adobe Systems Incorporated",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Intel Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "International Business Machines Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SAP SE",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Workday, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco Systems, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc., Cisco Systems, Inc., Intel Corporation, International Business Machines Corporation, Microsoft Corporation, Salesforce, Inc. and SAP SE, as well as other companies like Hewlett-Packard Enterprise and Workday, Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Allscripts Healthcare Solutions, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Arcadia Solutions",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "athenahealth, Inc.",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Epic Systems Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "InterSystems Corporation",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "For example, following our acquisition of Cerner Corporation, we also face competition from large healthcare IT providers such as Allscripts Healthcare Solutions, Inc., Arcadia Solutions, athenahealth, Inc., Epic Systems Corporation and InterSystems Corporation, among others.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "TikTok USDS Joint Venture LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "The substantial majority of the non-marketable investments we held as of May 31, 2026 were with TikTok USDS Joint Venture LLC, an equity method investee in which we have an ownership interest of 15%.",
+      "confidence": 0.85,
+      "share_pct": null
+    }
+  ]
+}

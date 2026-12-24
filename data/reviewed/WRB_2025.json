@@ -1,0 +1,4 @@
+{"ticker":"WRB","filing_id":"0000011544-26-000005","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Mitsui Sumitomo Insurance Co., Ltd.","relation_type":"owner","section":"item8_financial_statements","evidence_text":"As of December 31, 2025, Mitsui Sumitomo Insurance Co., Ltd. (“MSI”) owned 13.4% of the Company's outstanding common stock excluding shares held in a deferred compensation grantor trust.","confidence":0.95,"share_pct":null},
+{"target":"Lifson Re","relation_type":"supplier","section":"item8_financial_statements","evidence_text":"Lifson Re, a Bermuda reinsurance company, participated on a fully collateralized basis in a majority of the Company's reinsurance placements, with a 30% share of the amounts placed commencing on July 1, 2022, which was increased to 32.5% effective January 1, 2025.","confidence":0.6,"share_pct":null}
+]}

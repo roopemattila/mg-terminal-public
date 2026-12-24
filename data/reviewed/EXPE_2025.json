@@ -1,0 +1,79 @@
+{
+ "ticker": "EXPE",
+ "filing_id": "0001324424-26-000008",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Amadeus",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "We use Amadeus and Sabre as our GDS segment providers in order to ensure the widest possible supply of content for our travelers",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sabre",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "We use Amadeus and Sabre as our GDS segment providers in order to ensure the widest possible supply of content for our travelers",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Amazon Web Services",
+   "relation_type": "supplier",
+   "section": "item1_business",
+   "evidence_text": "In addition, as a result of our migration of key portions of our platform functionality to Amazon Web Services (“AWS”), we now depend on the availability of AWS's services",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Google",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "For example, Google has used its search market position to promote its own travel services, potentially disintermediating our platform",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Booking.com",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "OTAs such as Booking.com, alternative accommodation providers such as Airbnb, and travel metasearch services;",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Airbnb",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "OTAs such as Booking.com, alternative accommodation providers such as Airbnb, and travel metasearch services;",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Kayak.com",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitive entrants such as “metasearch” companies, including Kayak.com (owned by Booking Holdings), trivago (in which Expedia Group owns a majority interest) as well as TripAdvisor, introduced differentiated features",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "trivago",
+   "relation_type": "subsidiary",
+   "section": "item1_business",
+   "evidence_text": "Competitive entrants such as “metasearch” companies, including Kayak.com (owned by Booking Holdings), trivago (in which Expedia Group owns a majority interest) as well as TripAdvisor, introduced differentiated features",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Global Business Travel Group, Inc.",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "As of December 31, 2025, our equity investment represents our investment in Global Business Travel Group, Inc., a publicly traded company for which we have an approximately 14% ownership interest",
+   "confidence": 0.95,
+   "share_pct": null
+  }
+ ]
+}

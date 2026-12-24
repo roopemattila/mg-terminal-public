@@ -1,0 +1,15 @@
+{
+  "ticker": "VLTO",
+  "filing_id": "0001967680-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "In-Situ, Inc.",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "On January 22, 2026, the Company completed the acquisition of In-Situ, Inc. (“In-Situ”), for a cash purchase price of approximately $427 million, net of cash acquired.",
+      "confidence": 0.75,
+      "share_pct": null
+    }
+  ]
+}

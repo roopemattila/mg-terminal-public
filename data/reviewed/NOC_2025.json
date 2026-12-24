@@ -1,0 +1,47 @@
+{
+  "ticker": "NOC",
+  "filing_id": "0001133421-26-000003",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "The Boeing Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with many companies in the defense, intelligence and federal civil markets, including The Boeing Company, General Dynamics Corporation, L3Harris Technologies, Inc., Lockheed Martin Corporation, and RTX Corporation, as well as, increasingly, new entrants and startups.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "General Dynamics Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with many companies in the defense, intelligence and federal civil markets, including The Boeing Company, General Dynamics Corporation, L3Harris Technologies, Inc., Lockheed Martin Corporation, and RTX Corporation, as well as, increasingly, new entrants and startups.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "L3Harris Technologies, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with many companies in the defense, intelligence and federal civil markets, including The Boeing Company, General Dynamics Corporation, L3Harris Technologies, Inc., Lockheed Martin Corporation, and RTX Corporation, as well as, increasingly, new entrants and startups.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lockheed Martin Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with many companies in the defense, intelligence and federal civil markets, including The Boeing Company, General Dynamics Corporation, L3Harris Technologies, Inc., Lockheed Martin Corporation, and RTX Corporation, as well as, increasingly, new entrants and startups.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "RTX Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete with many companies in the defense, intelligence and federal civil markets, including The Boeing Company, General Dynamics Corporation, L3Harris Technologies, Inc., Lockheed Martin Corporation, and RTX Corporation, as well as, increasingly, new entrants and startups.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

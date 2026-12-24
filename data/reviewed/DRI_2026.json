@@ -1,0 +1,15 @@
+{
+  "ticker": "DRI",
+  "filing_id": "0000940944-26-000025",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Uber Technologies",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "we entered into an exclusive multi-year delivery arrangement with Uber Technologies, Inc. (“Uber”). The agreement enables our guests to order delivery via Darden restaurant channels, with delivery handled by Uber.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

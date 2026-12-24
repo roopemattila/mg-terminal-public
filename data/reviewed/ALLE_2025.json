@@ -1,0 +1,5 @@
+{"ticker":"ALLE","filing_id":"0001579241-26-000007","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Assa Abloy AB","relation_type":"competitor","section":"item1_business","evidence_text":"We believe our principal global competitors are Assa Abloy AB and dormakaba Group.","confidence":0.95,"share_pct":null},
+{"target":"dormakaba Group","relation_type":"competitor","section":"item1_business","evidence_text":"We believe our principal global competitors are Assa Abloy AB and dormakaba Group.","confidence":0.95,"share_pct":null},
+{"target":"Fortune Brands Innovations, Inc.","relation_type":"competitor","section":"item1_business","evidence_text":"We also face competition in various markets and product categories throughout the world, including Fortune Brands Innovations, Inc. in the North American residential market and from private label brands.","confidence":0.9,"share_pct":null}
+]}

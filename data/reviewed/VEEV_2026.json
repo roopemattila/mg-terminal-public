@@ -1,0 +1,95 @@
+{
+  "ticker": "VEEV",
+  "filing_id": "0001393052-26-000014",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "IQVIA Holdings, Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our Veeva Data Cloud products, as well as Veeva Crossix, compete with IQVIA Holdings, Inc., Ipsos Group S.A., Definitive Health Corp., and smaller data and data analytics providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Ipsos Group S.A.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our Veeva Data Cloud products, as well as Veeva Crossix, compete with IQVIA Holdings, Inc., Ipsos Group S.A., Definitive Health Corp., and smaller data and data analytics providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Definitive Health Corp.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our Veeva Data Cloud products, as well as Veeva Crossix, compete with IQVIA Holdings, Inc., Ipsos Group S.A., Definitive Health Corp., and smaller data and data analytics providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Our CRM solutions primarily compete with Salesforce, which has developed a life sciences industry-specific CRM application.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Salesforce",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Veeva CRM and some of its related applications are built on a platform provided by Salesforce, Inc. and will be supported until December 31, 2029.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "For our Veeva Vault applications, including Vault CRM, and certain other Veeva Commercial Cloud applications, we utilize Amazon Web Services.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our Commercial Cloud, Development Cloud, and Quality Cloud application suites also compete to replace client server-based legacy solutions offered by companies such as Oracle, Microsoft Corporation, and other smaller application providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our Commercial Cloud, Development Cloud, and Quality Cloud application suites also compete to replace client server-based legacy solutions offered by companies such as Oracle, Microsoft Corporation, and other smaller application providers.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "OpenText",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In this segment of our business, we compete with solutions such as those offered by OpenText, Microsoft, Honeywell, EtQ Management Consultants, LLC, Oracle, and Box",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Dassault Systèmes",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IQVIA, Dassault Systèmes, OpenText Corporation, Oracle Corporation, Honeywell International Inc., and other smaller application providers offer applications that compete with certain of our Veeva Development Cloud",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Honeywell International Inc.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "IQVIA, Dassault Systèmes, OpenText Corporation, Oracle Corporation, Honeywell International Inc., and other smaller application providers offer applications that compete with certain of our Veeva Development Cloud",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

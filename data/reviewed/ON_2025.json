@@ -1,0 +1,111 @@
+{
+ "ticker": "ON",
+ "filing_id": "0001097864-26-000006",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "Infineon Technologies AG",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "PSG's primary competitors include: Infineon Technologies AG (\"Infineon\"), STMicroelectronics N.V. (\"STMicroelectronics\"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "STMicroelectronics N.V.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "PSG's primary competitors include: Infineon Technologies AG (\"Infineon\"), STMicroelectronics N.V. (\"STMicroelectronics\"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Wolfspeed Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "PSG's primary competitors include: Infineon Technologies AG (\"Infineon\"), STMicroelectronics N.V. (\"STMicroelectronics\"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "ROHM Semiconductor",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "PSG's primary competitors include: Infineon Technologies AG (\"Infineon\"), STMicroelectronics N.V. (\"STMicroelectronics\"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Nexperia BV.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "PSG's primary competitors include: Infineon Technologies AG (\"Infineon\"), STMicroelectronics N.V. (\"STMicroelectronics\"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Texas Instruments Incorporated",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Analog Devices, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Renesas Electronics Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "NXP Semiconductors N.V.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Monolithic Power Systems Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Sony Semiconductor Manufacturing Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of ISG's products and solutions include: Sony Semiconductor Manufacturing Corporation, Samsung Electronics Co., Ltd., and Omnivision Technologies Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Samsung Electronics Co., Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of ISG's products and solutions include: Sony Semiconductor Manufacturing Corporation, Samsung Electronics Co., Ltd., and Omnivision Technologies Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Omnivision Technologies Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Competitors for certain of ISG's products and solutions include: Sony Semiconductor Manufacturing Corporation, Samsung Electronics Co., Ltd., and Omnivision Technologies Inc.",
+   "confidence": 0.9,
+   "share_pct": null
+  }
+ ]
+}

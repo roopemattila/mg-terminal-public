@@ -1,0 +1,15 @@
+{
+  "ticker": "GM",
+  "filing_id": "0001467858-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Lithium Americas",
+      "relation_type": "investment",
+      "section": "item7_mdna",
+      "evidence_text": "$(0.3) billion investment in Lithium Americas in the years ended December 31, 2024 and 2023",
+      "confidence": 0.6,
+      "share_pct": null
+    }
+  ]
+}

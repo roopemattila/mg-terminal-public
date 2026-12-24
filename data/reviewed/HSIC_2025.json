@@ -1,0 +1,16 @@
+{
+  "ticker": "HSIC",
+  "filing_id": "0001000228-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "McKesson Corporation", "relation_type": "competitor", "section": "item1_business", "evidence_text": "are McKesson Corporation and Medline Industries, Inc., which are national distributors.", "confidence": 0.9, "share_pct": null},
+    {"target": "Medline Industries, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "are McKesson Corporation and Medline Industries, Inc., which are national distributors.", "confidence": 0.9, "share_pct": null},
+    {"target": "Patterson Companies, Inc.", "relation_type": "competitor", "section": "item1_business", "evidence_text": "our primary competitors in the U.S. are the Patterson Dental division of Patterson Companies, Inc. and Benco Dental Supply Company.", "confidence": 0.9, "share_pct": null},
+    {"target": "Benco Dental Supply Company", "relation_type": "competitor", "section": "item1_business", "evidence_text": "our primary competitors in the U.S. are the Patterson Dental division of Patterson Companies, Inc. and Benco Dental Supply Company.", "confidence": 0.9, "share_pct": null},
+    {"target": "Dentsply Sirona", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Within Global Specialty Products, our primary global competitors include Straumann, Envista, Zimvie, and Dentsply Sirona for dental implants.", "confidence": 0.9, "share_pct": null},
+    {"target": "Straumann", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Within Global Specialty Products, our primary global competitors include Straumann, Envista, Zimvie, and Dentsply Sirona for dental implants.", "confidence": 0.9, "share_pct": null},
+    {"target": "Envista", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Within Global Specialty Products, our primary global competitors include Straumann, Envista, Zimvie, and Dentsply Sirona for dental implants.", "confidence": 0.9, "share_pct": null},
+    {"target": "Zimvie", "relation_type": "competitor", "section": "item1_business", "evidence_text": "Within Global Specialty Products, our primary global competitors include Straumann, Envista, Zimvie, and Dentsply Sirona for dental implants.", "confidence": 0.9, "share_pct": null},
+    {"target": "KKR", "relation_type": "owner", "section": "item8_financial_statements", "evidence_text": "On January 29, 2025, Henry Schein, Inc. announced a strategic investment by funds affiliated with KKR, a leading global investment firm, and entered into a Strategic Partnership Agreement with KKR", "confidence": 0.85, "share_pct": null}
+  ]
+}

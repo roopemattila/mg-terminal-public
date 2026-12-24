@@ -1,0 +1,39 @@
+{
+  "ticker": "ERIC",
+  "filing_id": "0001193125-26-104149",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Vonage",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "in connection with Ericsson's acquisition of Vonage Holdings Corp.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Red Bee Media Holding AB",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "Red Bee Media Holding AB | | 559113-9729 | | Sweden | | | 100",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Leone Media Inc.",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Leone Media Inc. | | | | United States | | | 46 | | | | 134",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "Ericsson Nikola Tesla",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Ericsson Nikola Tesla d.d. | | | | Croatia | | | 49",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

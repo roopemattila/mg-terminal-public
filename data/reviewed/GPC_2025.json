@@ -1,0 +1,95 @@
+{
+  "ticker": "GPC",
+  "filing_id": "0000040987-26-000003",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Motor Parts & Equipment Corporation",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "The businesses acquired included two of the largest independent owners of NAPA Auto Parts Stores in the U.S., Motor Parts & Equipment Corporation (\"MPEC\") in April 2024 and Walker Automotive Group in July 2024.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Walker Automotive Group",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "The businesses acquired included two of the largest independent owners of NAPA Auto Parts Stores in the U.S., Motor Parts & Equipment Corporation (\"MPEC\") in April 2024 and Walker Automotive Group in July 2024.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Benson Auto Parts",
+      "relation_type": "subsidiary",
+      "section": "item7_mdna",
+      "evidence_text": "In addition, we made a strategic acquisition of Benson Auto Parts, expanding our store footprint in our key Canadian markets and providing a diversified product offering to better serve our customers in Ontario and Quebec.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "AutoZone",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors in North America include AutoZone, Inc., O'Reilly Auto Parts, Inc., Advance Auto Parts, Inc., and LKQ Corporation, among others.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "O'Reilly Auto Parts",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors in North America include AutoZone, Inc., O'Reilly Auto Parts, Inc., Advance Auto Parts, Inc., and LKQ Corporation, among others.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Advance Auto Parts",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors in North America include AutoZone, Inc., O'Reilly Auto Parts, Inc., Advance Auto Parts, Inc., and LKQ Corporation, among others.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "LKQ Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Key competitors in North America include AutoZone, Inc., O'Reilly Auto Parts, Inc., Advance Auto Parts, Inc., and LKQ Corporation, among others.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Bapcor",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Internationally, competitors include LKQ Corporation, which has a strong presence in Europe, and Bapcor in Australasia, among many others.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Applied Industrial Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In industrial distribution, our main competitor is Applied Industrial Technologies, Inc., but we also compete against Fastenal Company, and W.W. Grainger, Inc, among many other smaller, regional competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Fastenal Company",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In industrial distribution, our main competitor is Applied Industrial Technologies, Inc., but we also compete against Fastenal Company, and W.W. Grainger, Inc, among many other smaller, regional competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "W.W. Grainger",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In industrial distribution, our main competitor is Applied Industrial Technologies, Inc., but we also compete against Fastenal Company, and W.W. Grainger, Inc, among many other smaller, regional competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

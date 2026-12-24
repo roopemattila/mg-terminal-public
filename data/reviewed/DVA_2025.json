@@ -1,0 +1,31 @@
+{
+  "ticker": "DVA",
+  "filing_id": "0000927066-26-000012",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Fresenius Medical Care",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Some competitors, including our largest competitor, Fresenius Medical Care, also manufacture their own supplies and equipment, in addition to owning and operating outpatient dialysis centers worldwide, which may, among other things, provide cost advantages to such competitors.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Mozarc Medical Holding LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "The Company holds a 50% voting equity interest in Mozarc Medical Holding LLC (Mozarc), an independent kidney care-focused medical device company. Medtronic, Inc. holds the other 50% voting equity interest.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Berkshire Hathaway",
+      "relation_type": "owner",
+      "section": "document",
+      "evidence_text": "Under the share repurchase agreement, at any time Berkshire beneficially owns at least 45.0% of the issued and outstanding common stock of the Company in the aggregate, the Company will repurchase from Berkshire, and Berkshire will sell to the Company, on a quarterly basis, a number of shares of common stock sufficient to return Berkshire's aggregate beneficial ownership to 45.0% of the Company's issued and outstanding common stock.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

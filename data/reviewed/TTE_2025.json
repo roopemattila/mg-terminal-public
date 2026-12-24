@@ -1,0 +1,47 @@
+{
+  "ticker": "TTE",
+  "filing_id": "0001104659-26-035876",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Adani Green Energy Limited",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "In January 2021 TotalEnergies acquired a minority interest in the listed company Adani Green Energy Limited of which it owns 17.25% as of December 31, 2025",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Yamal LNG",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Yamal LNG is a Russian company jointly owned by Novatek, TotalEnergies EP Yamal (20.02%), YAYM Limited, and China National Oil and Gas Exploration Development Company (CNODC), a subsidiary of CNPC, as of December 31, 2025.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Novatek",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Novatek is a Russian company listed on the Moscow stock exchange in which TotalEnergies held an interest of 19.4% as of December 31, 2025.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Arctic LNG 2",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Arctic LNG 2 is a Russian company jointly owned by Novatek, TotalEnergies EP Salmanov (10%), CNODC Dawn Light Limited, CEPR Limited and Japan Arctic LNG, as of December 31, 2025.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Adani Total Gas Limited",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Adani Total Gas Limited (ATGL)",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

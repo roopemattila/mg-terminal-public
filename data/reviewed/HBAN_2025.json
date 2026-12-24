@@ -1,0 +1,13 @@
+{
+  "ticker": "HBAN",
+  "filing_id": "0000049196-26-000015",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Veritex", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "Average assets were impacted by the $12.0 billion of total assets acquired in connection with the Veritex transaction effective October 20, 2025.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Cadence Bank", "relation_type": "subsidiary", "section": "item8_financial_statements",
+     "evidence_text": "Effective February 1, 2026, Huntington completed its previously announced acquisition of Cadence Bank",
+     "confidence": 0.9, "share_pct": null}
+  ]
+}

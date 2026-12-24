@@ -1,0 +1,71 @@
+{
+  "ticker": "VTR",
+  "filing_id": "0000740260-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Brookdale Senior Living, Inc.",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "The properties we lease to Brookdale Senior Living, Inc. (together with its subsidiaries, “Brookdale”), Ardent and Kindred Healthcare, LLC (together with its subsidiaries, “Kindred”) accounted for a significant portion of our NNN segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": 2.6
+    },
+    {
+      "target": "Ardent",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "The properties we lease to Brookdale Senior Living, Inc. (together with its subsidiaries, “Brookdale”), Ardent and Kindred Healthcare, LLC (together with its subsidiaries, “Kindred”) accounted for a significant portion of our NNN segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": 2.6
+    },
+    {
+      "target": "Kindred Healthcare, LLC",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "The properties we lease to Brookdale Senior Living, Inc. (together with its subsidiaries, “Brookdale”), Ardent and Kindred Healthcare, LLC (together with its subsidiaries, “Kindred”) accounted for a significant portion of our NNN segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.9,
+      "share_pct": 2.4
+    },
+    {
+      "target": "Ardent",
+      "relation_type": "investment",
+      "section": "customer_concentration",
+      "evidence_text": "As of December 31, 2025, we held an approximately 6.6% ownership interest in Ardent.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Atria",
+      "relation_type": "investment",
+      "section": "item1_business",
+      "evidence_text": "As of December 31, 2025, we held a 34% ownership interest in Atria, which entitles us to customary minority rights and protections, as well as the right to appoint two members to the Atria Board of Directors.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Atria",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The properties in our SHOP segment managed by Atria, Sunrise Senior Living, LLC (together with its subsidiaries, “Sunrise”) and Le Groupe Maurice (together with its subsidiaries, “Le Groupe Maurice”) accounted for a significant portion of our SHOP segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Sunrise Senior Living, LLC",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The properties in our SHOP segment managed by Atria, Sunrise Senior Living, LLC (together with its subsidiaries, “Sunrise”) and Le Groupe Maurice (together with its subsidiaries, “Le Groupe Maurice”) accounted for a significant portion of our SHOP segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Le Groupe Maurice",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "The properties in our SHOP segment managed by Atria, Sunrise Senior Living, LLC (together with its subsidiaries, “Sunrise”) and Le Groupe Maurice (together with its subsidiaries, “Le Groupe Maurice”) accounted for a significant portion of our SHOP segment revenues and NOI for the year ended December 31, 2025.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

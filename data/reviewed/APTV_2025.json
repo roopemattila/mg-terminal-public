@@ -1,0 +1,175 @@
+{
+ "ticker": "APTV",
+ "filing_id": "0001521332-26-000009",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "General Motors",
+   "relation_type": "customer",
+   "section": "item7_mdna",
+   "evidence_text": "subsequently went on strike against General Motors (“GM”), Ford Motor Company (“Ford”) and Stellantis N.V. (“Stellantis”) in the United States",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Ford",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "As GM, Ford and Stellantis are among our largest customers, these labor strikes adversely impacted our financial condition, operating results 19 Table of Contents and cash flows for the year ended December 31, 2023.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Stellantis",
+   "relation_type": "customer",
+   "section": "customer_concentration",
+   "evidence_text": "As GM, Ford and Stellantis are among our largest customers, these labor strikes adversely impacted our financial condition, operating results 19 Table of Contents and cash flows for the year ended December 31, 2023.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Motional",
+   "relation_type": "investment",
+   "section": "item1_business",
+   "evidence_text": "In May 2025, Hyundai provided additional funding to Motional, further reducing Aptiv's common equity interest in Motional from 15% as of March 31, 2025 to approximately 13% as of December 31, 2025.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "StradVision",
+   "relation_type": "investment",
+   "section": "item7_mdna",
+   "evidence_text": "Following the Conversion, Aptiv began accounting for its investment in StradVision under the equity method.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Bosch Group",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Aumovio Se",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Denso Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Gentex Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Harman International",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Mobileye",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Nutanix",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Red Hat",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Valeo",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Amphenol Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Molex, LLC",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "TE Connectivity plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Furukawa Electric Co., Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Lear Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Sumitomo Electric Industries, Ltd.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Yazaki Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our key competitors in each of our operating segments include but are not limited to: | | | | | | Segment | Competitors | Advanced Safety and User Experience | • Bosch Group | • Aumovio Se | • Denso Corporation | • Gentex Corporation | • Harman International (a subsidiary of Samsung Electronics) | | | | • Mobileye | • Nutanix | | • Red Hat | • Valeo | | | | | Engineered Components Group | • Amphenol Corporation | • Molex, LLC (a subsidiary of Koch, Inc.) | • TE Connectivity plc | | | Electrical Distribution Systems | • Furukawa Electric Co., Ltd. | • Lear Corporation | • Sumitomo Electric Industries, Ltd. | • Yazaki Corporation",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

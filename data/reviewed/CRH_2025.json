@@ -1,0 +1,13 @@
+{
+  "ticker": "CRH",
+  "filing_id": "0001628280-26-009043",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Yatai Building Materials", "relation_type": "investment", "section": "item7_mdna",
+     "evidence_text": "In 2025, income of $26 million was recorded in equity method investments, reflecting contributions from the Company's investments in North America and Australia, compared with a loss of $108 million in 2024 as a result of an impairment of Yatai Building Materials in China.",
+     "confidence": 0.8, "share_pct": null},
+    {"target": "VODA.ai", "relation_type": "investment", "section": "item1_business",
+     "evidence_text": "Our strategic investment in VODA.ai expands our capabilities in water asset management with Artificial Intelligence (AI)-driven technology.",
+     "confidence": 0.8, "share_pct": null}
+  ]
+}

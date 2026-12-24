@@ -1,0 +1,303 @@
+{
+  "ticker": "GRMN",
+  "filing_id": "0001193125-26-056028",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Apple",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Huawei",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Xiaomi",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Polar",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Oura",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Whoop",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Suunto",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Coros",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Wahoo Fitness",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Zepp Health",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SRAM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for fitness products are Apple, Bryton, Coros, Elite, Google, Huawei, Oura, Polar, Samsung, SRAM, Suunto, Wahoo Fitness, Whoop, Xiaomi, Zepp Health, and Zwift.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Casio",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TAG Heuer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Tissot",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "TomTom",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Vista Outdoor",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Globalstar",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "principal competitors for outdoor products are Apple, Casio, Coros, Dogtra, Globalstar, Infinition, Rand McNally, Samsung, Shearwater Research, SportDOG, Suunto, TAG Heuer, Tissot, TomTom, Trackman, Uneekor, Vista Outdoor, and Zoleo.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Aspen Avionics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Avidyne",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dynon Avionics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Honeywell Aerospace & Defense",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Collins Aerospace",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Safran",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Thales",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin considers its principal aviation competitors to be Aspen Avionics, Avidyne, Dynon Avionics, Jeppesen ForeFlight, Genesys Aerosystems, Honeywell Aerospace & Defense, Innovative Aerosystems, Collins Aerospace (RTX), Safran, Thales, and Universal Avionics Systems Corporation.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Furuno",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For marine products, Garmin believes that its principal competitors are Furuno, Johnson Outdoors, Navico",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Johnson Outdoors",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For marine products, Garmin believes that its principal competitors are Furuno, Johnson Outdoors, Navico",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Navico",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "For marine products, Garmin believes that its principal competitors are Furuno, Johnson Outdoors, Navico",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Raymarine",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "(Brunswick), and Raymarine (Teledyne).",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Alpine Electronics",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Aptiv",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bosch",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Continental",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Harman",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Panasonic",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Visteon",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Garmin believes that its principal competitors for auto OEM products are Alpine Electronics, Aptiv, Bosch, Continental, Harman (Samsung), LG, Panasonic, and Visteon.",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

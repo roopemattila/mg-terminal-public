@@ -1,0 +1,31 @@
+{
+ "ticker": "MSCI",
+ "filing_id": "0001408198-26-000011",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "BlackRock, Inc.",
+   "relation_type": "customer",
+   "section": "item8_financial_statements",
+   "evidence_text": "For the years ended December 31, 2025, 2024 and 2023, BlackRock, Inc. accounted for 10.8%, 10.2%, and 9.8% of the Company's consolidated operating revenues, respectively.",
+   "confidence": 0.95,
+   "share_pct": 10.8
+  },
+  {
+   "target": "Fabric RQ, Inc.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "MSCI completed the acquisition of Fabric RQ, Inc. (“Fabric”), a wealth technology platform specializing in portfolio design, customization and analytics for wealth managers and advisors. Fabric is a part of the Analytics operating segment. The aggregate purchase price for Fabric was $16.1 million and resulted in the recognition of $5.9 million of goodwill.",
+   "confidence": 0.8,
+   "share_pct": null
+  },
+  {
+   "target": "Foxberry Ltd.",
+   "relation_type": "subsidiary",
+   "section": "item8_financial_statements",
+   "evidence_text": "MSCI completed the acquisition of Foxberry Ltd. (“Foxberry”), a front-office index technology platform. Foxberry is a part of the Index operating segment. The aggregate purchase price for Foxberry was $42.6 million and resulted in the recognition of $23.9 million of goodwill.",
+   "confidence": 0.8,
+   "share_pct": null
+  }
+ ]
+}

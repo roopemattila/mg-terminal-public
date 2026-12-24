@@ -1,0 +1,103 @@
+{
+  "ticker": "MSI",
+  "filing_id": "0000068505-26-000010",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Airbus",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Doodle Labs",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Hytera",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "iCOM",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "JVCKenwood Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "L3Harris Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Persistent Systems",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Samsung",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Sepura",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Tait",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TrellisWare Technologies",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Zebra",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Airbus, BK Technologies, DTC, Doodle Labs, Hytera, iCOM, JVCKenwood Corporation, L3Harris Technologies, Persistent Systems, RCA, Samsung, Sepura, Tait, TrellisWare Technologies, Zebra",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

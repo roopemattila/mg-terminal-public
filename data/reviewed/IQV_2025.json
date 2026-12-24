@@ -1,0 +1,79 @@
+{
+ "ticker": "IQV",
+ "filing_id": "0001628280-26-008322",
+ "reviewer": "Claude Haiku (luettu)",
+ "relationships": [
+  {
+   "target": "ICON plc",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Some of our larger competitors include ICON plc, Parexel International Corporation, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), and Syneos Health, among others.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Parexel International Corporation",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Some of our larger competitors include ICON plc, Parexel International Corporation, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), and Syneos Health, among others.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Pharmaceutical Product Development, Inc.",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Some of our larger competitors include ICON plc, Parexel International Corporation, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), and Syneos Health, among others.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Syneos Health",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Some of our larger competitors include ICON plc, Parexel International Corporation, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), and Syneos Health, among others.",
+   "confidence": 0.9,
+   "share_pct": null
+  },
+  {
+   "target": "Accenture",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our offerings compete with various firms, including Accenture, Aetion (a Datavant company), Panalgo (a Norstella company), Cognizant Technology Solutions, Deloitte, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), Relx, IBM, Infosys, Oracle Health, McKinsey, NielsenIQ, Optum Insight (part of UnitedHealth Group), Parexel International Corporation, Press Ganey, RTI Health Solutions, ICON plc, Definitive Healthcare, Cegedim, Tempus, Merative, CompuGroup Medical, Medidata (Part of Dassault Systèmes), Clarivate, Veeva, and ZS Associates.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Cognizant Technology Solutions",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our offerings compete with various firms, including Accenture, Aetion (a Datavant company), Panalgo (a Norstella company), Cognizant Technology Solutions, Deloitte, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), Relx, IBM, Infosys, Oracle Health, McKinsey, NielsenIQ, Optum Insight (part of UnitedHealth Group), Parexel International Corporation, Press Ganey, RTI Health Solutions, ICON plc, Definitive Healthcare, Cegedim, Tempus, Merative, CompuGroup Medical, Medidata (Part of Dassault Systèmes), Clarivate, Veeva, and ZS Associates.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Deloitte",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our offerings compete with various firms, including Accenture, Aetion (a Datavant company), Panalgo (a Norstella company), Cognizant Technology Solutions, Deloitte, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), Relx, IBM, Infosys, Oracle Health, McKinsey, NielsenIQ, Optum Insight (part of UnitedHealth Group), Parexel International Corporation, Press Ganey, RTI Health Solutions, ICON plc, Definitive Healthcare, Cegedim, Tempus, Merative, CompuGroup Medical, Medidata (Part of Dassault Systèmes), Clarivate, Veeva, and ZS Associates.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Veeva",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our offerings compete with various firms, including Accenture, Aetion (a Datavant company), Panalgo (a Norstella company), Cognizant Technology Solutions, Deloitte, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), Relx, IBM, Infosys, Oracle Health, McKinsey, NielsenIQ, Optum Insight (part of UnitedHealth Group), Parexel International Corporation, Press Ganey, RTI Health Solutions, ICON plc, Definitive Healthcare, Cegedim, Tempus, Merative, CompuGroup Medical, Medidata (Part of Dassault Systèmes), Clarivate, Veeva, and ZS Associates.",
+   "confidence": 0.85,
+   "share_pct": null
+  },
+  {
+   "target": "Medidata",
+   "relation_type": "competitor",
+   "section": "item1_business",
+   "evidence_text": "Our offerings compete with various firms, including Accenture, Aetion (a Datavant company), Panalgo (a Norstella company), Cognizant Technology Solutions, Deloitte, Pharmaceutical Product Development, Inc. (part of Thermo Fisher Scientific Inc.), Relx, IBM, Infosys, Oracle Health, McKinsey, NielsenIQ, Optum Insight (part of UnitedHealth Group), Parexel International Corporation, Press Ganey, RTI Health Solutions, ICON plc, Definitive Healthcare, Cegedim, Tempus, Merative, CompuGroup Medical, Medidata (Part of Dassault Systèmes), Clarivate, Veeva, and ZS Associates.",
+   "confidence": 0.85,
+   "share_pct": null
+  }
+ ]
+}

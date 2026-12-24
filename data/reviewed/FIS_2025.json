@@ -1,0 +1,15 @@
+{
+  "ticker": "FIS",
+  "filing_id": "0001136893-26-000013",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Worldpay",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "Under the terms of the TSA, the Company is procuring certain third-party services on behalf of Worldpay and providing technology infrastructure, risk and security, accounting and various other corporate services to Worldpay for a period of up to 24 months after January 31, 2024, subject to a six-month extension, and Worldpay is providing various corporate services to the Company, allowing us to maintain access to certain resources transferred in the 2024 Worldpay Sale.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

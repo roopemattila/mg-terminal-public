@@ -1,0 +1,95 @@
+{
+  "ticker": "RDDT",
+  "filing_id": "0001713445-26-000022",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Advance",
+      "relation_type": "owner",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In connection with our initial public offering, we entered into a governance agreement with Advance, our principal stockholder",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "which are currently Amazon Web Services and Google Cloud Platform",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google Cloud Platform",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "which are currently Amazon Web Services and Google Cloud Platform",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete directly with all other major advertising platforms as well as publishers including: Google, Meta, Snapchat, TikTok, Pinterest, and X",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Meta",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete directly with all other major advertising platforms as well as publishers including: Google, Meta, Snapchat, TikTok, Pinterest, and X",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Snapchat",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete directly with all other major advertising platforms as well as publishers including: Google, Meta, Snapchat, TikTok, Pinterest, and X",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "TikTok",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete directly with all other major advertising platforms as well as publishers including: Google, Meta, Snapchat, TikTok, Pinterest, and X",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Pinterest",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We compete directly with all other major advertising platforms as well as publishers including: Google, Meta, Snapchat, TikTok, Pinterest, and X",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Roblox",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Pinterest, TikTok, Roblox, Discord, and Twitch",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Discord",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Pinterest, TikTok, Roblox, Discord, and Twitch",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Twitch",
+      "relation_type": "competitor",
+      "section": "item1a_risk_factors",
+      "evidence_text": "Pinterest, TikTok, Roblox, Discord, and Twitch",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

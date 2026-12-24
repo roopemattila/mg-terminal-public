@@ -1,0 +1,9 @@
+{
+  "ticker": "HSY",
+  "filing_id": "0001628280-26-008586",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "McLane Company, Inc.", "relation_type": "customer", "section": "item1_business", "evidence_text": "In 2025, approximately 27% of our consolidated net sales were made to McLane Company, Inc., one of the largest wholesale distributors in the United States", "confidence": 0.95, "share_pct": 27},
+    {"target": "Hershey Trust Company", "relation_type": "owner", "section": "item7_mdna", "evidence_text": "Hershey Trust Company, as trustee for the trust established by Milton S. and Catherine S. Hershey that has as its sole beneficiary Milton Hershey School, maintains voting control over The Hershey Company.", "confidence": 0.9, "share_pct": null}
+  ]
+}

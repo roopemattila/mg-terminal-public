@@ -1,0 +1,39 @@
+{
+  "ticker": "SHOP",
+  "filing_id": "0001594805-26-000007",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Google Cloud Platform",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We currently manage our platform services and serve all of our merchants through third-party cloud computing services, such as Google Cloud Platform.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Stripe",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "At present, we have payment service provider agreements with Stripe, Inc. (\"Stripe\") and PayPal, Inc. (\"PayPal\") and their respective affiliates",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "PayPal",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "At present, we have payment service provider agreements with Stripe, Inc. (\"Stripe\") and PayPal, Inc. (\"PayPal\") and their respective affiliates",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Flexport",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "The Company holds an equity method investment in Flexport of $602 million",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"ticker":"ACGL","filing_id":"0000947484-26-000017","reviewer":"Claude Haiku (luettu)","relationships":[
+{"target":"Marsh & McLennan Companies","relation_type":"customer","section":"item8_financial_statements","evidence_text":"Marsh & McLennan Companies and its subsidiaries | | 16.6 | % | | 18.6 | % | | 19.0 | %","confidence":0.7,"share_pct":null},
+{"target":"Aon Corporation","relation_type":"customer","section":"item8_financial_statements","evidence_text":"Aon Corporation and its subsidiaries | | 14.6 | % | | 14.5 | % | | 13.9 | %","confidence":0.7,"share_pct":null},
+{"target":"Coface SA","relation_type":"investment","section":"item8_financial_statements","evidence_text":"Such investments primarily include the Company's investment in Coface SA (“Coface”), Greysbridge Holdings Ltd., (“Greysbridge”) and Premia Holdings Ltd.","confidence":0.85,"share_pct":null},
+{"target":"Greysbridge","relation_type":"investment","section":"item1_business","evidence_text":"Arch Capital currently owns 30% of Greysbridge, with the remaining common shares held by a number of third party investors.","confidence":0.8,"share_pct":null},
+{"target":"Premia Holdings Ltd.","relation_type":"investment","section":"item1_business","evidence_text":"In 2017, Arch and certain co-investors acquired approximately 25% of Premia Holdings Ltd.","confidence":0.8,"share_pct":null},
+{"target":"Barbican Group Holdings Limited","relation_type":"subsidiary","section":"item1_business","evidence_text":"presence in 2019 through the acquisition of Barbican Group Holdings Limited (“Barbican Holdings”) and its subsidiaries (collectively, “Barbican”).","confidence":0.85,"share_pct":null}
+]}

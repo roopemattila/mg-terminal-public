@@ -1,0 +1,39 @@
+{
+  "ticker": "NVO",
+  "filing_id": "0000353278-26-000012",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Novo Holdings A/S",
+      "relation_type": "owner",
+      "section": "document",
+      "evidence_text": "owns its shares in Novo Nordisk A/S through Novo Holdings A/S.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Eli Lilly",
+      "relation_type": "competitor",
+      "section": "document",
+      "evidence_text": "Novo Nordisk and Eli Lilly are the most significant companies in the global GLP-1 market measured by market share.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Akero Therapeutics Inc.",
+      "relation_type": "subsidiary",
+      "section": "document",
+      "evidence_text": "On 9 December 2025, Novo Nordisk acquired Akero Therapeutics Inc.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "NNIT A/S",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "NNIT A/S being an associated company with shared controlled shareholding between Novo Holdings A/S and Novo Nordisk A/S.",
+      "confidence": 0.7,
+      "share_pct": null
+    }
+  ]
+}

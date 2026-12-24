@@ -1,0 +1,239 @@
+{
+  "ticker": "IREN",
+  "filing_id": "0001878848-26-000052",
+  "reviewer": "Claude (luettu kasin, ei kielimallipoimintaa)",
+  "relationships": [
+    {
+      "target": "Microsoft Corporation",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "On November 2, 2025, we entered into the Microsoft Agreement, pursuant to which we will provide Microsoft Corporation with dedicated GPU services at “Horizon” data center facilities located in Childress, Texas over a five-year average term.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "In May 2026, we entered into a five-year cloud services contract with NVIDIA to support its internal AI and research workloads representing approximately $3.4 billion of total contract value.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Perplexity",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "In July 2026, we entered into multi-year cloud services contracts with leading AI developers including Prometheus, Perplexity and Together AI, representing approximately $2.8 billion in aggregate total contract value.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Together AI",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "In July 2026, we entered into multi-year cloud services contracts with leading AI developers including Prometheus, Perplexity and Together AI, representing approximately $2.8 billion in aggregate total contract value.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Prometheus",
+      "relation_type": "customer",
+      "section": "item7_mdna",
+      "evidence_text": "In July 2026, we entered into multi-year cloud services contracts with leading AI developers including Prometheus, Perplexity and Together AI, representing approximately $2.8 billion in aggregate total contract value.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Antpool",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We expect to use Antpool and Foundry as our main mining pool service providers and we are subject to Antpool's User Service Agreement and Foundry's Pool Terms.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Foundry",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We expect to use Antpool and Foundry as our main mining pool service providers and we are subject to Antpool's User Service Agreement and Foundry's Pool Terms.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "NVIDIA",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "AMD",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dell Technologies",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Supermicro",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Gigabyte",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In particular, we source certain hardware solutions (such as GPUs, networking and storage equipment utilized for AI Cloud Services) from a limited number of suppliers, including NVIDIA, AMD, Dell Technologies, Lenovo, Supermicro, Gigabyte and leading storage and networking providers.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Bitmain",
+      "relation_type": "supplier",
+      "section": "item8_financial_statements",
+      "evidence_text": "In June 2025, the Group entered into a supplemental agreement with Bitmain Technologies Delaware Limited (“Bitmain”) relating to outstanding payments for mining hardware.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "BC Hydro",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "For example, in British Columbia, where the electricity market is regulated, BC Hydro operates the transmission system and supplies electricity to our facilities under regulated tariffs.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Public Service Company of Oklahoma",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In Oklahoma, we have contracted for electric service from Public Service Company of Oklahoma (“PSO”) under a large load rate schedule.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Kraken",
+      "relation_type": "supplier",
+      "section": "item1a_risk_factors",
+      "evidence_text": "We generally sell the Bitcoin we mine on a daily basis, currently via Kraken, with Coinbase onboarded as an alternative digital asset trading platform, and we currently aim to withdraw fiat currency proceeds on a daily basis, utilizing Etana Custody, a third-party custodian, to facilitate the transfer of such proceeds to one or more of our banks or other financial institutions.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Amazon Web Services",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Google",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Microsoft",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Oracle",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "CoreWeave",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Nebius",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Crusoe",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lambda",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Nscale",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "SpaceX",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "As a global AI Cloud Services provider, we compete with hyperscalers, including Amazon Web Services, Google Cloud, Microsoft Azure and Oracle Cloud, as well as specialized AI Cloud Services providers, including CoreWeave, Nebius, Crusoe, Lambda, Nscale, SpaceX and others.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Mirantis",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On May 4, 2026, the Company entered into a merger agreement to acquire 100% of Mirantis, Inc.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Nostrum",
+      "relation_type": "subsidiary",
+      "section": "item8_financial_statements",
+      "evidence_text": "On June 12, 2026, the Group acquired 100% of the equity interests in Ingenostrum, S.L.",
+      "confidence": 0.95,
+      "share_pct": null
+    }
+  ]
+}

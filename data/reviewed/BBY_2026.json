@@ -1,0 +1,16 @@
+{
+  "ticker": "BBY",
+  "filing_id": "0000764478-26-000009",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Apple", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers – Apple, Samsung, HP, LG and Sony – representing approximately 55% of total merchandise purchased.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Samsung", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers – Apple, Samsung, HP, LG and Sony – representing approximately 55% of total merchandise purchased.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Sony", "relation_type": "supplier", "section": "item1_business",
+     "evidence_text": "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers – Apple, Samsung, HP, LG and Sony – representing approximately 55% of total merchandise purchased.",
+     "confidence": 0.95, "share_pct": null}
+  ]
+}

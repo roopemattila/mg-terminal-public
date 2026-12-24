@@ -1,0 +1,22 @@
+{
+  "ticker": "CSX",
+  "filing_id": "0000277948-26-000006",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {"target": "Conrail", "relation_type": "investment", "section": "document",
+     "evidence_text": "Through a limited liability company, CSX and Norfolk Southern Corporation (“NS”) jointly own Conrail. CSX has a 42% economic interest and 50% voting interest in the jointly-owned entity, and NS has the remainder of the economic and voting interests.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "TTX", "relation_type": "investment", "section": "item7_mdna",
+     "evidence_text": "CSX owns about 20 percent of TTX's common stock, and the remainder is owned by the other leading North American railroads and their affiliates.",
+     "confidence": 0.9, "share_pct": null},
+    {"target": "Norfolk Southern Railway", "relation_type": "competitor", "section": "item1_business",
+     "evidence_text": "CSXT's primary rail competitor is Norfolk Southern Railway, which operates throughout much of the Company's territory.",
+     "confidence": 0.95, "share_pct": null},
+    {"target": "Quality Carriers", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "In addition to CSXT, the Company's subsidiaries include Quality Carriers, Inc.",
+     "confidence": 0.85, "share_pct": null},
+    {"target": "TRANSFLO", "relation_type": "subsidiary", "section": "item1_business",
+     "evidence_text": "TRANSFLO Terminal Services, Inc. (“TRANSFLO”)",
+     "confidence": 0.85, "share_pct": null}
+  ]
+}

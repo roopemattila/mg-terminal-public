@@ -1,0 +1,55 @@
+{
+  "ticker": "RMD",
+  "filing_id": "0000943819-26-000047",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Philips BV",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Fisher & Paykel Healthcare Corporation Limited",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "DeVilbiss Healthcare",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Apex Medical Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "BMC Medical Co. Ltd.",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "React Health Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "Our primary Sleep and Breathing Health competitors include Philips BV; Fisher & Paykel Healthcare Corporation Limited; DeVilbiss Healthcare; Apex Medical Corporation; BMC Medical Co. Ltd.; React Health Corporation",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "ticker": "KMI",
+  "filing_id": "0001506307-26-000011",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Citrus Corporation",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Citrus Corporation | 50% | | $ | 1,819",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "SNG",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "SNG(a) | | 50 | % | | 6,830 | | | 4.39",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "PHP",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "PHP | 27.74% | | 736",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "NGPL Holdings",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "NGPL Holdings(a) | 37.5% | | 645",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Products (SE) Pipe Line Corporation",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Products (SE) Pipe Line Corporation | 51.17% | | 371",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Utopia Holding LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Utopia Holding LLC | 50% | | 314",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "MEP",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "MEP | | 50 | % | | 515 | | | 1.81",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Gulf LNG Holdings Group, LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Gulf LNG Holdings Group, LLC | 50% | | 206",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Dos Caminos, LLC",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "related to a 50% equity investment interest in Dos Caminos, LLC",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Red Cedar Gathering Company",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Red Cedar Gathering Company | 49% | | 168",
+      "confidence": 0.9,
+      "share_pct": null
+    }
+  ]
+}

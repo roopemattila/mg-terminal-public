@@ -1,0 +1,55 @@
+{
+  "ticker": "CCJ",
+  "filing_id": "0001193125-26-116229",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Westinghouse",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "We own a 49% interest in Westinghouse in a strategic partnership with Brookfield.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Westinghouse",
+      "relation_type": "customer",
+      "section": "document",
+      "evidence_text": "Cameco has entered into various agreements with Westinghouse and its subsidiaries and has recognized sales revenue related to fuel supply agreements and incurred costs related to fuel storage and handling fees.",
+      "confidence": 0.75,
+      "share_pct": null
+    },
+    {
+      "target": "GLE",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "Cameco owns a 49% interest in GLE, the exclusive worldwide licensee of the proprietary Separation of Isotopes by Laser Excitation (SILEX) laser uranium enrichment technology (a third-generation enrichment technology).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "JV Inkai",
+      "relation_type": "investment",
+      "section": "document",
+      "evidence_text": "The operator is JV Inkai limited liability partnership, which we jointly own (40%)1 with Kazatomprom (KAP) (60%).",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "JV Inkai",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "Cameco purchases uranium concentrate from JV Inkai. Purchases from JV Inkai are based on the prevailing uranium spot price less a 5% discount with extended payment terms.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Orano",
+      "relation_type": "supplier",
+      "section": "document",
+      "evidence_text": "All of Cigar Lake's ore slurry is being processed at the McClean Lake mill, operated by Orano.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}

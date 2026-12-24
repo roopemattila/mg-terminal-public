@@ -1,0 +1,39 @@
+{
+  "ticker": "DPZ",
+  "filing_id": "0001193125-26-062321",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Pizza Hut",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the U.S., we compete primarily against national chains Pizza Hut®, Papa John's® and Little Caesars Pizza® as well as regional, independent and local establishments.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Papa John's",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the U.S., we compete primarily against national chains Pizza Hut®, Papa John's® and Little Caesars Pizza® as well as regional, independent and local establishments.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Little Caesars",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "In the U.S., we compete primarily against national chains Pizza Hut®, Papa John's® and Little Caesars Pizza® as well as regional, independent and local establishments.",
+      "confidence": 0.95,
+      "share_pct": null
+    },
+    {
+      "target": "Domino's Pizza Enterprises",
+      "relation_type": "customer",
+      "section": "item1_business",
+      "evidence_text": "As of December 28, 2025, our largest franchisee based on store count, Domino's Pizza Enterprises (DMP: ASX), operated 3,524 stores in 12 international markets, which accounted for approximately 24% of our international store count and 16% of our global store count. Revenues from this master franchisee accounted for 1.4% of our consolidated revenues in 2025.",
+      "confidence": 0.85,
+      "share_pct": 1.4
+    }
+  ]
+}

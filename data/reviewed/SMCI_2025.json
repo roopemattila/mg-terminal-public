@@ -1,0 +1,104 @@
+{
+  "ticker": "SMCI",
+  "work": "SMCI@2025",
+  "filing_id": "0001375365-25-000027",
+  "reviewer": "Claude Haiku (luettu)",
+  "relationships": [
+    {
+      "target": "Ablecom",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use Ablecom Technology, Inc. (“Ablecom”) and its affiliate Compuware Technology, Inc. (“Compuware”), both of which are related parties, for contract design and manufacturing coordination support.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Compuware",
+      "relation_type": "supplier",
+      "section": "item1_business",
+      "evidence_text": "We use Ablecom Technology, Inc. (“Ablecom”) and its affiliate Compuware Technology, Inc. (“Compuware”), both of which are related parties, for contract design and manufacturing coordination support.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Compuware",
+      "relation_type": "customer",
+      "section": "item1a_risk_factors",
+      "evidence_text": "In addition, we have appointed Compuware as a nonexclusive authorized distributor of our products in Taiwan, China and Australia, in addition to acting as our sales representative on certain transactions in Asia.",
+      "confidence": 0.7,
+      "share_pct": null
+    },
+    {
+      "target": "Leadtek",
+      "relation_type": "customer",
+      "section": "item8_financial_statements",
+      "evidence_text": "During the fiscal years ended 2025 and 2024, we engaged in transactions whereby we sold $0.7 million and $1.4 million of servers to Leadtek, and purchased $0.5 million and $2.1 million of graphic cards from Leadtek, respectively.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Ampera, Inc.",
+      "relation_type": "investment",
+      "section": "item8_financial_statements",
+      "evidence_text": "In June 2025, we invested $6.0 million and acquired an approximately 11% interest in Ampera, Inc. (“Ampera”), a clean energy technology company focused on the development and deployment of advanced battery storage solutions.",
+      "confidence": 0.9,
+      "share_pct": null
+    },
+    {
+      "target": "Cisco",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Dell",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Hewlett-Packard Enterprise",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Lenovo",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.85,
+      "share_pct": null
+    },
+    {
+      "target": "Foxconn",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Quanta Computer",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.8,
+      "share_pct": null
+    },
+    {
+      "target": "Wiwynn Corporation",
+      "relation_type": "competitor",
+      "section": "item1_business",
+      "evidence_text": "We believe our principal competitors include: •global technology vendors, such as Cisco, Dell, Hewlett-Packard Enterprise, and Lenovo; and •ODMs, such as Foxconn, Quanta Computer, and Wiwynn Corporation.",
+      "confidence": 0.8,
+      "share_pct": null
+    }
+  ]
+}
